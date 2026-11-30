@@ -30,6 +30,7 @@
 | 2026-10-20 | Two named maintainers: Paul Edwards and Michael Sumner | Michael |
 | 2026-10-19 | Kingfisher page removed | Michael |
 | 2026-10-19 | No new survey for now. PCC may be asked later | Michael |
+| 2026-11-30 | Kingfisher removed everywhere on the live site (page, nav, Our Churches text, Who's who rep, How-we-run salary line), not kept as a summary page. Overrides the secretary's older note. Vicar stays Rev Simon Pope | Michael, office hours |
 
 ## Corrections to my earlier findings
 
