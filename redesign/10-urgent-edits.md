@@ -74,4 +74,8 @@ Do after Part A. Publish all changes together so no link breaks.
 Allan removed. Hannah gone. Home button reads `Read More About Our Services`. Contact page says `the church`. Parking text no longer names Citizens Advice. Tom's Shed apostrophe fixed. Pastoral care already names Liz Atkins as coordinator and has no LPA count.
 
 ## Not in the crawl (check these)
-ChurchEdit shows folders the crawl did not: `Vacancies` (`https://stthomastrowbridge.org/control/content/folder/view/96`), `Development plans` (`https://stthomastrowbridge.org/control/content/folder/view/51`), `Baptisms, Weddings and Funerals` (`https://stthomastrowbridge.org/control/content/folder/view/85`), `Paxcroft Mead Easter Egg Trail` (`https://stthomastrowbridge.org/control/content/folder/view/92`), `What's on` (`https://stthomastrowbridge.org/control/content/folder/view/97`). Check for stale text, especially Vacancies.
+ChurchEdit has folders the crawl did not. Only two are visible on the live site (confirmed by Michael, 2026-11-30). Check both for stale text:
+- [ ] `Paxcroft Mead Easter Egg Trail`: `https://stthomastrowbridge.org/control/content/folder/view/92`
+- [ ] `What's on`: `https://stthomastrowbridge.org/control/content/folder/view/97`
+
+Hidden, no action: `Vacancies` (folder 96), `Development plans` (folder 51), `Baptisms, Weddings and Funerals` (folder 85).
