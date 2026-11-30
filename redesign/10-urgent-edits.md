@@ -44,3 +44,34 @@ Home page shows `No Daily message available from BibleGateway at this time.`
 - [x] `https://stthomastrowbridge.org/control/content/folder/view/45` (St Thomas'): `everts` → `events`.
 - [x] `https://stthomastrowbridge.org/control/content/folder/view/61` (Men's groups): `oppertunity` → `opportunity`.
 - [x] `https://stthomastrowbridge.org/control/content/folder/view/49` (Rooms for hire): add one line: `The creche is not currently available for hire.` Then tell Frankie the hire leaflet needs updating.
+
+## Part B: Kingfisher out (decided 2026-11-30)
+
+Do after Part A. Publish all changes together so no link breaks.
+
+- [ ] **Our churches** `https://stthomastrowbridge.org/control/content/folder/view/33`. Old: `St Thomas' Parish in Trowbridge includes three churches: St Thomas', Holy Trinity (The Church on the Roundabout) and Kingfisher Church (meeting at the Mead School).`
+  New: `St Thomas' Parish in Trowbridge includes St Thomas' and Holy Trinity (The Church on the Roundabout). We also share a Vicar with St John's, West Ashton.`
+- [ ] **Who's who** `https://stthomastrowbridge.org/control/content/folder/view/40`: Natasha Bristow card. Old role `PCC (Kingfisher Rep)`. New `PCC`. Ask Natasha or the office.
+- [ ] **How we run ourselves** `https://stthomastrowbridge.org/control/content/folder/view/56`. Delete the sentence `The Kingfisher Church Team Leader is employed 2 days a week.`
+- [ ] **Kingfisher page** `https://stthomastrowbridge.org/control/content/folder/view/47`: delete or unpublish. Before that, add a redirect to `https://stthomastrowbridge.org/our-churches/` at `https://stthomastrowbridge.org/control/settings/redirects/`.
+- [ ] Check the menu no longer shows Kingfisher under Our churches.
+- [ ] Re-check `Services` for a Kingfisher link (secretary wanted one; decision is no).
+
+## Part C: next, needs other people
+
+| Item | Who | Where |
+|---|---|---|
+| Small Groups rewrite (4 pages) | Alison Farnell, text | `https://stthomastrowbridge.org/control/content/folder/view/62`<br>`https://stthomastrowbridge.org/control/content/folder/view/87`<br>`https://stthomastrowbridge.org/control/content/folder/view/88`<br>`https://stthomastrowbridge.org/control/content/folder/view/89` |
+| Safeguarding PDF: overlapping graphics, old officer name | Martyn Whittock | `https://stthomastrowbridge.org/control/content/folder/view/83` |
+| Mission review | Andrew Sharland | `https://stthomastrowbridge.org/control/content/folder/view/36`<br>`https://stthomastrowbridge.org/control/content/folder/view/71`<br>`https://stthomastrowbridge.org/control/content/folder/view/75` |
+| CATA paragraph swap (secretary's text) | You | `https://stthomastrowbridge.org/control/content/folder/view/75` |
+| Weekly News heading `St Thomas' Weekly News` | You | `https://stthomastrowbridge.org/control/content/folder/view/57` |
+| Merge Our churches menu to one page | You | `https://stthomastrowbridge.org/control/content/folder/view/33` |
+| Photos | Simon Wright, consent via office | all |
+| New logo | PCC artwork | Design Builder |
+
+## Already done on live site (no action)
+Allan removed. Hannah gone. Home button reads `Read More About Our Services`. Contact page says `the church`. Parking text no longer names Citizens Advice. Tom's Shed apostrophe fixed. Pastoral care already names Liz Atkins as coordinator and has no LPA count.
+
+## Not in the crawl (check these)
+ChurchEdit shows folders the crawl did not: `Vacancies` (`https://stthomastrowbridge.org/control/content/folder/view/96`), `Development plans` (`https://stthomastrowbridge.org/control/content/folder/view/51`), `Baptisms, Weddings and Funerals` (`https://stthomastrowbridge.org/control/content/folder/view/85`), `Paxcroft Mead Easter Egg Trail` (`https://stthomastrowbridge.org/control/content/folder/view/92`), `What's on` (`https://stthomastrowbridge.org/control/content/folder/view/97`). Check for stale text, especially Vacancies.
