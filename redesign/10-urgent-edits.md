@@ -76,7 +76,7 @@ Allan removed. Hannah gone. Home button reads `Read More About Our Services`. Co
 
 ## Not in the crawl (check these)
 ChurchEdit has folders the crawl did not. Only two are visible on the live site (confirmed by Michael, 2026-11-30). Check both for stale text:
-- [ ] `Paxcroft Mead Easter Egg Trail`: `https://stthomastrowbridge.org/control/content/folder/view/92`
-- [ ] `What's on`: `https://stthomastrowbridge.org/control/content/folder/view/97`
+- [x] `Paxcroft Mead Easter Egg Trail`: `https://stthomastrowbridge.org/control/content/folder/view/92`
+- [x] `What's on`: `https://stthomastrowbridge.org/control/content/folder/view/97`
 
 Hidden, no action: `Vacancies` (folder 96), `Development plans` (folder 51), `Baptisms, Weddings and Funerals` (folder 85).
