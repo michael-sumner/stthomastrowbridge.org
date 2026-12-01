@@ -1,7 +1,7 @@
 # Platform assessment: WordPress or Squarespace
 
 ChurchEdit is out (cost of multi-user permissions, restricted design). The church chose WordPress over Squarespace. Research date 2026-10-19. Prices and plan limits change, so confirm on the vendor's own page before buying.
-[SB note: have you considered Joomla? Recommended to me by a professional organisation I'm involved in ... their pages use Joomla, see (`https:\\scsc.uk`)]
+[SB note: have you considered Joomla? Recommended to me by a professional organisation I'm involved in ... their pages use Joomla, see (`https:\\scsc.uk`) I can put you in touch with the person who designed the website if you like.]
 
 ## What the church needs
 
