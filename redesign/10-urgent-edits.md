@@ -32,9 +32,17 @@ Correct on `https://stthomastrowbridge.org/about-us/services/` already. No edit 
 ### A3. Who's who `https://stthomastrowbridge.org/control/content/folder/view/40`
 - [x] Delete the card `Youth Worker / Currently Vacant`.
 - [x] Liz Atkins card. Old: `Safeguarding (Vulnerable Adults & Domestic Abuse)` then `Pastoral Team Leader`.
-  New: keep `Pastoral Team Leader` only. Confirm with the office that Liz no longer holds the safeguarding role.
+  New: keep `Pastoral Team Leader` only. Confirm with the office that Liz no longer holds the safeguarding role. (SB note - I believe Liz has also stepped down as Pastoral Team Leader.)
 - [x] Add card: `Gemma Mason` / `Safeguarding (Vulnerable Adults)`. Home page already names her.
 - [ ] Optional now, photos later: ask Simon Wright.
+- [ ] Correct PCC membership - see (`https://1drv.ms/b/c/cc109137ca910b97/IQC8YVfts8pWSacANpKmfIpoASZtkASjAqTABmbKNgFOaO0?e=wLbcI7`)
+- [ ] Remove leavers: Judy Wright, Kevin Wright, Pat Kerbey
+- [ ] Remove people without role: Jamie Farnell, Liz Atkins
+- [ ] Correct order of listing: Vicar, Church Wardens, Licensed Lay Ministers (note spelling), PCC, Others
+- [ ] Correct title: Natasha Bristow, should be Licensed Lay Minister and PCC
+- [ ] Correct title: Martyn Whittock, as currently, but instead of Safeguarding please state "Parish Safeguarding Officer"
+- [ ] Add Youth Worker: Hannah Lake
+- [ ] Add Verger: Steve Bolt
 
 ### A4. Daily message widget on Home
 Home page shows `No Daily message available from BibleGateway at this time.`
@@ -52,7 +60,7 @@ Do after Part A. Publish all changes together so no link breaks.
 - [x] **Our churches** `https://stthomastrowbridge.org/control/content/folder/view/33`. Old: `St Thomas' Parish in Trowbridge includes three churches: St Thomas', Holy Trinity (The Church on the Roundabout) and Kingfisher Church (meeting at the Mead School).`
   New: `St Thomas' Parish in Trowbridge includes St Thomas' and Holy Trinity (The Church on the Roundabout). We also share a Vicar with St John's, West Ashton.`
 - [x] **Who's who** `https://stthomastrowbridge.org/control/content/folder/view/40`: Natasha Bristow card. Old role `PCC (Kingfisher Rep)`. New `PCC`. Ask Natasha or the office.
-  - [ ] Ask what the role for Natasha Bristow - is it "Licenced Lay Minister Staff & PCC"?
+  - [ ] Ask what the role for Natasha Bristow - is it "Licenced Lay Minister Staff & PCC"? [SB note - yes, that is correct, but please correct spelling to "Licensed"]
 - [x] **How we run ourselves** `https://stthomastrowbridge.org/control/content/folder/view/56`. Delete the sentence `The Kingfisher Church Team Leader is employed 2 days a week.`
 - [x] **Kingfisher page** `https://stthomastrowbridge.org/control/content/folder/view/47`: delete or unpublish.
 - [x] Check the menu no longer shows Kingfisher under Our churches.
