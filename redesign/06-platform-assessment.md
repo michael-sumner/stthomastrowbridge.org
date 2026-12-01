@@ -10,6 +10,7 @@ ChurchEdit is out (cost of multi-user permissions, restricted design). The churc
 3. ChurchSuite calendar and room bookings embed cleanly (iframes today). Online giving may follow.
 4. Photo-led, accessible (WCAG 2.2 AA), fast on phones.
 5. Survives a volunteer leaving. The builder of the last site has moved county.
+6. [SB note: consider - do we also want visitor analysis?]
 
 ## Comparison
 
