@@ -56,7 +56,7 @@ Do after Part A. Publish all changes together so no link breaks.
 - [x] **How we run ourselves** `https://stthomastrowbridge.org/control/content/folder/view/56`. Delete the sentence `The Kingfisher Church Team Leader is employed 2 days a week.`
 - [x] **Kingfisher page** `https://stthomastrowbridge.org/control/content/folder/view/47`: delete or unpublish.
 - [x] Check the menu no longer shows Kingfisher under Our churches.
-- [ ] Re-check `Services` for a Kingfisher link (secretary wanted one; decision is no).
+- [x] Re-check `Services` for a Kingfisher link (secretary wanted one; decision is no).
 
 ## Part C: next, needs other people
 
