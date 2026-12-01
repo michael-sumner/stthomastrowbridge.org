@@ -49,12 +49,13 @@ Home page shows `No Daily message available from BibleGateway at this time.`
 
 Do after Part A. Publish all changes together so no link breaks.
 
-- [ ] **Our churches** `https://stthomastrowbridge.org/control/content/folder/view/33`. Old: `St Thomas' Parish in Trowbridge includes three churches: St Thomas', Holy Trinity (The Church on the Roundabout) and Kingfisher Church (meeting at the Mead School).`
+- [x] **Our churches** `https://stthomastrowbridge.org/control/content/folder/view/33`. Old: `St Thomas' Parish in Trowbridge includes three churches: St Thomas', Holy Trinity (The Church on the Roundabout) and Kingfisher Church (meeting at the Mead School).`
   New: `St Thomas' Parish in Trowbridge includes St Thomas' and Holy Trinity (The Church on the Roundabout). We also share a Vicar with St John's, West Ashton.`
-- [ ] **Who's who** `https://stthomastrowbridge.org/control/content/folder/view/40`: Natasha Bristow card. Old role `PCC (Kingfisher Rep)`. New `PCC`. Ask Natasha or the office.
-- [ ] **How we run ourselves** `https://stthomastrowbridge.org/control/content/folder/view/56`. Delete the sentence `The Kingfisher Church Team Leader is employed 2 days a week.`
-- [ ] **Kingfisher page** `https://stthomastrowbridge.org/control/content/folder/view/47`: delete or unpublish. Before that, add a redirect to `https://stthomastrowbridge.org/our-churches/` at `https://stthomastrowbridge.org/control/settings/redirects/`.
-- [ ] Check the menu no longer shows Kingfisher under Our churches.
+- [x] **Who's who** `https://stthomastrowbridge.org/control/content/folder/view/40`: Natasha Bristow card. Old role `PCC (Kingfisher Rep)`. New `PCC`. Ask Natasha or the office.
+  - [ ] Ask what the role for Natasha Bristow - is it "Licenced Lay Minister Staff & PCC"?
+- [x] **How we run ourselves** `https://stthomastrowbridge.org/control/content/folder/view/56`. Delete the sentence `The Kingfisher Church Team Leader is employed 2 days a week.`
+- [x] **Kingfisher page** `https://stthomastrowbridge.org/control/content/folder/view/47`: delete or unpublish.
+- [x] Check the menu no longer shows Kingfisher under Our churches.
 - [ ] Re-check `Services` for a Kingfisher link (secretary wanted one; decision is no).
 
 ## Part C: next, needs other people
