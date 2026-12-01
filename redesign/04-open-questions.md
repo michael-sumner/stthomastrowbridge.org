@@ -39,3 +39,7 @@ Status 2026-10-19. Answers are recorded in `05-decisions-log.md`.
 - Platform conditions 4 and 5 remain: one accessible theme, hand-over note.
 - Domain `stthomastrowbridge.org`: who owns it and where is it registered? It must end up with the PCC.
 - Hosting provider, backup retention and staging copy to be confirmed (about £7 a month including VAT).
+- [SB note: I was not sure where to note this, so I've added it here - we want to use ChurchSuite for as much as possible, probably for rotas, calendars, giving - and possibly more. I know this is recognised in some places in the text, but I don't think all the possible uses have been explored yet.]
+- [SB note: I would like to see social media links too ... I'm not sure how they would work, but we certainly have an active Facebook page.]
+- [SB note: under accessibility, please can we add Breeze Translate, and the QR code - obtain further details from the office.]
+- 
