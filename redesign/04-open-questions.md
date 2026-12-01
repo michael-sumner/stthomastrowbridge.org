@@ -33,7 +33,7 @@ Status 2026-10-19. Answers are recorded in `05-decisions-log.md`.
 
 ## Still open
 
-- Bible verse for the home page (leadership).
+- Bible verse for the home page (leadership). [SB note - suggest the year's motto verse; 2026 is Proverbs 3:5-6, but can find out and confirm verse for 2027]
 - Consented photos and quotes for the home page.
 - Home page video montage: church decision and a filmer (Simon Wright to confirm). See `09`.
 - Platform conditions 4 and 5 remain: one accessible theme, hand-over note.
