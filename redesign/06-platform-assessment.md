@@ -1,6 +1,7 @@
 # Platform assessment: WordPress or Squarespace
 
 ChurchEdit is out (cost of multi-user permissions, restricted design). The church chose WordPress over Squarespace. Research date 2026-10-19. Prices and plan limits change, so confirm on the vendor's own page before buying.
+[SB note: have you considered Joomla? Recommended to me by a professional organisation I'm involved in ... their pages use Joomla, see (`https:\\scsc.uk`) I can put you in touch with the person who designed the website if you like.]
 
 ## What the church needs
 
@@ -9,6 +10,7 @@ ChurchEdit is out (cost of multi-user permissions, restricted design). The churc
 3. ChurchSuite calendar and room bookings embed cleanly (iframes today). Online giving may follow.
 4. Photo-led, accessible (WCAG 2.2 AA), fast on phones.
 5. Survives a volunteer leaving. The builder of the last site has moved county.
+6. [SB note: consider - do we also want visitor analysis?]
 
 ## Comparison
 

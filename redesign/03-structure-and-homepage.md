@@ -69,8 +69,8 @@ Mobile first. Large type. One idea per block.
 | Plan Your Visit, Home | Church office | Paul Edwards approves |
 | Families | Martyn Whittock | Children's team |
 | Groups, Small groups | Alison Farnell | Her new text |
-| Pastoral care | Liz Atkins | |
-| Serving Trowbridge (mission) | Andrew Sharland | Review requested by secretary. Andrew Palmer has left the parish |
+| Pastoral care | TBC | Liz Atkins has stepped down, vicar responsible pro tem |
+| Serving Trowbridge (mission) | Andrew Sharland | Review requested by secretary. Andrew Sharland is current mission co-ordinator but current focus is overseas mission; discussion required on scope of mission section and responsible person / people |
 | Rooms for hire | Frankie Smith | Hire leaflet |
 | Photography | Simon Wright | Consent forms via church office |
 | Safeguarding policy | Martyn Whittock | PDF fix |
