@@ -64,7 +64,7 @@ Do after Part A. Publish all changes together so no link breaks.
 - [x] **How we run ourselves** `https://stthomastrowbridge.org/control/content/folder/view/56`. Delete the sentence `The Kingfisher Church Team Leader is employed 2 days a week.`
 - [x] **Kingfisher page** `https://stthomastrowbridge.org/control/content/folder/view/47`: delete or unpublish.
 - [x] Check the menu no longer shows Kingfisher under Our churches.
-- [ ] Re-check `Services` for a Kingfisher link (secretary wanted one; decision is no).
+- [x] Re-check `Services` for a Kingfisher link (secretary wanted one; decision is no).
 
 ## Part C: next, needs other people
 
@@ -84,7 +84,7 @@ Allan removed. Hannah gone. Home button reads `Read More About Our Services`. Co
 
 ## Not in the crawl (check these)
 ChurchEdit has folders the crawl did not. Only two are visible on the live site (confirmed by Michael, 2026-11-30). Check both for stale text:
-- [ ] `Paxcroft Mead Easter Egg Trail`: `https://stthomastrowbridge.org/control/content/folder/view/92`
-- [ ] `What's on`: `https://stthomastrowbridge.org/control/content/folder/view/97`
+- [x] `Paxcroft Mead Easter Egg Trail`: `https://stthomastrowbridge.org/control/content/folder/view/92`
+- [x] `What's on`: `https://stthomastrowbridge.org/control/content/folder/view/97`
 
 Hidden, no action: `Vacancies` (folder 96), `Development plans` (folder 51), `Baptisms, Weddings and Funerals` (folder 85).

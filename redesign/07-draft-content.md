@@ -33,7 +33,7 @@ Parent and Toddler Group is for children from birth to school age and their pare
 
 - **When:** Mondays during school term time, 10am to 11.45am.
 - **Where:** Holy Trinity Church, Trowbridge, BA14 9AA.
-- **Cost:** Free to attend. Donations are welcome.
+- **Cost:** Free to attend. Donations are welcome. [SB note: not quite correct - we charge a nominal amount per family per session.]
 - **Booking:** No booking needed. Just come along.
 
 ### What Happens
@@ -52,7 +52,7 @@ Call the church office on 01225 777331 or email office@stthomastrowbridge.org. Y
 
 ### What Else Is on for Families
 
-Sunday services at 10.30am have groups for children and young people. See Families for details.
+Sunday services at 10.30am have groups for children and young people. See Families for details. [SB note: we also run Messy Church sessions on Saturday mornings around 6 times a year.]
 
 Media notes: use the flyer's handprint artwork with alt text "Coloured handprints arranged in a circle". Use photos of children only with parental consent.
 
