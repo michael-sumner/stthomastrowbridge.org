@@ -31,6 +31,26 @@
 | 2026-10-19 | Kingfisher page removed | Michael |
 | 2026-10-19 | No new survey for now. PCC may be asked later | Michael |
 | 2026-11-30 | Kingfisher removed everywhere on the live site (page, nav, Our Churches text, Who's who rep, How-we-run salary line), not kept as a summary page. Overrides the secretary's older note. Vicar stays Rev Simon Pope | Michael, office hours |
+| 2026-12-10 | Who's who content changes complete on the live site: PCC corrected, leavers and no-role people removed, order Vicar, Church Wardens, Licensed Lay Ministers, PCC, Others, Natasha Bristow now Licensed Lay Minister and PCC, Martyn Whittock now Parish Safeguarding Officer, Youth Worker Hannah Lake and Verger Steve Bolt added. Stephen to review | Issue #3, Stephen Bull, Michael |
+| 2026-12-10 | PR #4 (`patch-1`) closed unmerged: it duplicated issue #3 (same eight items, unchecked) | Michael |
+| 2026-12-10 | Small Groups page updated with Alison Farnell's text (via Paul Edwards). Issue #5 closed | Issue #5, Michael |
+| 2026-12-10 | Safeguarding page: text and PDF link updated, policy is current | Meeting notes, Michael |
+| 2026-12-10 | Who's who final order: Vicar (top centre), Church Wardens, Treasurer, Safeguarding, Leadership Team, PCC, Administrator, Heads of departments, Verger. Treasurer placement is from the meeting, not Stephen's email: confirm | Meeting notes, Stephen's email |
+| 2026-12-10 | Current site Who's who is fixed for desktop only. Mobile layout is broken, no effort spent on it as the site is being replaced. The new site must render well on phones and tablets as well as PCs | Meeting notes, Stephen (#21) |
+| 2026-12-10 | Change requests go in as GitHub issues, not direct edits to pages. Stay on GitHub, not the shared OneDrive doc. Revisit if it causes problems | Meeting notes |
+| 2026-12-10 | Missing audience: people looking for a church (movers, new Christians, newcomers, non-parents with no connection). Possibly the most important group. Also room hirers, toddler group parents, people with no church background. Age range of members to be broadened to 10 to 45 | Meeting notes, issues #6 and #7 |
+| 2026-12-10 | The 2017 survey is the starting point of the brief, extended through our discussions | Stephen (#10) |
+| 2026-12-10 | Site serves all three buildings (St Thomas', Holy Trinity, St John's). Use the combined benefice logo. Cross-only version (no wordmark) for favicon and square use | Meeting notes |
+| 2026-12-10 | Decision making: PCC likely to delegate approval of content to Stephen Bull and Paul Edwards, with review by a cross-section of users. Stephen proposes this to Standing Committee the day after his 2026-12-10 email. Not yet agreed. Review runs in two to three stages: overall structure, look and feel, then content. Brief section 6 to be rewritten as a decision process (issue #8). Heading "Handling strong opinions" flagged as too provocative: rename before wider sharing | Meeting notes, Stephen (#12), issue #8 |
+| 2026-12-10 | New site starts from scratch, not from reorganising current content | Meeting notes |
+| 2026-12-10 | Structure: consider long scrolling pages and menus together ("both and"), not one instead of the other. Aim for much less content than today. SSBC Exeter and Melksham are reference sites | Meeting notes, Stephen (#17) |
+| 2026-12-10 | Platform: ChurchEdit disliked (quirky, slow, messy migration history). WordPress preferred. Final platform decision still open | Meeting notes |
+| 2026-12-10 | ChurchSuite scope is wider than first listed: calendars (two), possibly giving (discuss with the Treasurer), booking enquiries (discuss with the church office; full room booking not decided), contact and enquiry forms | Meeting notes, Stephen (#19) |
+| 2026-12-10 | Video: consider carefully and keep it from dominating or distracting. Play and pause controls are a good idea but may not be the only answer. No autoplay | Meeting notes, Stephen (#20) |
+| 2026-12-10 | Accessibility baseline is WCAG 2.2 AA: font size, dyslexia-friendly fonts, colour contrast, video plus text. Mention Breeze Translate and its QR code (details from the office) | Meeting notes, Michael (#21) |
+| 2026-12-10 | Photos: use more real photos of church life. Martin's consent forms cover children and young people. Ask adults case by case | Meeting notes |
+| 2026-12-10 | Low-fidelity mock-up by end of February 2027, built by Michael after all three of us have thought about a good structure and compared notes. Reviewers meet in January to agree a structure (or two) | Stephen (#25), meeting notes |
+| 2026-12-10 | Social media strategy is worth its own item, not to be settled now (issue #9) | Issue #9, Stephen |
 
 ## Corrections to my earlier findings
 

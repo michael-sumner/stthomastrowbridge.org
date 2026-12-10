@@ -3,6 +3,14 @@
 Scope: content and structure plan only. No build, no visual design, no platform change yet.
 Crawl date: 2026-10-19 (39 pages, see `crawl/INDEX.md`).
 
+## Review status (2026-12-10)
+
+Stephen Bull's comments are open as GitHub issues and not yet worked into the text below:
+- #6 and #7: section 2 and section 3 must also serve people looking for a church (any age, believer or not), non-parents with no connection to church, and the full age range of members (10 to 45).
+- #8: section 6 should describe a decision-making process (delegation to one or two people, review by all stakeholder groups, staged review), not "strong opinions". Rename the heading before sharing wider.
+- #9: social media (section 7) may deserve its own strategy item.
+The 2017 survey stays the starting point, extended through our discussions. See `05-decisions-log.md`.
+
 ## 1. The one-line problem
 
 The site is written for people who already attend. The church wants to grow with younger families, and its best door in (Parent and Toddlers, kind people) is invisible on the site.

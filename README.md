@@ -16,6 +16,8 @@ Charity: The Parochial Church Council of the Parish of St Thomas the Apostle, Tr
 ## Notes
 
 - Members-only area is out of scope (no longer on the site).
-- Kingfisher page (`/our-churches/kingfisher/`) is to be removed in the redesign.
+- Kingfisher page (`/our-churches/kingfisher/`) was removed from the live site on 2026-11-30.
+- Change requests: raise a GitHub issue (comment on a file line to start one). Do not edit pages directly. The decision log is `redesign/05-decisions-log.md`.
+- Status 2026-12-10: urgent edits done on the live site (`redesign/10-urgent-edits.md`). Next: reviewers think about the structure, meet in January, low-fidelity mock-up by end of February 2027.
 - Site runs on ChurchEdit. Calendar, room hire and giving pages are the ChurchSuite touchpoints.
 - Repo is private: contains named individuals from church documents.
