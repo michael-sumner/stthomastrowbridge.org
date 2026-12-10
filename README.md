@@ -11,6 +11,7 @@ Charity: The Parochial Church Council of the Parish of St Thomas the Apostle, Tr
 - `crawl/assets/`: images and public documents linked from the site.
 - `crawl/INDEX.md`: page list.
 - `research/source/`: church secretary's inputs (observations, requirements, Andrew Palmer proposal, 2017 survey).
+- `research/church-websites/`: England-wide sweep of achurchnearyou.com venue websites — `church-websites.tsv` holds 11,960 distinct church website URLs. See its README for method and limits.
 - `redesign/`: content and structure plan (scope: content design only, no build).
 
 ## Notes
