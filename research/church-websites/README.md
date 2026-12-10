@@ -16,6 +16,34 @@ Collected 2026-12-10. **11,960 distinct website URLs** across **20,264 venues**.
 | `grid.jsonl` | The 508 cells actually queried. |
 | `harvest.py` | Fetches every cell, follows pagination, dedupes, writes the TSV and JSONL. |
 | `england_boundary.json` | Simplified ONS country boundary (December 2025, BFE, ~0.002° tolerance) used to decide which cells and venues are inside England. |
+| **`01-website-research.md`** | **The research output.** Navigation patterns, CTAs, homepage metrics, screenshots of eight sites, and a SWOT for the St Thomas' redesign. |
+| `site-analysis.jsonl` | Per-site browser measurements: nav tree, headings, CTA text, word and image counts. 135 records. |
+| `screenshots/` | Eight annotated homepages referenced by the research doc. |
+
+## The browser research
+
+`01-website-research.md` is the deliverable. It was produced by navigating 99
+church websites in a real browser (Aside) and measuring each one. The pipeline:
+
+```bash
+python3 make_batch.py       # split the URL pool into 15 batches of 10
+python3 capture_batch.py 000  # run one batch, capture records + screenshots
+# ...repeat for 000-014, then:
+python3 collect_results.py  # merge session output into site-analysis.jsonl
+```
+
+Two constraints shaped this, both learned the hard way:
+
+- **The Aside REPL sandbox is ephemeral.** It only permits writes under
+  `~/.aside/u/0/sessions/<id>/`, and that directory is removed when the session
+  ends. Records and screenshots therefore travel over **stdout** as
+  `REC <json>` and `SHOT <slug> <base64>` lines, which `capture_batch.py` parses.
+- **Large scripts drop the connection.** A 60-site script failed repeatedly;
+  batches of 10 run reliably in about 30 seconds each.
+
+`analyze.js` is the browser-side script; `make_batch.py` injects a batch's URLs
+into it. Filtering out school websites, casino spam and platform-hosted pages
+leaves 99 analysed church sites from the 8,396-site pool.
 
 ## How the grid works
 
