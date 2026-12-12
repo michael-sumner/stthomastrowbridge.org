@@ -1,0 +1,202 @@
+[
+  {
+    "tournament": 1,
+    "winner": "christchurchmayfair.org",
+    "winner_score": 87.0,
+    "persona_wins": 8,
+    "runner_up": "www.sterkenwaldschurch.org",
+    "runner_up_score": 77.0,
+    "field": [
+      "christchurchmayfair.org",
+      "www.sterkenwaldschurch.org",
+      "www.gracechurchdulwich.org",
+      "www.stgeorgetoddington.org.uk",
+      "springfieldchurch.org.uk",
+      "christchurchcheltenham.base44.app",
+      "www.plattchurch.org",
+      "allsaintschurchorton.com",
+      "www.whittlewoodparishes.org.uk",
+      "www.stanwixchurch.org"
+    ]
+  },
+  {
+    "tournament": 2,
+    "winner": "www.sterkenwaldschurch.org",
+    "winner_score": 87.0,
+    "persona_wins": 8,
+    "runner_up": "www.gracechurchdulwich.org",
+    "runner_up_score": 70.0,
+    "field": [
+      "www.sterkenwaldschurch.org",
+      "www.gracechurchdulwich.org",
+      "www.stgeorgetoddington.org.uk",
+      "springfieldchurch.org.uk",
+      "christchurchcheltenham.base44.app",
+      "www.plattchurch.org",
+      "allsaintschurchorton.com",
+      "www.whittlewoodparishes.org.uk",
+      "www.stanwixchurch.org",
+      "www.stmargaretsburnage.org.uk"
+    ]
+  },
+  {
+    "tournament": 3,
+    "winner": "www.gracechurchdulwich.org",
+    "winner_score": 80.0,
+    "persona_wins": 6,
+    "runner_up": "www.stgeorgetoddington.org.uk",
+    "runner_up_score": 69.0,
+    "field": [
+      "www.gracechurchdulwich.org",
+      "www.stgeorgetoddington.org.uk",
+      "springfieldchurch.org.uk",
+      "christchurchcheltenham.base44.app",
+      "www.plattchurch.org",
+      "allsaintschurchorton.com",
+      "www.whittlewoodparishes.org.uk",
+      "www.stanwixchurch.org",
+      "www.stmargaretsburnage.org.uk",
+      "www.stjohnsdoddington.org"
+    ]
+  },
+  {
+    "tournament": 4,
+    "winner": "www.stgeorgetoddington.org.uk",
+    "winner_score": 77.0,
+    "persona_wins": 3,
+    "runner_up": "springfieldchurch.org.uk",
+    "runner_up_score": 68.0,
+    "field": [
+      "www.stgeorgetoddington.org.uk",
+      "springfieldchurch.org.uk",
+      "christchurchcheltenham.base44.app",
+      "www.plattchurch.org",
+      "allsaintschurchorton.com",
+      "www.whittlewoodparishes.org.uk",
+      "www.stanwixchurch.org",
+      "www.stmargaretsburnage.org.uk",
+      "www.stjohnsdoddington.org",
+      "www.allsaintshunmanby.org.uk"
+    ]
+  },
+  {
+    "tournament": 5,
+    "winner": "springfieldchurch.org.uk",
+    "winner_score": 73.0,
+    "persona_wins": 6,
+    "runner_up": "christchurchcheltenham.base44.app",
+    "runner_up_score": 69.0,
+    "field": [
+      "springfieldchurch.org.uk",
+      "christchurchcheltenham.base44.app",
+      "www.plattchurch.org",
+      "allsaintschurchorton.com",
+      "www.whittlewoodparishes.org.uk",
+      "www.stanwixchurch.org",
+      "www.stmargaretsburnage.org.uk",
+      "www.stjohnsdoddington.org",
+      "www.allsaintshunmanby.org.uk",
+      "boxgrovepriory.co.uk"
+    ]
+  },
+  {
+    "tournament": 6,
+    "winner": "christchurchcheltenham.base44.app",
+    "winner_score": 75.0,
+    "persona_wins": 2,
+    "runner_up": "www.plattchurch.org",
+    "runner_up_score": 72.0,
+    "field": [
+      "christchurchcheltenham.base44.app",
+      "www.plattchurch.org",
+      "allsaintschurchorton.com",
+      "www.whittlewoodparishes.org.uk",
+      "www.stanwixchurch.org",
+      "www.stmargaretsburnage.org.uk",
+      "www.stjohnsdoddington.org",
+      "www.allsaintshunmanby.org.uk",
+      "boxgrovepriory.co.uk",
+      "stowminster.co.uk"
+    ]
+  },
+  {
+    "tournament": 7,
+    "winner": "www.plattchurch.org",
+    "winner_score": 76.0,
+    "persona_wins": 6,
+    "runner_up": "allsaintschurchorton.com",
+    "runner_up_score": 68.0,
+    "field": [
+      "www.plattchurch.org",
+      "allsaintschurchorton.com",
+      "www.whittlewoodparishes.org.uk",
+      "www.stanwixchurch.org",
+      "www.stmargaretsburnage.org.uk",
+      "www.stjohnsdoddington.org",
+      "www.allsaintshunmanby.org.uk",
+      "boxgrovepriory.co.uk",
+      "stowminster.co.uk",
+      "www.faithinourvillage.org"
+    ]
+  },
+  {
+    "tournament": 8,
+    "winner": "allsaintschurchorton.com",
+    "winner_score": 75.0,
+    "persona_wins": 2,
+    "runner_up": "www.stmargaretsburnage.org.uk",
+    "runner_up_score": 72.5,
+    "field": [
+      "allsaintschurchorton.com",
+      "www.whittlewoodparishes.org.uk",
+      "www.stanwixchurch.org",
+      "www.stmargaretsburnage.org.uk",
+      "www.stjohnsdoddington.org",
+      "www.allsaintshunmanby.org.uk",
+      "boxgrovepriory.co.uk",
+      "stowminster.co.uk",
+      "www.faithinourvillage.org",
+      "www.stgileschurch.co.uk"
+    ]
+  },
+  {
+    "tournament": 9,
+    "winner": "www.stanwixchurch.org",
+    "winner_score": 78.5,
+    "persona_wins": 1,
+    "runner_up": "www.stmargaretsburnage.org.uk",
+    "runner_up_score": 75.5,
+    "field": [
+      "www.whittlewoodparishes.org.uk",
+      "www.stanwixchurch.org",
+      "www.stmargaretsburnage.org.uk",
+      "www.stjohnsdoddington.org",
+      "www.allsaintshunmanby.org.uk",
+      "boxgrovepriory.co.uk",
+      "stowminster.co.uk",
+      "www.faithinourvillage.org",
+      "www.stgileschurch.co.uk",
+      "www.stjohnsoldmalden.org.uk"
+    ]
+  },
+  {
+    "tournament": 10,
+    "winner": "www.stanwixchurch.org",
+    "winner_score": 82.0,
+    "persona_wins": 3,
+    "runner_up": "www.stmargaretsburnage.org.uk",
+    "runner_up_score": 79.0,
+    "field": [
+      "www.stanwixchurch.org",
+      "www.stmargaretsburnage.org.uk",
+      "www.stjohnsdoddington.org",
+      "www.allsaintshunmanby.org.uk",
+      "boxgrovepriory.co.uk",
+      "stowminster.co.uk",
+      "www.faithinourvillage.org",
+      "www.stgileschurch.co.uk",
+      "www.stjohnsoldmalden.org.uk",
+      "www.stpauloldford.com"
+    ]
+  }
+]

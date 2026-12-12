@@ -1,0 +1,119 @@
+{
+  "name": "FINAL: sites to model the St Thomas' Trowbridge redesign on",
+  "criteria": [
+    "navigation clarity",
+    "family relevance",
+    "call to action strength",
+    "homepage design",
+    "accessibility",
+    "modern feel"
+  ],
+  "candidates": {
+    "christchurchmayfair.org": [
+      9,
+      9,
+      9,
+      9,
+      6,
+      7
+    ],
+    "www.sterkenwaldschurch.org": [
+      9,
+      9,
+      8,
+      9,
+      6,
+      7
+    ],
+    "www.stanwixchurch.org": [
+      6,
+      8,
+      8,
+      9,
+      6,
+      6
+    ]
+  },
+  "personas": {
+    "Young parent": [
+      0.25,
+      0.3,
+      0.15,
+      0.15,
+      0.1,
+      0.05
+    ],
+    "Unchurched 20-something": [
+      0.2,
+      0.15,
+      0.3,
+      0.15,
+      0.05,
+      0.15
+    ],
+    "Accessibility advocate": [
+      0.2,
+      0.1,
+      0.1,
+      0.1,
+      0.45,
+      0.05
+    ],
+    "Mobile skimmer": [
+      0.25,
+      0.1,
+      0.2,
+      0.2,
+      0.1,
+      0.15
+    ],
+    "Church regular": [
+      0.15,
+      0.15,
+      0.1,
+      0.2,
+      0.1,
+      0.3
+    ],
+    "Sceptic (never churchgoer)": [
+      0.3,
+      0.15,
+      0.15,
+      0.1,
+      0.1,
+      0.2
+    ],
+    "Design critic": [
+      0.1,
+      0.05,
+      0.1,
+      0.35,
+      0.1,
+      0.3
+    ],
+    "Vestry chair (pragmatist)": [
+      0.3,
+      0.2,
+      0.15,
+      0.1,
+      0.15,
+      0.1
+    ],
+    "Youth worker": [
+      0.15,
+      0.4,
+      0.2,
+      0.1,
+      0.1,
+      0.05
+    ],
+    "Copy editor": [
+      0.35,
+      0.1,
+      0.2,
+      0.15,
+      0.1,
+      0.1
+    ]
+  }
+}
