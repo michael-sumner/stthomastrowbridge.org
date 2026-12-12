@@ -196,7 +196,14 @@ def run_batch(path: str, index: int) -> tuple[list[dict], list[tuple[str, bytes]
 
 
 def append_records(records: list[dict]) -> None:
-    """Merge by URL so a retry replaces rather than duplicates."""
+    """Merge into the analysis file, keeping every record already there.
+
+    Keyed on norm_url, not the raw URL: the browser reports the URL it ended on
+    after redirects, so a record for `http://example.co.uk` can come back as
+    `https://www.example.co.uk/`. Keying on the raw string meant each batch
+    rewrote the file with only its own 25 records, discarding everything before
+    it — the sweep appeared to succeed while the dataset shrank.
+    """
     existing: dict[str, dict] = {}
     if os.path.exists(OUT_JSONL):
         with open(OUT_JSONL, encoding="utf-8") as fh:
@@ -208,9 +215,9 @@ def append_records(records: list[dict]) -> None:
                     rec = json.loads(line)
                 except json.JSONDecodeError:
                     continue
-                existing[rec.get("url", "")] = rec
+                existing[norm_url(rec.get("url", ""))] = rec
     for rec in records:
-        existing[rec.get("url", "")] = rec
+        existing[norm_url(rec.get("url", ""))] = rec
     tmp = OUT_JSONL + ".tmp"
     with open(tmp, "w", encoding="utf-8") as fh:
         for url in sorted(existing):

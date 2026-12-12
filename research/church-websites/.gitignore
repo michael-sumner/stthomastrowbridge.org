@@ -3,3 +3,4 @@ __pycache__/
 run-all.log
 run-final.log
 run-progress.json
+run-full.log

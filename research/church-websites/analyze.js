@@ -148,14 +148,37 @@ async function openIgnoringErrors(url) {
   }
 }
 
+// Chrome's error page is not a real result. Loading sites back to back makes the
+// browser fail intermittently, and recording the error page as a successful
+// visit marks the site as done so it is never retried.
+const ERROR_PAGE = /^chrome-error:\/\/|^about:blank$/;
+
 for (let i = 0; i < urls.length; i++) {
   const url = urls[i];
   const rec = { index: i, url, ok: false };
   try {
-    const tab = await openIgnoringErrors(url);
+    let tab = await openIgnoringErrors(url);
     // 600ms settle measured as sufficient; 1500ms cost ~1s per site for no
     // measurable gain in extraction quality.
     await sleep(SETTLE_MS);
+
+    // Retry once when the load failed, after a longer pause for the browser to
+    // recover between navigations.
+    if (ERROR_PAGE.test(page.url ? page.url() || "" : "") || !page.url) {
+      await sleep(2000);
+      tab = await openIgnoringErrors(url);
+      await sleep(SETTLE_MS);
+    }
+
+    const landed = page.url ? page.url() || "" : "";
+    if (ERROR_PAGE.test(landed)) {
+      rec.ok = false;
+      rec.error = "error page";
+      results.push(rec);
+      console.log(`[${i + 1}/${urls.length}] FAIL ${url} (error page)`);
+      continue;
+    }
+
     const data = await page.evaluate(EXTRACT);
     Object.assign(rec, data, { ok: true });
 

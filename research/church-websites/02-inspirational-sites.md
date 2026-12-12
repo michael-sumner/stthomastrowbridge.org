@@ -1,6 +1,6 @@
 # Inspirational church websites: doing most things right
 
-**Generated:** from `scored.jsonl`, 5372 analysed church websites.
+**Generated:** from `scored.jsonl`, 5399 analysed church websites.
 **Threshold:** the top 25 by score out of 100.
 **Market average:** 50.7/100 (median 53).
 
@@ -12,7 +12,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 | --- | --- | --- |
 | newcomer navigation | 71% | 100% |
 | families at top level | 33% | 88% |
-| short menu (≤8 items) | 25% | 84% |
+| short menu (≤8 items) | 25% | 88% |
 | action-led CTA text | 35% | 100% |
 | two or more CTAs | 54% | 100% |
 | worship times in menu | 82% | 100% |
@@ -165,7 +165,18 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Calls to action:** “contact”; “livestream”; “newsletter”; “this sunday”; “meet some of the team here”
 - **Does well:** newcomer navigation, families at top level, short menu (≤8 items), action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
 
-### 14. St Peter & St Paul Abington
+### 14. St Lukes Widnes
+
+
+- **URL:** https://www.st-luke.co.uk/
+- **Score:** 88/100
+- **Menu:** 8 top-level items, 50 links total
+- **Homepage:** 357 words, 19 images, 4 CTAs
+- **Top-level menu:** Giving · What's On · Information · Contact Us · Gallery · How We Run The Church · Repair and Regeneration Appeal · Nature & Heritage Day
+- **Calls to action:** “donate”; “prayers & sermons”; “how to find us”; “contact us”
+- **Does well:** newcomer navigation, families at top level, short menu (≤8 items), action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
+
+### 15. St Peter & St Paul Abington
 
 
 - **URL:** https://www.abingtonchurch.org.uk/
@@ -176,7 +187,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Calls to action:** “contact”; “giving”
 - **Does well:** newcomer navigation, families at top level, short menu (≤8 items), action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
 
-### 15. St Paul Old Ford | Loving God, seeking transformation
+### 16. St Paul Old Ford | Loving God, seeking transformation
 
 
 - **URL:** https://www.stpauloldford.com/
@@ -187,7 +198,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Calls to action:** “1”; “2”; “3”; “4”; “5”
 - **Does well:** newcomer navigation, families at top level, short menu (≤8 items), action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
 
-### 16. Home | stbarnabasworcester
+### 17. Home | stbarnabasworcester
 
 
 - **URL:** https://www.stbarnabaschurchworcester.co.uk/
@@ -198,7 +209,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Calls to action:** “this week's pewslip”; “latest magazine”; “donate”; “privacy notice”
 - **Does well:** newcomer navigation, families at top level, short menu (≤8 items), action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
 
-### 17. Christ Church Mayfair
+### 18. Christ Church Mayfair
 
 
 - **URL:** https://christchurchmayfair.org/
@@ -210,7 +221,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Does well:** newcomer navigation, families at top level, short menu (≤8 items), action-led CTA text, two or more CTAs, worship times in menu, homepage imagery
 - **Gaps:** dated news visible
 
-### 18. St. George of England Parish Church, Toddington - St George of England Church, Toddington
+### 19. St. George of England Parish Church, Toddington - St George of England Church, Toddington
 
 
 - **URL:** https://www.stgeorgetoddington.org.uk/
@@ -222,7 +233,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Does well:** newcomer navigation, families at top level, short menu (≤8 items), action-led CTA text, two or more CTAs, worship times in menu, homepage imagery
 - **Gaps:** dated news visible
 
-### 19. St Andrew's Psalter Lane Church, Sheffield, Nether Edge, S11
+### 20. St Andrew's Psalter Lane Church, Sheffield, Nether Edge, S11
 
 
 - **URL:** https://www.standrewspsalterlane.org.uk/
@@ -234,7 +245,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Does well:** newcomer navigation, families at top level, action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
 - **Gaps:** short menu (≤8 items)
 
-### 20. Church of England Services | St John's the Baptist Old Malden Church of England | Old Malden
+### 21. Church of England Services | St John's the Baptist Old Malden Church of England | Old Malden
 
 
 - **URL:** https://www.stjohnsoldmalden.org.uk/
@@ -246,7 +257,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Does well:** newcomer navigation, families at top level, action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
 - **Gaps:** short menu (≤8 items)
 
-### 21. The Priory Church of St Mary and St Blaise Boxgrove, Chichester
+### 22. The Priory Church of St Mary and St Blaise Boxgrove, Chichester
 
 
 - **URL:** https://boxgrovepriory.co.uk/
@@ -258,7 +269,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Does well:** newcomer navigation, short menu (≤8 items), action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
 - **Gaps:** families at top level
 
-### 22. Springfield Church WallingtonSpringfield Church
+### 23. Springfield Church WallingtonSpringfield Church
 
 
 - **URL:** https://springfieldchurch.org.uk/
@@ -270,7 +281,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Does well:** newcomer navigation, short menu (≤8 items), action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
 - **Gaps:** families at top level
 
-### 23. St Francis Mackworth | Church in Mackworth, Derby
+### 24. St Francis Mackworth | Church in Mackworth, Derby
 
 
 - **URL:** https://stfmackworth.org/
@@ -282,7 +293,7 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Does well:** newcomer navigation, families at top level, action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
 - **Gaps:** short menu (≤8 items)
 
-### 24. Welcome to Stow Minster
+### 25. Welcome to Stow Minster
 
 
 - **URL:** https://stowminster.co.uk/
@@ -294,23 +305,11 @@ These sites pass the criteria that the majority fail. Copy them first.
 - **Does well:** newcomer navigation, short menu (≤8 items), action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
 - **Gaps:** families at top level
 
-### 25. St Hugh's Church, Luton
-
-
-- **URL:** https://www.sthughs.org.uk/
-- **Score:** 85/100
-- **Menu:** 8 top-level items, 103 links total
-- **Homepage:** 486 words, 10 images, 16 CTAs
-- **Top-level menu:** Learn more · Got it! · Calendar · Giving · Online Church · Welcome · Sundays · Talks
-- **Calls to action:** “got it!”; “i'm new!”; “tell me more”; “ministries”; “children & youth”
-- **Does well:** newcomer navigation, families at top level, action-led CTA text, two or more CTAs, worship times in menu, dated news visible, homepage imagery
-- **Gaps:** short menu (≤8 items)
-
 ## What the leaders share
 
 - **newcomer navigation** — 100% of these, 71% of the market.
 - **families at top level** — 88% of these, 33% of the market.
-- **short menu (≤8 items)** — 84% of these, 25% of the market.
+- **short menu (≤8 items)** — 88% of these, 25% of the market.
 - **action-led CTA text** — 100% of these, 35% of the market.
 - **two or more CTAs** — 100% of these, 54% of the market.
 - **worship times in menu** — 100% of these, 82% of the market.
