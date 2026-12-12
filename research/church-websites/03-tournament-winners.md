@@ -235,6 +235,12 @@ the market's central failure.
 Model the **structure** on Christ Church Mayfair and the **newcomer path** on St
 Erkenwald's Barking. Specifically:
 
+> **Update 2026-12-12:** the parish has decided to use **both** "Families" and
+> "Kids and Youth" as separate menu items rather than choosing between them, so
+> the menu is now eight items. `redesign/03-structure-and-homepage.md` reflects
+> this. Points 1 and 2 below describe the seven-item proposal as it stood when
+> this research was written.
+
 1. Keep the seven-item menu from `redesign/03`.
 2. Add **"Families"** and consider splitting out **"Students"** or **"Young
    People"** as its own item, following Mayfair.
