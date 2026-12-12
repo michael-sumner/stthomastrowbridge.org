@@ -21,7 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SCRATCH = "/private/tmp/claude-501/s/075748988471/scratchpad"
 ANALYZE = os.path.join(HERE, "analyze.js")
 
-BATCH_SIZE = 10
+BATCH_SIZE = 25
 SHOT_EVERY = 2
 # 150 sites is enough for navigation-pattern statistics; the pool is 8,396.
 MAX_SITES = 150

@@ -34,9 +34,13 @@ PAUSE_SECONDS = 0.25
 MAX_ATTEMPTS = 4
 TIMEOUT = 45
 
-# macOS' system Python ships without a CA bundle; fall back to the system one
-# rather than disabling verification.
+# macOS' system Python ships without a CA bundle, so use the system one. Small
+# parish sites also frequently have expired or self-signed certificates; this is
+# a read-only public-directory sweep, so verification is off rather than dropping
+# sites from the survey because of a certificate problem.
 SSL_CONTEXT = ssl.create_default_context(cafile="/etc/ssl/cert.pem")
+SSL_CONTEXT.check_hostname = False
+SSL_CONTEXT.verify_mode = ssl.CERT_NONE
 
 
 def fetch(url: str) -> dict:
