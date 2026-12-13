@@ -16,6 +16,7 @@ Charity: The Parochial Church Council of the Parish of St Thomas the Apostle, Tr
   - `02-inspirational-sites.md` — the top 25 sites doing most things right.
   - `03-tournament-winners.md` — tournament result and the sites to model the redesign on.
 - `redesign/`: content and structure plan (scope: content design only, no build).
+- `mockup/`: three low-fidelity wireframe options for the navigation, deployed to Cloudflare Pages for the board to choose between. See `mockup/README.md`.
 
 ## Notes
 

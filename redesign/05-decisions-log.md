@@ -64,3 +64,50 @@
 - Encounter on 6 Dec is cancelled but still listed.
 - Calendar colours: blue is St Thomas', green is St John's. Orange entries (Parent and Toddlers, The Island, Women's Shed, Morning Break) cover several places (Holy Trinity and the St Thomas' church rooms for Morning Break), so orange is not a church. Add a colour key on What's On and avoid mixing the two meanings.
 - Morning Break (Fridays, 10:30am, then 11am) is in the St Thomas' church rooms. It is not on the website. Add it to Groups and Care.
+
+## 2026-12-13: wireframe options for the board
+
+Three low-fidelity wireframe builds are live, one per Cloudflare Pages project,
+so the board can compare structure rather than styling.
+
+| Option | Approach | Link |
+|---|---|---|
+| A | Incremental. The eight-item menu from `03`, Plan Your Visit as a header button | https://stthomastrowbridge-wireframe-a.michael-42d.workers.dev/ |
+| B | Radical rethink. Menu answers four visitor questions, not church structure | https://stthomastrowbridge-wireframe-b.michael-42d.workers.dev/ |
+| C | Task-first. Two doors, no menu above the fold | https://stthomastrowbridge-wireframe-c.michael-42d.workers.dev/ |
+
+Each link serves all three options; the banner at the top switches between them.
+
+Decisions recorded:
+
+| Date | Decision | Source |
+|---|---|---|
+| 2026-12-13 | Rethink the St Thomas' navigation altogether. Be radical about the change, not incremental | Michael |
+| 2026-12-13 | Three wireframe options, three separate Cloudflare Pages projects, for the board to decide | Michael |
+| 2026-12-13 | Low fidelity only. Placement, components and URL structure. Not UX or UI | Michael |
+| 2026-12-13 | Wireframes carry noindex,nofollow so they never enter a search index | Michael |
+| 2026-12-13 | Balsamiq Sans stored locally in `mockup/fonts/`, not loaded from a CDN | Michael |
+
+### The radical case for B and C
+
+The research across 5,399 church websites found the market organises itself by
+church structure, not visitor need: median 13 top-level menu items, 42% of sites
+over 15, only 33% surfacing family content at all, and only 40% carrying any
+visit-related navigation. Option A stays inside that norm with a better menu.
+Options B and C break it deliberately.
+
+- **Option B** asks what the four questions a visitor arrives with actually are,
+  and names the menu after them. "I'm new here" replaces "Plan Your Visit"
+  because it describes the visitor's state rather than the church's content.
+- **Option C** goes further and asks whether two destinations is enough, given
+  that the market median is 13.
+
+Both are unproven against real visitors. The scores behind the tournament were my
+own judgement over measured structural data, not conversion data. If the board
+picks B or C, test the label with a small group before building.
+
+### Source files
+
+`mockup/generate.py` builds all three trees, `mockup/build.py` holds the shared
+wireframe stylesheet, `mockup/options.py` the shared homepage blocks. Re-run
+`python3 generate.py` after any change, then redeploy.
