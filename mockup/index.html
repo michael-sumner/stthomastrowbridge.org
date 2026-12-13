@@ -142,8 +142,13 @@ nav.main a.cta {
 
 /* Grids for card rows */
 .cards { display: grid; gap: 12px; }
-.cards.two { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-.cards.three { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+/* Explicit column counts. auto-fit with 1fr leaves phantom empty tracks at wide
+   viewports, which showed up as a zero-width third column. */
+.cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 720px) {
+  .cards.two, .cards.three { grid-template-columns: minmax(0, 1fr); }
+}
 
 .note {
   border-left: 4px solid #bbb;

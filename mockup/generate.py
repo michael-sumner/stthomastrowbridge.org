@@ -40,10 +40,16 @@ FOOTER_PAGES = {
 
 def option_links(current: str) -> list[tuple[str, str, bool]]:
     # Root-absolute: these pages are served from the project root and from
-    # subdirectories, so a relative ../ would break on the homepage.
+    # subdirectories, so a relative ../ would break on the homepage. The banner
+    # labels the current option, so skip it rather than linking to itself.
     return [
         (f"Option {k.upper()}", f"/option-{k}/", k == current) for k in "abc"
     ]
+
+
+def banner_links(current: str) -> list[tuple[str, str, bool]]:
+    """Same as option_links, but without the entry for the option you are on."""
+    return [(t, h, c) for t, h, c in option_links(current) if not c]
 
 
 # --------------------------------------------------------------------------
@@ -267,7 +273,8 @@ who we are.</p>
                 ("I want to know what Sunday is like", "The service, the music, the length.", "/sunday/", "See Sunday"),
                 ("I've got children", "Under 11s and 11 to 18s, separately.", "/families/", "Family and under-18s"),
                 ("I already come", "Groups, news, giving, watch online.", "/groups/", "Already part of us"),
-            ]
+            ],
+            "two",  # four cards in two columns reads as 2x2, not 3+1
         )
         + """</div>
 
@@ -449,7 +456,7 @@ def build_option(key: str) -> int:
             utility=utility_for(key),
             cta=cta,
             body=body,
-            option_links=option_links(key),
+            option_links=banner_links(key),
             banner_note=blurb,
         )
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as fh:

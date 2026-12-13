@@ -143,8 +143,13 @@ nav.main a.cta {
 
 /* Grids for card rows */
 .cards { display: grid; gap: 12px; }
-.cards.two { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-.cards.three { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+/* Explicit column counts. auto-fit with 1fr leaves phantom empty tracks at wide
+   viewports, which showed up as a zero-width third column. */
+.cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 720px) {
+  .cards.two, .cards.three { grid-template-columns: minmax(0, 1fr); }
+}
 
 .note {
   border-left: 4px solid #bbb;
@@ -195,7 +200,7 @@ h3 { font-size: 16px; }
 <div class="option-banner">
   <strong>Option A</strong>
   <span>Incremental: the eight-item menu from redesign/03</span>
-  <span style="margin-left:auto"><a href="/option-a/" style="font-weight:700">Option A</a> <a href="/option-b/">Option B</a> <a href="/option-c/">Option C</a></span>
+  <span style="margin-left:auto"><a href="/option-b/">Option B</a> <a href="/option-c/">Option C</a></span>
 </div>
 <header class="site">
   <div class="bar">
@@ -217,7 +222,7 @@ h3 { font-size: 16px; }
   </nav>
 </header>
 <div class="wrap">
-  <p><span class="url">/our-churches/holy-trinity</span></p>
+  <p><span class="url">/our-churches/holy-trinity/</span></p>
 <h1>Holy Trinity</h1><p>Summer services. Home of Parent and Toddlers.</p>
 </div>
 <footer class="site">
