@@ -12,6 +12,7 @@ Every page carries noindex,nofollow so the mockups never enter a search index.
 from __future__ import annotations
 
 import os
+import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -218,6 +219,35 @@ def _is_current(href: str, here: str) -> bool:
     return c == h or c.startswith(h + "/")
 
 
+def _prefix_href(href: str, base: str) -> str:
+    """Rewrite one root-absolute href to sit under the base path."""
+    href = href if href.startswith("/") else "/" + href
+    return base + ("" if href == "/" else href)
+
+
+def prefix(hrefs, base: str):
+    """Rewrite root-absolute hrefs to sit under the project's base path.
+
+    Each option is served from its own path (/option-a/, /layout-1/), but the
+    page definitions list hrefs from the root (/families/). Without this the nav
+    404s on every click, because /families/ does not exist under /option-a/.
+
+    Accepts plain href strings or (label, href, ...) tuples, and returns the
+    same shape.
+    """
+    base = "/" + base.strip("/") if base.strip("/") else ""
+    if not base:
+        return list(hrefs)
+    out = []
+    for item in hrefs:
+        if isinstance(item, tuple):
+            label, href = item[0], item[1]
+            out.append((label, _prefix_href(href, base), *item[2:]))
+        else:
+            out.append(_prefix_href(item, base))
+    return out
+
+
 def page(
     *,
     option: str,
@@ -229,12 +259,20 @@ def page(
     body: str,
     option_links: list[tuple[str, str, bool]],
     banner_note: str,
+    base: str = "",
 ) -> str:
     """Render one wireframe page. nav is (label, href) pairs."""
     # Nav hrefs carry a trailing slash; normalise both sides so the current
     # page highlights on subpages, not just the homepage. A child page also
     # highlights its parent, so /our-churches/st-thomas/ marks "Our Churches".
     here = "/" + slug.strip("/")
+    nav = prefix(nav, base)
+    utility = prefix(utility, base)
+    if cta:
+        cta = (cta[0], _prefix_href(cta[1], base))
+    # Page bodies are authored with root-absolute hrefs; rewrite them too, or
+    # the in-page buttons 404 as well as the navigation.
+    body = re.sub(r'href="(\/(?!\/)[^"]*)"', lambda m: f'href="{prefix([m.group(1)], base)[0]}"', body)
     nav_html = "\n".join(
         f'      <li><a href="{href}"'
         f'{" class=\"active\"" if _is_current(href, here) else ""}'
@@ -287,9 +325,9 @@ def page(
   <p><strong>The Parochial Church Council of the Parish of St Thomas the Apostle, Trowbridge</strong><br>
   Registered charity number 1132916<br>
   St Thomas Church, York Buildings, Trowbridge BA14 8PT</p>
-  <p><a href="/safeguarding/">Safeguarding</a> · <a href="/privacy/">Privacy</a> ·
-  <a href="/accessibility/">Accessibility</a> · <a href="/contact/">Contact</a> ·
-  <a href="/give/">Give</a></p>
+  <p><a href="{base}/safeguarding/">Safeguarding</a> · <a href="{base}/privacy/">Privacy</a> ·
+  <a href="{base}/accessibility/">Accessibility</a> · <a href="{base}/contact/">Contact</a> ·
+  <a href="{base}/give/">Give</a></p>
   <p>Low-fidelity wireframe. Placement and structure only, not visual design.
   Not for indexing.</p>
 </footer>

@@ -428,6 +428,60 @@ def utility_for(option: str) -> list[tuple[str, str]]:
     return UTILITY
 
 
+PLACEHOLDER = """<h1>{title}</h1>
+<div class="box"><span class="label">PLACEHOLDER</span>
+<p>This page exists so the navigation resolves. Its layout comes from the
+page-layout templates, not from this set.</p></div>"""
+
+
+def fill_gaps(root, pages, **kwargs) -> int:
+    """Write a placeholder page for every href that has no page yet.
+
+    Returns the number written. Called after the authored pages so it can see
+    what they link to.
+    """
+    import re as _re
+
+    have = set()
+    for slug in pages:
+        if slug:
+            have.add("/" + slug.strip("/") + "/")
+    have.add("/")
+
+    links = set()
+    for slug, (_title, body) in pages.items():
+        links |= set(_re.findall(r'href="(/[^"#]*)"', body))
+    for _label, href in kwargs["nav"]:
+        links.add(href)
+    for _t, href in kwargs["utility"]:
+        links.add(href)
+    if kwargs["cta"]:
+        links.add(kwargs["cta"][1])
+
+    base = "/" + kwargs["base"].strip("/") + "/"
+    written = 0
+    for href in sorted(links):
+        # Strip the project prefix to get the slug this tree expects.
+        target = href[len(base) :] if href.startswith(base) else href.lstrip("/")
+        target = target.strip("/")
+        if "/" + target + "/" in have or target == "":
+            continue
+        out_dir = os.path.join(root, target)
+        os.makedirs(out_dir, exist_ok=True)
+        title = target.replace("-", " ").replace("/", " / ").title()
+        html = page(
+            title=title,
+            slug=target,
+            body=PLACEHOLDER.format(title=title),
+            **kwargs,
+        )
+        with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as fh:
+            fh.write(html)
+        have.add("/" + target + "/")
+        written += 1
+    return written
+
+
 def build_option(key: str) -> int:
     label, blurb = OPTIONS[key]
     nav = {"a": A_NAV, "b": B_NAV, "c": C_NAV}[key]
@@ -458,10 +512,25 @@ def build_option(key: str) -> int:
             body=body,
             option_links=banner_links(key),
             banner_note=blurb,
+            base=f"option-{key}",
         )
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as fh:
             fh.write(html)
         written += 1
+
+    # Any href the navigation or body points at must resolve, or every click
+    # lands on a 404. Emit a placeholder page for the rest.
+    written += fill_gaps(
+        root,
+        pages,
+        option=label,
+        nav=nav,
+        utility=utility_for(key),
+        cta=cta,
+        option_links=banner_links(key),
+        banner_note=blurb,
+        base=f"option-{key}",
+    )
 
     # _headers keeps noindex even if a page ever loses its meta tag.
     with open(os.path.join(root, "_headers"), "w", encoding="utf-8") as fh:

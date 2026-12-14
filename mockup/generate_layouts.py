@@ -30,9 +30,11 @@ Run:  python3 generate_layouts.py
 from __future__ import annotations
 
 import os
+import re
 import shutil
 
-from build import CSS, box, img
+from build import CSS, _prefix_href, box, img, prefix
+from generate import PLACEHOLDER
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "fonts")
@@ -126,6 +128,18 @@ def render(
     body: str,
 ) -> str:
     here = "/" + slug.strip("/") + "/" if slug.strip("/") else "/"
+    # Each layout is served from /layout-N/, but the page definitions list hrefs
+    # from the root. Rewrite them, or every nav click 404s.
+    base = f"layout-{layout}"
+    nav = prefix(nav, base)
+    utility = prefix(utility, base)
+    if cta:
+        cta = (cta[0], _prefix_href(cta[1], base))
+    body = re.sub(
+        r'href="(\/(?!\/)[^"]*)"',
+        lambda m: f'href="{prefix([m.group(1)], base)[0]}"',
+        body,
+    )
     nav_html = "\n".join(
         f'      <li><a href="{href}"'
         f'{" class=\"active\"" if _is_current(href, here) else ""}'
@@ -176,9 +190,9 @@ def render(
   <p><strong>The Parochial Church Council of the Parish of St Thomas the Apostle, Trowbridge</strong><br>
   Registered charity number 1132916<br>
   St Thomas Church, York Buildings, Trowbridge BA14 8PT</p>
-  <p><a href="/safeguarding/">Safeguarding</a> · <a href="/privacy/">Privacy</a> ·
-  <a href="/accessibility/">Accessibility</a> · <a href="/contact/">Contact</a> ·
-  <a href="/giving/">Give</a></p>
+  <p><a href="/{base}/safeguarding/">Safeguarding</a> · <a href="/{base}/privacy/">Privacy</a> ·
+  <a href="/{base}/accessibility/">Accessibility</a> · <a href="/{base}/contact/">Contact</a> ·
+  <a href="/{base}/giving/">Give</a></p>
   <p>Low-fidelity layout template. Placement and structure only, not visual
   design. Not for indexing.</p>
 </footer>
@@ -586,6 +600,52 @@ def build(layout: str) -> int:
         )
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as fh:
             fh.write(html)
+        written += 1
+
+    # Every href the navigation or body points at must resolve, or the board
+    # clicks through to a 404. Emit a placeholder for the rest.
+    have = {"/" + s.strip("/") + "/" if s else "/" for s in pages}
+    base = f"/layout-{layout}/"
+    wanted = set()
+    for _t, body in pages.values():
+        wanted |= set(re.findall(r'href="(/[^"#]*)"', body))
+    for _label, href in NAV[layout]:
+        wanted.add(f"/layout-{layout}{href}")
+    for _t, href in UTILITY[layout]:
+        wanted.add(f"/layout-{layout}{href}")
+    if CTA[layout]:
+        wanted.add(f"/layout-{layout}{CTA[layout][1]}")
+    # Footer and CTA links live in the template, not the page bodies, so
+    # collect them too.
+    for page_name in ("safeguarding", "privacy", "accessibility", "contact"):
+        wanted.add(f"/layout-{layout}/{page_name}/")
+    wanted.add(f"/layout-{layout}/giving/")
+    for extra in ("plan-your-visit", "sundays", "whats-on", "midweek"):
+        wanted.add(f"/layout-{layout}/{extra}/")
+
+    for href in sorted(wanted):
+        if not href.startswith(base):
+            continue
+        target = href[len(base) :].strip("/")
+        if not target or "/" + target + "/" in have:
+            continue
+        out_dir = os.path.join(root, target)
+        os.makedirs(out_dir, exist_ok=True)
+        title = target.replace("-", " ").replace("/", " / ").title()
+        html = render(
+            layout=layout,
+            banner_note=f"{winner}. {note}",
+            option_links=links,
+            title=title,
+            slug=target,
+            nav=NAV[layout],
+            utility=UTILITY[layout],
+            cta=CTA[layout],
+            body=PLACEHOLDER.format(title=title),
+        )
+        with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as fh:
+            fh.write(html)
+        have.add("/" + target + "/")
         written += 1
 
     with open(os.path.join(root, "_headers"), "w", encoding="utf-8") as fh:
