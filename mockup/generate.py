@@ -451,7 +451,7 @@ def build_option(key: str) -> int:
         html = page(
             option=label,
             title=title,
-            slug="/" + slug if slug else "/",
+            slug=slug or "/",
             nav=nav,
             utility=utility_for(key),
             cta=cta,

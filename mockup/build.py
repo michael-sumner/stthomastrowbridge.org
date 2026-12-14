@@ -280,7 +280,7 @@ def page(
   </nav>
 </header>
 <div class="wrap">
-  <p><span class="url">{slug if slug.endswith('/') else slug + '/'}</span></p>
+  <p><span class="url">{"/" + slug.strip("/") + "/" if slug.strip("/") else "/"}</span></p>
 {body}
 </div>
 <footer class="site">

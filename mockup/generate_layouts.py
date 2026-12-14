@@ -125,7 +125,7 @@ def render(
     cta: tuple[str, str] | None,
     body: str,
 ) -> str:
-    here = "/" + slug.strip("/")
+    here = "/" + slug.strip("/") + "/" if slug.strip("/") else "/"
     nav_html = "\n".join(
         f'      <li><a href="{href}"'
         f'{" class=\"active\"" if _is_current(href, here) else ""}'
