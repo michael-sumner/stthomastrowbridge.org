@@ -533,6 +533,15 @@ front of the board.</p>
 <code>03-tournament-winners.md</code>.</p>
 </div>
 
+<div class="box">
+<span class="label">THIS SET IS HOMEPAGE AND NAVIGATION ONLY</span>
+<p>A, B and C answer one question: what the homepage and the menu should be. The
+subpages here are deliberately stubs.</p>
+<p>For the page-layout templates — what a homepage, a section page and a subpage
+actually look like structurally — see the <a href="/layout-1/">three layout
+templates</a>, one per tournament winner.</p>
+</div>
+
 <div class="note">Every page in all three options carries
 <code>noindex,nofollow</code> in its meta tags, a <code>X-Robots-Tag</code>
 header, and a <code>_headers</code> file, so none of them can be indexed.</div>

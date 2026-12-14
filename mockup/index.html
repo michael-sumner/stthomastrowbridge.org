@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>St Thomas' Trowbridge: three wireframe options</title>
+<title>St Thomas' Trowbridge: three page-layout templates</title>
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="googlebot" content="noindex, nofollow">
 <meta http-equiv="x-robots-tag" content="noindex, nofollow">
@@ -197,56 +197,49 @@ h3 { font-size: 16px; }
 </head>
 <body>
 <div class="wrap">
-<h1>St Thomas' Trowbridge: three wireframe options</h1>
-<p>Low fidelity. Placement, components and site architecture only. Not visual
-design, and not a usability finding.</p>
+<h1>Three page-layout templates</h1>
+<p>Low fidelity. Where components sit, and what the URL structure looks like.
+Not visual design, and not a usability finding.</p>
+
+<p>The <a href="/option-a/">A, B and C wireframes</a> answer a different question:
+what the homepage and navigation should be. This set answers the other one: what
+an actual page looks like structurally.</p>
 
 <div class="box">
-<span class="label">OPTION A</span>
-<h2><a href="option-a/">Incremental: eight items</a></h2>
-<p>The menu proposed in <code>redesign/03</code>, rebuilt with Families and Kids
-and Youth as separate items. Plan Your Visit becomes a persistent header button.
-Service time and address move into the utility bar.</p>
-<p><strong>Menu:</strong> Plan Your Visit, Families, Kids and Youth, What's On,
-Our Churches, Groups and Care, Weddings Baptisms and Funerals, About Us.</p>
+<span class="label">LAYOUT 1</span>
+<h2><a href="layout-1/">Christ Church Mayfair</a> — tournament winner, 20 of 20</h2>
+<p>Six-item menu, Families and Students at the top level, people in the hero, two
+action-shaped CTAs. Templates for a homepage, a section page and a subpage.</p>
+<p><strong>Pages:</strong> Home, About Us (section), Our Team (subpage), Contact,
+Safeguarding.</p>
 </div>
 
 <div class="box">
-<span class="label">OPTION B</span>
-<h2><a href="option-b/">Radical rethink: four questions</a></h2>
-<p>The menu stops describing church structure and starts describing the four
-questions a visitor arrives with. <em>I'm new here</em> replaces <em>Plan Your
-Visit</em> as the label, because it names the visitor's state rather than the
-church's content.</p>
-<p><strong>Menu:</strong> I'm new here, Sunday, Family and under-18s, Already
-part of us, Plan something.</p>
+<span class="label">LAYOUT 2</span>
+<h2><a href="layout-2/">St Erkenwald's Barking</a> — runner-up, 10 of 20</h2>
+<p>Persistent Plan your visit header button, service time and address in the
+utility bar on every page, reassurance line, live event card with a countdown.</p>
+<p><strong>Pages:</strong> Home, Sundays (section), All Age Worship (subpage),
+Contact, Safeguarding.</p>
 </div>
 
 <div class="box">
-<span class="label">OPTION C</span>
-<h2><a href="option-c/">Task-first: two doors</a></h2>
-<p>The homepage asks one question: are you coming, or are you already here?
-Two large destinations, everything else one click away. Tests whether two menu
-items is workable when the market median is 13.</p>
-<p><strong>Menu:</strong> Come on a Sunday, With children, Life events, About
-the parish.</p>
+<span class="label">LAYOUT 3</span>
+<h2><a href="layout-3/">Stanwix Parish</a> — third place, 0 of 20</h2>
+<p>Eight-item menu, Children and Youth at the top level. Included because the
+tournament put it in the final three, and the board may want to see what a
+structurally sound but unremarkable layout looks like beside the other two.</p>
+<p><strong>Pages:</strong> Home, Worship (section), Sunday Worship (subpage),
+Contact, Safeguarding.</p>
 </div>
 
-<div class="box">
-<span class="label">WHAT THE RESEARCH SUPPORTS</span>
-<p>Across 5,399 scored church websites: median menu is 13 top-level items; only
-33% surface family content at all; only 40% carry any visit-related navigation;
-26% of early-batch sites had no call to action on the homepage. Options B and C
-are deliberate departures from that norm, which is the point of putting them in
-front of the board.</p>
-<p>Sources: <code>research/church-websites/01-website-research.md</code>,
-<code>02-inspirational-sites.md</code>,
-<code>03-tournament-winners.md</code>.</p>
-</div>
+<div class="note">Every page carries <code>noindex,nofollow</code> in its meta
+tags, so none of these can be indexed. Note that the newer Cloudflare Pages API
+did not apply the <code>_headers</code> file, so the meta tags are what actually
+carry the noindex.</div>
 
-<div class="note">Every page in all three options carries
-<code>noindex,nofollow</code> in its meta tags, a <code>X-Robots-Tag</code>
-header, and a <code>_headers</code> file, so none of them can be indexed.</div>
+<p>Sources: <code>research/church-websites/03-tournament-winners.md</code>,
+<code>01-website-research.md</code>.</p>
 </div>
 </body>
 </html>
