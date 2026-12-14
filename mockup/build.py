@@ -205,6 +205,19 @@ h3 { font-size: 16px; }
 """
 
 
+def _is_current(href: str, here: str) -> bool:
+    """True when `here` is `href` or sits beneath it.
+
+    Both sides are normalised to a leading and trailing slash, so a child page
+    highlights the parent nav item and the homepage does not match everything.
+    """
+    h = "/" + href.strip("/")
+    c = "/" + here.strip("/")
+    if h == "/":
+        return c == "/"
+    return c == h or c.startswith(h + "/")
+
+
 def page(
     *,
     option: str,
@@ -218,8 +231,14 @@ def page(
     banner_note: str,
 ) -> str:
     """Render one wireframe page. nav is (label, href) pairs."""
+    # Nav hrefs carry a trailing slash; normalise both sides so the current
+    # page highlights on subpages, not just the homepage. A child page also
+    # highlights its parent, so /our-churches/st-thomas/ marks "Our Churches".
+    here = "/" + slug.strip("/")
     nav_html = "\n".join(
-        f'      <li><a href="{href}"{" class=\"active\"" if href == slug else ""}>{label}</a></li>'
+        f'      <li><a href="{href}"'
+        f'{" class=\"active\"" if _is_current(href, here) else ""}'
+        f'>{label}</a></li>'
         for label, href in nav
     )
     cta_html = (
