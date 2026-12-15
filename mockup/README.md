@@ -19,6 +19,14 @@ An earlier version used six separate projects, one per tree. Each deployed the
 whole folder, so they all served identical content. They were consolidated and
 the six old ones deleted on 2026-12-15.
 
+## Header on every page
+
+- The logo links to the homepage of its tree.
+- **Home** is the first menu item, in all six trees. It is in addition to the menu
+  counts below (Option A is still the eight items from `redesign/03`; the header
+  shows Home plus those eight, plus the Plan your visit button).
+- Home highlights on the homepage only.
+
 ## The three options
 
 ### Option A — incremental

@@ -123,3 +123,15 @@ Why the change: clicking through to `/layout-1/about/` looped. A redirect-stub
 script had overwritten 45 real layout pages with pages that redirected to
 themselves. The earlier checks only tested for a 200 status and a noindex tag, so
 they passed. `mockup/check_site.py` now runs before every deploy.
+
+### 2026-12-16: Home link and clickable logo
+
+| Date | Decision | Source |
+|---|---|---|
+| 2026-12-16 | Every wireframe header has a "Home" item as the first menu entry, in all six trees (best practice) | Michael |
+| 2026-12-16 | The logo links to the homepage of its tree | Michael |
+
+Home is extra to the menu counts quoted elsewhere. Option A is still the eight
+items from `03`; Home makes the header show nine, plus the Plan your visit button.
+Home highlights on the homepage only. It is the root every page sits under, so a
+prefix match would have highlighted it everywhere.

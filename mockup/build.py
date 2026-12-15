@@ -103,6 +103,8 @@ header.site {
   font-size: 13px;
   color: #555;
 }
+a.logo { color: inherit; text-decoration: none; display: inline-block; }
+a.logo:hover { background: #e8e8e4; border-style: solid; }
 .logo {
   border: 2px dashed #9a9a9a;
   padding: 6px 12px;
@@ -206,7 +208,7 @@ h3 { font-size: 16px; }
 """
 
 
-def _is_current(href: str, here: str) -> bool:
+def _is_current(href: str, here: str, exact: bool = False) -> bool:
     """True when `here` is `href` or sits beneath it.
 
     Both sides are normalised to a leading and trailing slash, so a child page
@@ -216,6 +218,8 @@ def _is_current(href: str, here: str) -> bool:
     c = "/" + here.strip("/")
     if h == "/":
         return c == "/"
+    if exact:
+        return c == h
     return c == h or c.startswith(h + "/")
 
 
@@ -274,6 +278,10 @@ def page(
     if base.strip("/"):
         # nav hrefs are prefixed below, so compare against the prefixed location.
         here = "/" + base.strip("/") + ("" if here == "/" else here)
+    # Home first, as best practice. It is the tree root, which every page sits
+    # under, so it must match exactly or it would highlight everywhere.
+    nav = [("Home", "/")] + list(nav)
+    home = _prefix_href("/", base)
     nav = prefix(nav, base)
     utility = prefix(utility, base)
     if cta:
@@ -283,7 +291,7 @@ def page(
     body = re.sub(r'href="(\/(?!\/)[^"]*)"', lambda m: f'href="{prefix([m.group(1)], base)[0]}"', body)
     nav_html = "\n".join(
         f'      <li><a href="{href}"'
-        f'{" class=\"active\"" if _is_current(href, here) else ""}'
+        f'{" class=\"active\"" if _is_current(href, here, exact=(href == home)) else ""}'
         f'>{label}</a></li>'
         for label, href in nav
     )
@@ -316,7 +324,7 @@ def page(
 </div>
 <header class="site">
   <div class="bar">
-    <span class="logo">St Thomas' Trowbridge</span>
+    <a class="logo" href="{home}">St Thomas' Trowbridge</a>
     <span>{utility_html}</span>
   </div>
   <nav class="main">

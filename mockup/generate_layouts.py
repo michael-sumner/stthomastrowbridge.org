@@ -106,11 +106,13 @@ CTA = {
 }
 
 
-def _is_current(href: str, here: str) -> bool:
+def _is_current(href: str, here: str, exact: bool = False) -> bool:
     h = "/" + href.strip("/")
     c = "/" + here.strip("/")
     if h == "/":
         return c == "/"
+    if exact:
+        return c == h
     return c == h or c.startswith(h + "/")
 
 
@@ -132,6 +134,10 @@ def render(
     # Each layout is served from /layout-N/, but the page definitions list hrefs
     # from the root. Rewrite them, or every nav click 404s.
     base = f"layout-{layout}"
+    # Home first, as best practice. It is the tree root, which every page sits
+    # under, so it must match exactly or it would highlight everywhere.
+    nav = [("Home", "/")] + list(nav)
+    home = _prefix_href("/", base)
     nav = prefix(nav, base)
     utility = prefix(utility, base)
     if cta:
@@ -143,7 +149,7 @@ def render(
     )
     nav_html = "\n".join(
         f'      <li><a href="{href}"'
-        f'{" class=\"active\"" if _is_current(href, here) else ""}'
+        f'{" class=\"active\"" if _is_current(href, here, exact=(href == home)) else ""}'
         f'>{label}</a></li>'
         for label, href in nav
     )
@@ -174,7 +180,7 @@ def render(
 </div>
 <header class="site">
   <div class="bar">
-    <span class="logo">St Thomas' Trowbridge</span>
+    <a class="logo" href="{home}">St Thomas' Trowbridge</a>
     <span>{utility_html}</span>
   </div>
   <nav class="main">
