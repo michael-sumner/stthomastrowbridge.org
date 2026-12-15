@@ -72,11 +72,11 @@ so the board can compare structure rather than styling.
 
 | Option | Approach | Link |
 |---|---|---|
-| A | Incremental. The eight-item menu from `03`, Plan Your Visit as a header button | https://stthomastrowbridge-wireframe-a.michael-42d.workers.dev/ |
-| B | Radical rethink. Menu answers four visitor questions, not church structure | https://stthomastrowbridge-wireframe-b.michael-42d.workers.dev/ |
-| C | Task-first. Two doors, no menu above the fold | https://stthomastrowbridge-wireframe-c.michael-42d.workers.dev/ |
+| A | Incremental. The eight-item menu from `03`, Plan Your Visit as a header button | https://stthomastrowbridge-wireframes.michael-42d.workers.dev/option-a/ |
+| B | Radical rethink. Menu answers four visitor questions, not church structure | https://stthomastrowbridge-wireframes.michael-42d.workers.dev/option-b/ |
+| C | Task-first. Two doors, no menu above the fold | https://stthomastrowbridge-wireframes.michael-42d.workers.dev/option-c/ |
 
-Each link serves all three options; the banner at the top switches between them.
+All three are served by one Cloudflare Pages project (`stthomastrowbridge-wireframes`); the landing page also links the three page-layout templates at `/layout-1/`, `/layout-2/` and `/layout-3/`. The banner at the top switches between options.
 
 Decisions recorded:
 
@@ -111,3 +111,15 @@ picks B or C, test the label with a small group before building.
 `mockup/generate.py` builds all three trees, `mockup/build.py` holds the shared
 wireframe stylesheet, `mockup/options.py` the shared homepage blocks. Re-run
 `python3 generate.py` after any change, then redeploy.
+
+### 2026-12-15: consolidated to one project
+
+| Date | Decision | Source |
+|---|---|---|
+| 2026-12-15 | One Cloudflare Pages project instead of six. Each of the six deployed the whole folder, so they served identical content | Michael |
+| 2026-12-15 | No redirect stubs. Pages live at their real URLs | Michael |
+
+Why the change: clicking through to `/layout-1/about/` looped. A redirect-stub
+script had overwritten 45 real layout pages with pages that redirected to
+themselves. The earlier checks only tested for a 200 status and a noindex tag, so
+they passed. `mockup/check_site.py` now runs before every deploy.

@@ -3,18 +3,21 @@
 Low fidelity. **Placement, components and URL structure only.** Not visual
 design, and not a usability finding.
 
-Built 2026-12-13. Three separate Cloudflare Pages projects so the board can
-compare structure rather than styling.
+Built 2026-12-13. One Cloudflare Pages project serves everything, so there is a
+single link to send the board.
 
-| Option | Approach | Link |
+**https://stthomastrowbridge-wireframes.michael-42d.workers.dev/**
+
+The landing page links two sets:
+
+| Set | Question it answers | Trees |
 |---|---|---|
-| A | Incremental: eight-item menu from `redesign/03` | https://stthomastrowbridge-wireframe-a.michael-42d.workers.dev/ |
-| B | Radical rethink: menu answers four visitor questions | https://stthomastrowbridge-wireframe-b.michael-42d.workers.dev/ |
-| C | Task-first: two doors, no menu above the fold | https://stthomastrowbridge-wireframe-c.michael-42d.workers.dev/ |
+| Navigation | What should the homepage and the menu be? | `/option-a/`, `/option-b/`, `/option-c/` |
+| Layout | What does an actual page look like? | `/layout-1/`, `/layout-2/`, `/layout-3/` |
 
-Every link serves all three options. The dark banner at the top switches between
-them, and the navigation inside each option works — click through to see where
-pages sit and what the URL scheme looks like.
+An earlier version used six separate projects, one per tree. Each deployed the
+whole folder, so they all served identical content. They were consolidated and
+the six old ones deleted on 2026-12-15.
 
 ## The three options
 
@@ -94,14 +97,21 @@ Shared across all three: `/contact/`, `/news/`, `/give/`, `/safeguarding/`,
 
 ```bash
 cd mockup
-python3 generate.py
-wrangler pages project create stthomastrowbridge-wireframe-a --production-branch=main
+./deploy.sh
 ```
 
-The create command both provisions and deploys the current directory, which is
-how these were first deployed. `wrangler pages deploy` targets the older Pages
-API and reports the project as missing; use the create command, or
-`wrangler deploy` for the newer Workers-based Pages.
+`deploy.sh` regenerates all six trees and the landing page, runs
+`check_site.py`, stages only the site into `.deploy/`, and runs `wrangler deploy`.
+`wrangler.jsonc` points its assets directory at `.deploy/`, so the generator
+scripts and this README are not published.
+
+`check_site.py` refuses to deploy a build with self-redirects, dead or relative
+links, a wrong heading, a missing anchor target, or a menu that does not
+highlight the current page. A 200-status check cannot see any of those.
+
+Do not add redirect stubs. An earlier attempt wrote meta-refresh pages into the
+trees themselves and overwrote 45 real pages with pages that redirected to their
+own URL, which looped.
 
 ## Indexing
 

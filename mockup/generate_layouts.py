@@ -34,7 +34,6 @@ import re
 import shutil
 
 from build import CSS, _prefix_href, box, img, prefix
-from generate import PLACEHOLDER
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "fonts")
@@ -128,6 +127,8 @@ def render(
     body: str,
 ) -> str:
     here = "/" + slug.strip("/") + "/" if slug.strip("/") else "/"
+    # nav hrefs are prefixed below, so compare against the prefixed location.
+    here = f"/layout-{layout}" + ("/" if here == "/" else here)
     # Each layout is served from /layout-N/, but the page definitions list hrefs
     # from the root. Rewrite them, or every nav click 404s.
     base = f"layout-{layout}"
@@ -524,6 +525,25 @@ L3_SUBPAGE = "\n".join(
     ]
 )
 
+# A page the menu points at but no template was written for. Show the layout's
+# section template with the right heading, so every page in a layout tree shows
+# the layout rather than an empty stub.
+SECTION_BODY = {"1": L1_SECTION, "2": L2_SECTION, "3": L3_SECTION}
+
+def _pretty(slug: str) -> str:
+    """Readable heading from a slug, without str.title() mangling apostrophes."""
+    small = {"and", "of", "the", "on"}
+    words = slug.replace("/", " ").replace("-", " ").split()
+    return " ".join(w if (i and w in small) else w.capitalize() for i, w in enumerate(words))
+
+
+# Slug -> the label the menu uses for it, so a page is headed "What's On" and not
+# "Whats On". Built from each layout's own navigation.
+LABELS = {
+    k: {href.strip("/"): label for label, href in NAV[k]} | {"whats-on": "What's On"}
+    for k in NAV
+}
+
 TEMPLATES = {
     "1": {"": ("Home", L1_HOME), "about": ("About Us", L1_SECTION),
           "about/team": ("Our Team", L1_SUBPAGE)},
@@ -585,6 +605,7 @@ def build(layout: str) -> int:
     pages.update(SHARED)
 
     for slug, (title, body) in pages.items():
+        body = body.replace("Section name", title)
         out_dir = os.path.join(root, slug) if slug else root
         os.makedirs(out_dir, exist_ok=True)
         html = render(
@@ -631,7 +652,7 @@ def build(layout: str) -> int:
             continue
         out_dir = os.path.join(root, target)
         os.makedirs(out_dir, exist_ok=True)
-        title = target.replace("-", " ").replace("/", " / ").title()
+        title = LABELS[layout].get(target) or _pretty(target)
         html = render(
             layout=layout,
             banner_note=f"{winner}. {note}",
@@ -641,7 +662,7 @@ def build(layout: str) -> int:
             nav=NAV[layout],
             utility=UTILITY[layout],
             cta=CTA[layout],
-            body=PLACEHOLDER.format(title=title),
+            body=SECTION_BODY[layout].replace("Section name", title),
         )
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as fh:
             fh.write(html)
@@ -725,8 +746,6 @@ def main() -> int:
         total += n
         print(f"layout-{layout}: {n} pages")
 
-    with open(os.path.join(HERE, "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(INDEX.replace("__CSS__", CSS))
     print(f"{total} pages total")
     return 0
 

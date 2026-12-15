@@ -222,7 +222,12 @@ def _is_current(href: str, here: str) -> bool:
 def _prefix_href(href: str, base: str) -> str:
     """Rewrite one root-absolute href to sit under the base path."""
     href = href if href.startswith("/") else "/" + href
-    return base + ("" if href == "/" else href)
+    # Callers sometimes pass a bare tree name ("layout-2"); without the leading
+    # slash the result is a relative link that 404s from any subdirectory.
+    base = "/" + base.strip("/") if base.strip("/") else ""
+    # The project root keeps its trailing slash: "/layout-1" is a dead link on
+    # hosts that do not redirect to "/layout-1/".
+    return base + href
 
 
 def prefix(hrefs, base: str):
@@ -266,6 +271,9 @@ def page(
     # page highlights on subpages, not just the homepage. A child page also
     # highlights its parent, so /our-churches/st-thomas/ marks "Our Churches".
     here = "/" + slug.strip("/")
+    if base.strip("/"):
+        # nav hrefs are prefixed below, so compare against the prefixed location.
+        here = "/" + base.strip("/") + ("" if here == "/" else here)
     nav = prefix(nav, base)
     utility = prefix(utility, base)
     if cta:
@@ -325,9 +333,9 @@ def page(
   <p><strong>The Parochial Church Council of the Parish of St Thomas the Apostle, Trowbridge</strong><br>
   Registered charity number 1132916<br>
   St Thomas Church, York Buildings, Trowbridge BA14 8PT</p>
-  <p><a href="{base}/safeguarding/">Safeguarding</a> · <a href="{base}/privacy/">Privacy</a> ·
-  <a href="{base}/accessibility/">Accessibility</a> · <a href="{base}/contact/">Contact</a> ·
-  <a href="{base}/give/">Give</a></p>
+  <p><a href="/{base}/safeguarding/">Safeguarding</a> · <a href="/{base}/privacy/">Privacy</a> ·
+  <a href="/{base}/accessibility/">Accessibility</a> · <a href="/{base}/contact/">Contact</a> ·
+  <a href="/{base}/give/">Give</a></p>
   <p>Low-fidelity wireframe. Placement and structure only, not visual design.
   Not for indexing.</p>
 </footer>

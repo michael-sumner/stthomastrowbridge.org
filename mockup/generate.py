@@ -311,7 +311,7 @@ who we are.</p>
         """<h1>I'm new here</h1>
 <p><strong>No pressure. Just come and see.</strong></p>
 
-<div class="box"><span class="label">FIRST SUNDAY: WHAT ACTUALLY HAPPENS</span>
+<div class="box" id="first-sunday"><span class="label">FIRST SUNDAY: WHAT ACTUALLY HAPPENS</span>
 <p>Arrive when you like, within the first ten minutes. Where to sit. Whether
 children stay in the room or come with you. How long it goes on for.</p></div>
 
@@ -460,6 +460,8 @@ def fill_gaps(root, pages, **kwargs) -> int:
 
     base = "/" + kwargs["base"].strip("/") + "/"
     written = 0
+    links = {l.split("#", 1)[0] for l in links}
+    links.discard("")
     for href in sorted(links):
         # Strip the project prefix to get the slug this tree expects.
         target = href[len(base) :] if href.startswith(base) else href.lstrip("/")
@@ -627,9 +629,6 @@ def main() -> int:
         total += n
         print(f"option-{key}: {n} pages")
 
-    with open(os.path.join(HERE, "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(INDEX.replace("__CSS__", CSS))
-    print("index.html written")
     print(f"{total} pages total")
     return 0
 
