@@ -51,6 +51,7 @@
 | 2026-12-10 | PR #4 (`patch-1`) closed unmerged: it duplicated issue #3 (same eight items, unchecked) | Michael |
 | 2026-12-10 | Small Groups page updated with Alison Farnell's text (via Paul Edwards). Issue #5 closed | Issue #5, Michael |
 | 2026-12-10 | The 2017 survey is the starting point of the brief, extended through our discussions | Stephen (#10) |
+| 2026-12-19 | Online giving link added to the live site. Standing Committee asked for a secure donation link; Lyndsey supplied a QR code, decoded to the Give A Little page `https://givealittle.co/c/5KaQSfFCTYDnMVZNJGUBTn` (verified charity, Charity Commission no. 1132916). Placement: new "Giving" section on the homepage after Safeguarding, and a "Giving online" section on `/church-life/giving/` between the plate/cheque paragraph and Bank Transfer. Button "Give online", opens in a new tab. Not in the nav (too many items), hero (wrong for newcomers) or footer (too low priority). Stopgap: ChurchSuite giving is still open with the Treasurer (2026-12-09). Gift Aid online still to confirm | Standing Committee, Michael, issue #10 |
 
 ## Corrections to my earlier findings
 
