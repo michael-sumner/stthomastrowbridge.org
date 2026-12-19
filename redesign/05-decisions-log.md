@@ -65,3 +65,74 @@
 - Encounter on 6 Dec is cancelled but still listed.
 - Calendar colours: blue is St Thomas', green is St John's. Orange entries (Parent and Toddlers, The Island, Women's Shed, Morning Break) cover several places (Holy Trinity and the St Thomas' church rooms for Morning Break), so orange is not a church. Add a colour key on What's On and avoid mixing the two meanings.
 - Morning Break (Fridays, 10:30am, then 11am) is in the St Thomas' church rooms. It is not on the website. Add it to Groups and Care.
+
+## 2026-12-13: wireframe options for the board
+
+Three low-fidelity wireframe builds are live, one per Cloudflare Pages project,
+so the board can compare structure rather than styling.
+
+| Option | Approach | Link |
+|---|---|---|
+| A | Incremental. The eight-item menu from `03`, Plan Your Visit as a header button | https://stthomastrowbridge-wireframes.michael-42d.workers.dev/option-a/ |
+| B | Radical rethink. Menu answers four visitor questions, not church structure | https://stthomastrowbridge-wireframes.michael-42d.workers.dev/option-b/ |
+| C | Task-first. Two doors, no menu above the fold | https://stthomastrowbridge-wireframes.michael-42d.workers.dev/option-c/ |
+
+All three are served by one Cloudflare Pages project (`stthomastrowbridge-wireframes`); the landing page also links the three page-layout templates at `/layout-1/`, `/layout-2/` and `/layout-3/`. The banner at the top switches between options.
+
+Decisions recorded:
+
+| Date | Decision | Source |
+|---|---|---|
+| 2026-12-13 | Rethink the St Thomas' navigation altogether. Be radical about the change, not incremental | Michael |
+| 2026-12-13 | Three wireframe options, three separate Cloudflare Pages projects, for the board to decide | Michael |
+| 2026-12-13 | Low fidelity only. Placement, components and URL structure. Not UX or UI | Michael |
+| 2026-12-13 | Wireframes carry noindex,nofollow so they never enter a search index | Michael |
+| 2026-12-13 | Balsamiq Sans stored locally in `mockup/fonts/`, not loaded from a CDN | Michael |
+
+### The radical case for B and C
+
+The research across 5,399 church websites found the market organises itself by
+church structure, not visitor need: median 13 top-level menu items, 42% of sites
+over 15, only 33% surfacing family content at all, and only 40% carrying any
+visit-related navigation. Option A stays inside that norm with a better menu.
+Options B and C break it deliberately.
+
+- **Option B** asks what the four questions a visitor arrives with actually are,
+  and names the menu after them. "I'm new here" replaces "Plan Your Visit"
+  because it describes the visitor's state rather than the church's content.
+- **Option C** goes further and asks whether two destinations is enough, given
+  that the market median is 13.
+
+Both are unproven against real visitors. The scores behind the tournament were my
+own judgement over measured structural data, not conversion data. If the board
+picks B or C, test the label with a small group before building.
+
+### Source files
+
+`mockup/generate.py` builds all three trees, `mockup/build.py` holds the shared
+wireframe stylesheet, `mockup/options.py` the shared homepage blocks. Re-run
+`python3 generate.py` after any change, then redeploy.
+
+### 2026-12-15: consolidated to one project
+
+| Date | Decision | Source |
+|---|---|---|
+| 2026-12-15 | One Cloudflare Pages project instead of six. Each of the six deployed the whole folder, so they served identical content | Michael |
+| 2026-12-15 | No redirect stubs. Pages live at their real URLs | Michael |
+
+Why the change: clicking through to `/layout-1/about/` looped. A redirect-stub
+script had overwritten 45 real layout pages with pages that redirected to
+themselves. The earlier checks only tested for a 200 status and a noindex tag, so
+they passed. `mockup/check_site.py` now runs before every deploy.
+
+### 2026-12-16: Home link and clickable logo
+
+| Date | Decision | Source |
+|---|---|---|
+| 2026-12-16 | Every wireframe header has a "Home" item as the first menu entry, in all six trees (best practice) | Michael |
+| 2026-12-16 | The logo links to the homepage of its tree | Michael |
+
+Home is extra to the menu counts quoted elsewhere. Option A is still the eight
+items from `03`; Home makes the header show nine, plus the Plan your visit button.
+Home highlights on the homepage only. It is the root every page sits under, so a
+prefix match would have highlighted it everywhere.

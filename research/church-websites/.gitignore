@@ -1,0 +1,6 @@
+# Sweep runtime state and logs; regenerate by running the pipeline.
+__pycache__/
+run-all.log
+run-final.log
+run-progress.json
+run-full.log

@@ -1,0 +1,295 @@
+{
+  "name": "Church website model for St Thomas' redesign",
+  "criteria": [
+    "navigation clarity",
+    "family relevance",
+    "call to action strength",
+    "homepage design",
+    "accessibility",
+    "modern feel"
+  ],
+  "candidates": {
+    "www.stjohnsdoddington.org": [
+      4,
+      8,
+      8,
+      9,
+      6,
+      6
+    ],
+    "allsaintschurchorton.com": [
+      6,
+      8,
+      9,
+      9,
+      5,
+      6
+    ],
+    "www.whittlewoodparishes.org.uk": [
+      6,
+      8,
+      6,
+      9,
+      7,
+      7
+    ],
+    "www.sterkenwaldschurch.org": [
+      9,
+      9,
+      8,
+      9,
+      6,
+      7
+    ],
+    "christchurchcheltenham.base44.app": [
+      6,
+      8,
+      9,
+      9,
+      6,
+      6
+    ],
+    "www.stanwixchurch.org": [
+      6,
+      8,
+      8,
+      9,
+      6,
+      6
+    ],
+    "www.gracechurchdulwich.org": [
+      9,
+      9,
+      8,
+      8,
+      6,
+      6
+    ],
+    "www.emmanueln7.com": [
+      2,
+      8,
+      8,
+      5,
+      4,
+      5
+    ],
+    "www.faithinourvillage.org": [
+      8,
+      9,
+      4,
+      5,
+      6,
+      7
+    ],
+    "www.allsaintshunmanby.org.uk": [
+      6,
+      8,
+      9,
+      4,
+      6,
+      7
+    ],
+    "www.plattchurch.org": [
+      9,
+      9,
+      4,
+      8,
+      8,
+      6
+    ],
+    "www.stgileschurch.co.uk": [
+      8,
+      9,
+      6,
+      5,
+      5,
+      6
+    ],
+    "www.stmargaretsburnage.org.uk": [
+      8,
+      9,
+      8,
+      5,
+      5,
+      7
+    ],
+    "www.st-luke.co.uk": [
+      6,
+      3,
+      8,
+      8,
+      5,
+      6
+    ],
+    "www.abingtonchurch.org.uk": [
+      6,
+      8,
+      4,
+      7,
+      5,
+      6
+    ],
+    "www.stpauloldford.com": [
+      8,
+      9,
+      4,
+      5,
+      5,
+      7
+    ],
+    "www.stbarnabaschurchworcester.co.uk": [
+      6,
+      3,
+      6,
+      4,
+      5,
+      6
+    ],
+    "christchurchmayfair.org": [
+      9,
+      9,
+      9,
+      9,
+      6,
+      7
+    ],
+    "www.stgeorgetoddington.org.uk": [
+      9,
+      9,
+      4,
+      9,
+      6,
+      8
+    ],
+    "www.standrewspsalterlane.org.uk": [
+      2,
+      8,
+      6,
+      9,
+      5,
+      5
+    ],
+    "www.stjohnsoldmalden.org.uk": [
+      2,
+      8,
+      9,
+      9,
+      6,
+      5
+    ],
+    "boxgrovepriory.co.uk": [
+      6,
+      3,
+      8,
+      9,
+      8,
+      6
+    ],
+    "springfieldchurch.org.uk": [
+      9,
+      3,
+      8,
+      9,
+      8,
+      8
+    ],
+    "stfmackworth.org": [
+      2,
+      8,
+      8,
+      7,
+      6,
+      3
+    ],
+    "stowminster.co.uk": [
+      6,
+      5,
+      6,
+      9,
+      8,
+      6
+    ]
+  },
+  "personas": {
+    "Young parent": [
+      0.1,
+      0.45,
+      0.1,
+      0.15,
+      0.1,
+      0.1
+    ],
+    "Unchurched 20-something": [
+      0.3,
+      0.05,
+      0.25,
+      0.1,
+      0.05,
+      0.25
+    ],
+    "Accessibility advocate": [
+      0.1,
+      0.05,
+      0.05,
+      0.05,
+      0.7,
+      0.05
+    ],
+    "Mobile skimmer": [
+      0.15,
+      0.05,
+      0.1,
+      0.1,
+      0.05,
+      0.55
+    ],
+    "Church regular": [
+      0.05,
+      0.1,
+      0.05,
+      0.1,
+      0.05,
+      0.65
+    ],
+    "Sceptic (never churchgoer)": [
+      0.45,
+      0.1,
+      0.1,
+      0.1,
+      0.05,
+      0.2
+    ],
+    "Design critic": [
+      0.05,
+      0.05,
+      0.05,
+      0.45,
+      0.05,
+      0.35
+    ],
+    "Vestry chair (pragmatist)": [
+      0.5,
+      0.2,
+      0.1,
+      0.05,
+      0.1,
+      0.05
+    ],
+    "Youth worker": [
+      0.1,
+      0.55,
+      0.15,
+      0.05,
+      0.1,
+      0.05
+    ],
+    "Copy editor": [
+      0.4,
+      0.05,
+      0.25,
+      0.1,
+      0.1,
+      0.1
+    ]
+  }
+}

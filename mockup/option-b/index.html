@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | St Thomas' Trowbridge wireframe (low fidelity)</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="x-robots-tag" content="noindex, nofollow">
+<style>
+@font-face {
+  font-family: "Balsamiq Sans";
+  src: url("/fonts/BalsamiqSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Balsamiq Sans";
+  src: url("/fonts/BalsamiqSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Balsamiq Sans";
+  src: url("/fonts/BalsamiqSans-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Balsamiq Sans", "Comic Sans MS", cursive, sans-serif;
+  margin: 0;
+  background: #f4f4f2;
+  color: #222;
+  line-height: 1.5;
+}
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px 64px; }
+
+/* Every block is a wireframe box: dashed border, light fill. */
+.box {
+  border: 2px dashed #9a9a9a;
+  background: #fff;
+  padding: 16px;
+  margin: 16px 0;
+}
+.box.solid { border-style: solid; }
+.box h2, .box h3 { margin-top: 0; }
+
+.label {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #777;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* Placeholder image: crossed box, the wireframe convention. */
+.img {
+  border: 2px dashed #9a9a9a;
+  background:
+    linear-gradient(to top right, transparent 49%, #c9c9c9 49%, #c9c9c9 51%, transparent 51%),
+    linear-gradient(to bottom right, transparent 49%, #c9c9c9 49%, #c9c9c9 51%, transparent 51%),
+    #ececea;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-size: 13px;
+  text-align: center;
+  padding: 8px;
+}
+.img.tall { min-height: 260px; }
+
+/* Header and navigation */
+header.site {
+  border-bottom: 3px solid #333;
+  background: #fff;
+  margin-bottom: 8px;
+}
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-bottom: 1px dashed #bbb;
+  font-size: 13px;
+  color: #555;
+}
+a.logo { color: inherit; text-decoration: none; display: inline-block; }
+a.logo:hover { background: #e8e8e4; border-style: solid; }
+.logo {
+  border: 2px dashed #9a9a9a;
+  padding: 6px 12px;
+  font-weight: 700;
+  background: #f0f0ee;
+}
+nav.main { padding: 10px 16px; }
+nav.main ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+nav.main a {
+  display: block;
+  border: 2px dashed #8a8a8a;
+  background: #f7f7f5;
+  padding: 7px 12px;
+  color: #222;
+  text-decoration: none;
+  font-size: 14px;
+}
+nav.main a:hover { background: #e8e8e4; border-style: solid; }
+nav.main a.active { background: #333; color: #fff; border-style: solid; }
+nav.main a.cta {
+  background: #333;
+  color: #fff;
+  border-style: solid;
+  font-weight: 700;
+}
+
+/* Buttons inside page bodies */
+.btn {
+  display: inline-block;
+  border: 2px solid #333;
+  background: #fff;
+  padding: 8px 14px;
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+  margin: 4px 6px 4px 0;
+}
+.btn.primary { background: #333; color: #fff; }
+
+/* Grids for card rows */
+.cards { display: grid; gap: 12px; }
+/* Explicit column counts. auto-fit with 1fr leaves phantom empty tracks at wide
+   viewports, which showed up as a zero-width third column. */
+.cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 720px) {
+  .cards.two, .cards.three { grid-template-columns: minmax(0, 1fr); }
+}
+
+.note {
+  border-left: 4px solid #bbb;
+  padding: 8px 12px;
+  background: #f0f0ee;
+  font-size: 13px;
+  color: #555;
+  margin: 12px 0;
+}
+
+footer.site {
+  border-top: 3px solid #333;
+  margin-top: 32px;
+  padding: 20px 16px;
+  font-size: 13px;
+  color: #555;
+  background: #fff;
+}
+footer.site a { color: #333; }
+
+.url {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  color: #666;
+  background: #ececea;
+  border: 1px dashed #bbb;
+  padding: 2px 6px;
+}
+
+h1 { font-size: 28px; margin: 8px 0; }
+h2 { font-size: 20px; }
+h3 { font-size: 16px; }
+
+.option-banner {
+  background: #333;
+  color: #fff;
+  padding: 8px 16px;
+  font-size: 13px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.option-banner a { color: #fff; }
+</style>
+</head>
+<body>
+<div class="option-banner">
+  <strong>Option B</strong>
+  <span>Radical rethink: four questions, not church structure</span>
+  <span style="margin-left:auto"><a href="/option-a/">Option A</a> <a href="/option-c/">Option C</a></span>
+</div>
+<header class="site">
+  <div class="bar">
+    <a class="logo" href="/option-b/">St Thomas' Trowbridge</a>
+    <span><a href="/option-b/news/">Weekly News</a> · <a href="/option-b/contact/">Contact</a> · <a href="/option-b/search/">Search</a> · <a href="/option-b/contact/">01225 777331</a></span>
+  </div>
+  <nav class="main">
+    <ul>
+            <li><a href="/option-b/" class="active">Home</a></li>
+      <li><a href="/option-b/im-new/">I'm new here</a></li>
+      <li><a href="/option-b/sunday/">Sunday</a></li>
+      <li><a href="/option-b/families/">Family and under-18s</a></li>
+      <li><a href="/option-b/groups/">Already part of us</a></li>
+      <li><a href="/option-b/life-events/">Plan something</a></li>
+      <li><a class="cta" href="/option-b/im-new/#first-sunday">Come on a Sunday</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="wrap">
+  <p><span class="url">/</span></p>
+<div class="box"><span class="label">HERO: ONE QUESTION, ONE ANSWER</span>
+<h1>Never been? Come on a Sunday.</h1>
+<p>Sundays 10.30am, St Thomas', York Buildings. About an hour and a half.
+Coffee after. Children welcome. Come as you are.</p>
+<p><a class="btn primary" href="/option-b/im-new/">I'm new here</a>
+<a class="btn" href="/option-b/sunday/">What Sunday is like</a></p></div>
+<p class="note">The homepage leads with the visitor's question, not the church's
+history. This is the radical change: the current site opens with an archive of
+who we are.</p>
+
+<div class="box"><span class="label">FOUR DOORS</span>
+<p>Four questions, four destinations. Nothing else competes above the fold.</p>
+<div class="cards two"><div class="box"><h3>I've never been</h3><p>What to expect, where to park, what we ask of you.</p><a class="btn" href="/option-b/im-new/">I'm new here</a></div>
+<div class="box"><h3>I want to know what Sunday is like</h3><p>The service, the music, the length.</p><a class="btn" href="/option-b/sunday/">See Sunday</a></div>
+<div class="box"><h3>I've got children</h3><p>Under 11s and 11 to 18s, separately.</p><a class="btn" href="/option-b/families/">Family and under-18s</a></div>
+<div class="box"><h3>I already come</h3><p>Groups, news, giving, watch online.</p><a class="btn" href="/option-b/groups/">Already part of us</a></div></div></div>
+
+<div class="box"><span class="label">THIS SUNDAY</span>
+<h3>Sunday 14 December &middot; All Age Worship</h3>
+<p>10.30am at St Thomas'. Children welcome throughout.</p></div>
+
+<div class="box"><span class="label">THREE CHURCHES, ONE PARISH</span>
+<div class="cards three"><div class="box"><h3>St Thomas'</h3><p>York Buildings. Sundays 10.30am.</p><a class="btn" href="/option-b/churches/st-thomas/">St Thomas'</a></div>
+<div class="box"><h3>St John's, West Ashton</h3><p>Sunday services and weekday groups.</p><a class="btn" href="/option-b/churches/st-johns-west-ashton/">St John's</a></div>
+<div class="box"><h3>Holy Trinity</h3><p>Summer services. Parent and Toddlers every Monday.</p><a class="btn" href="/option-b/churches/holy-trinity/">Holy Trinity</a></div></div></div>
+
+<div class="box"><span class="label">PEOPLE</span>
+<div class="cards three"><div class="box"><h3>Name and role</h3><p>One sentence.</p><a class="btn" href="/option-b/about/team/">Meet the team</a></div>
+<div class="box"><h3>Name and role</h3><p>One sentence.</p><a class="btn" href="/option-b/about/team/">Meet the team</a></div>
+<div class="box"><h3>Name and role</h3><p>One sentence.</p><a class="btn" href="/option-b/about/team/">Meet the team</a></div></div></div>
+</div>
+<footer class="site">
+  <p><strong>The Parochial Church Council of the Parish of St Thomas the Apostle, Trowbridge</strong><br>
+  Registered charity number 1132916<br>
+  St Thomas Church, York Buildings, Trowbridge BA14 8PT</p>
+  <p><a href="/option-b/safeguarding/">Safeguarding</a> · <a href="/option-b/privacy/">Privacy</a> ·
+  <a href="/option-b/accessibility/">Accessibility</a> · <a href="/option-b/contact/">Contact</a> ·
+  <a href="/option-b/give/">Give</a></p>
+  <p>Low-fidelity wireframe. Placement and structure only, not visual design.
+  Not for indexing.</p>
+</footer>
+</body>
+</html>
