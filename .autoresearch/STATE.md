@@ -1,10 +1,10 @@
 # Autoresearch State
 
 ## Current position
-- **Option**: All 11 options built and deployed
-- **Last codex verdict**: P1 (v4) → mockup/README.md stale references
-- **Latest commit**: 10d85e3 (option 7 non-voting fix)
-- **Branch**: autoresearch/wireframes-refine
+- **Status**: COMPLETE — PR #18 merged
+- **Codex verdict**: VERDICT: clean (v8) — all P1s resolved
+- **Latest commit**: 2631540 (context optimization workflow)
+- **Branch**: autoresearch/wireframes-refine (merged into feature/church-research-1796937136)
 
 ## Deployed
 - Wireframes: https://stthomastrowbridge-wireframes.michael-42d.workers.dev/
@@ -24,10 +24,9 @@
 11. mockup/index.html: "Eleven positions", "five separate questions" ✓
 
 ## Next steps
-1. Fix mockup/README.md to match eleven-option site (last P1)
-2. Verify both live URLs and option 2 accessibility
-3. Run final codex eval → target: READY FOR BOARD
-4. Create PR, auto-merge into feature/church-research-1796937136
+- None — autoresearch loop complete
+- Codex VERDICT: clean (v8)
+- PR #18 merged 2026-12-20T21:10:00Z
 
 ## Codex workflow
 - Prompt: `.autoresearch/prompt-ready-v5.md`
