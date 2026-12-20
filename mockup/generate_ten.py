@@ -62,18 +62,28 @@ NAV_PLAIN = [
 UTILITY = [("Safeguarding", "/safeguarding/"), ("Contact", "/contact/"),
            ("Search", "/search/")]
 
-TIMES_HERO = """<div class="box solid">
+# The service times, event names and dates below are invented. The parish has
+# not confirmed them. Every option that shows them carries this notice, because
+# a board reading a wireframe could otherwise mistake a placeholder for a fact.
+ILLUSTRATIVE = (
+    '<p><small><em>Illustrative content. Service times, event names and dates '
+    "are placeholders, not confirmed parish details.</em></small></p>"
+)
+
+TIMES_HERO = f"""<div class="box solid">
 <span class="label">ABOVE THE FOLD</span>
 <h1>Come and see what Sunday is like</h1>
 <p><strong>Sundays 9.00am and 11.00am</strong> · York Buildings, Trowbridge BA14 8PT</p>
+{ILLUSTRATIVE}
 <p><a class="btn" href="/plan-your-visit/">Plan your visit</a>
 <a class="btn" href="/whats-on/">See what's on</a></p>
 </div>"""
 
-TIMES_LATER = """<div class="box">
+TIMES_LATER = f"""<div class="box">
 <span class="label">SERVICE TIMES</span>
 <p>Sundays 9.00am and 11.00am · Wednesdays 10.00am</p>
 <p>York Buildings, Trowbridge BA14 8PT</p>
+{ILLUSTRATIVE}
 </div>"""
 
 
@@ -119,7 +129,7 @@ OPTIONS = [
     (
         "option-1",
         "Times first",
-        "Service times in the hero. The single strongest measured pattern.",
+        "Service times in the hero. Highest-scoring pattern in the audit.",
         "measured",
         NAV_5,
         ("Plan your visit", "/plan-your-visit/"),
@@ -130,8 +140,9 @@ OPTIONS = [
         ]))
         + box("FAMILIES", "<p>Children and families sit in the top menu, second "
                            "from the right. Within short menus, families in the "
-                           "menu correlates with a 27 point higher score, on a "
-                           "sample of 41 sites.</p>")
+                           "menu is associated with a 12 point higher score on "
+                           "41 sites. An earlier figure of 27 points was "
+                           "circular and has been corrected.</p>")
         + img("Photograph of the congregation"),
         "Two of six audited winners show times above the fold. Layer 2 scored "
         "this pattern highest at 102 of 110. The corpus cannot see page "
@@ -168,10 +179,13 @@ OPTIONS = [
 <p>Sunday 9.00am and 11.00am. Messy Church half-term.</p>
 <p><a class="btn" href="/families/">Children and families</a>
 <a class="btn" href="/worship/">Sunday times</a></p>""")  + _times_later_box()  + box("WHY THIS DIFFERS FROM THE WINNERS", """<p>Only 2 of 19 tournament
-winners put families in the top menu. That looks like a reason not to. It is
-not.</p><p>Across the whole corpus, families in the menu correlates with 20
-more points. Within short menus the gap widens to 27 points, though on only 41
-sites. The winners that omit it are weak on this, not strong.</p>""") + """
+winners put families in the top menu. That is a reason to think, not a reason
+to ignore.</p><p>Across the whole corpus, families in the menu is associated
+with 20 more points on the collector's own score. Removing the criterion that
+counts it leaves a 5 point gap. Within short menus, 12 points, on 41 sites.</p>
+<p>That is a real but small association. It does not prove that putting
+families in the menu causes anything. The parish should decide this on what it
+believes, not on this number.</p>""") + """
 """,
         "The one option that goes against the winner pattern on purpose. The "
         "contradiction is documented in redesign/06-tournament-evidence.md.",
@@ -179,8 +193,8 @@ sites. The winners that omit it are weak on this, not strong.</p>""") + """
     (
         "option-4",
         "Four items",
-        "The shortest menu that still carries families.",
-        "measured",
+        "A short menu. The specific number four is my choice, not a finding.",
+        "mixed",
         NAV_4,
         ("What's on", "/whats-on/"),
         box("HERO", """<h1>St Thomas' Trowbridge</h1>
@@ -192,8 +206,10 @@ row and push depth into dropdowns: 17 of 30 have deep dropdowns.</p>
 <p>Safeguarding sits in the footer and the utility bar, as it does on 36.8% of
 winners. It is a requirement, not a differentiator.</p>""") + """
 """,
-        "Short menus separate winners from the field at 66.7% against 25.5%. "
-        "Four items is the floor that still leaves room for families.",
+        "Short menus are associated with winners at 66.7% against 25.5%, but "
+        "that is association, not causation, and the tournament's own nav rule "
+        "rewards short menus. No measured evidence establishes four as a "
+        "threshold. JUDGEMENT on the number, MEASURED on the direction.",
     ),
     (
         "option-5",

@@ -267,9 +267,15 @@ def build_tournaments(sites):
     """60 tournaments. Tournament t takes sites [t*100 : (t+1)*100] and a
     rotation of the persona order, so no single weighting decides every one.
 
-    The corpus is smaller than 6000, so sites wrap around: each site competes
-    about 100 times across the 60 tournaments. That is deliberate and is stated
-    in the output rather than hidden.
+    LIMITATION, stated plainly: the corpus holds 5,387 sites and 60 x 100 =
+    6,000 slots, so each site competes ONCE, and 613 compete twice. An earlier
+    version of this docstring claimed each site competed "about 100 times".
+    That was wrong by a factor of 50.
+
+    The tournaments are also overlapping deterministic windows, not independent
+    samples. Adjacent windows share 99 of 100 entries. Calling this 60
+    tournaments overstates the replication: it is 60 views of one corpus under
+    60 weightings, and a statistician would not treat them as 60 experiments.
     """
     scored = [(s, score_site(s)) for s in sites]
     total = len(scored)

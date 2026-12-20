@@ -21,9 +21,23 @@ Source: `research/church-websites/tournaments.py`, output
 `research/church-websites/tournament-results.json`.
 
 **MEASURED** The corpus is 5,387, not 6,000. The brief asked for 6,000; that is
-how many websites were scored. 60 x 100 = 6,000 slots, so websites compete
-about twice across the set. 54 of the 60 tournament winners are different
-sites.
+how many websites were scored. 60 x 100 = 6,000 slots, so each site competes
+**once**, and 613 compete twice. An earlier version of the code comment claimed
+each site competed "about 100 times". That was wrong by a factor of 50.
+
+**MEASURED** 54 of the 60 tournament winners are different sites.
+
+### What these tournaments are not
+
+**MEASURED** They are overlapping deterministic windows, not independent
+samples. Adjacent windows share 99 of 100 entries. The persona rotation changes
+tie-breaks, not the viewpoints. Calling this 60 tournaments overstates the
+replication: it is 60 views of one corpus under 60 weightings.
+
+**MEASURED** No uncertainty intervals, no bootstrap, no holdout, no
+inter-rater reliability. The scores are proxies: `a11y` counts a viewport, a
+search box and a meta description, which is not an accessibility audit. `media`
+counts images, which does not establish that they show real people.
 
 **MEASURED** 12 records were dropped as not being church websites. Three were
 Indonesian lottery sites on hijacked domains, one a Vietnamese comic site, one
@@ -82,14 +96,37 @@ impossible to have families as a top-level item:
 | 10-12 | 611 | 18.3% |
 | 13+ | 2,988 | 52.5% |
 
-**MEASURED** Within short menus (7 or fewer items) the effect is larger, not
-smaller: 72 median with families present against 45 without. A gain of 27
-points, on a sample of 41.
+**MEASURED** Within short menus (7 or fewer items): 57 median with families
+present against 45 without. A gain of 12 points, on a sample of 41.
 
-**JUDGEMENT** So the two findings are not in conflict. A short menu that also
-makes room for families is the strongest position. A short menu that omits
-families is common among the winners, and that is a weakness in those sites,
-not a model to copy.
+### The circularity, and the corrected number
+
+An outside review found a flaw in the first version of this section. The
+tournament awards points for a `home` criterion, and `home` is partly made of
+`families_top`. Comparing sites by tournament score and then asking whether
+families in the menu helps is circular: part of the answer is built into the
+question.
+
+The first version of this document reported a 27-point gain. That figure came
+out of the circular score. Run again without it (`check-families.py`):
+
+| Test | With families | Without | Difference |
+| --- | --- | --- | --- |
+| Collector's own `score` field | 65.0 | 45.0 | +20.0 |
+| Same rules, `families_top` removed from the sum | 50.0 | 45.0 | **+5.0** |
+| Within short menus, families removed | 57.0 | 45.0 | **+12.0** |
+
+The `families_top` criterion is worth 15 of 100 points. So of the 20-point gap
+in the collector's own score, at most 15 can be the rule counting it, and 5 are
+not.
+
+**The honest claim is +5 points corpus-wide, +12 within short menus, on 41
+sites.** Not 27. The direction survives; the size does not.
+
+**JUDGEMENT** So the two findings are not in conflict, but neither is a clean
+causal claim. A short menu that also makes room for families is associated with
+a better score. Whether putting families in the menu *causes* that, or whether
+parishes that care about families do both, this data cannot say.
 
 **ASSUMED** That the church wants families to be visible. The redesign brief
 names young families as a priority audience. Nothing in this repo measures
@@ -169,8 +206,10 @@ personas. **JUDGEMENT** — the candidate scores are mine, not measured.
 | Dated news on the homepage | 8.5 |
 
 **JUDGEMENT** The top two are the two things the measured data also supports.
-That agreement is the strongest signal in the package, because the layers were
-built independently.
+That agreement is worth noting, but it is **not independent validation**. Layer
+2 ranks patterns using the same author's scoring assumptions as layer 1. Two
+judgements agreeing is convergence of judgement, not two methods confirming
+each other. An outside review caught this framing.
 
 **JUDGEMENT** "Dated news on the homepage" scoring last is wrong on the
 evidence. 90% of winners have it. The pattern was scored as if it meant a

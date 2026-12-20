@@ -1,4 +1,4 @@
-import report from "../tokens/light.contrast-report.json"
+import report from "../tokens/contrast-report.json"
 
 type Check = {
   mode: string
@@ -97,6 +97,21 @@ export function Colours() {
         decoration-only that shipped with text on it would slip through this
         check, which is why the enforcement lives in the components too.
       </p>
+
+      <h2>What this check is not</h2>
+      <div className="notice">
+        <strong>This is a colour-contrast check, not an accessibility audit.</strong>{" "}
+        It tests token pairs. It does not test keyboard access, focus visibility
+        beyond the ring token, semantics, labels, zoom and reflow, touch target
+        size, alternative text or screen-reader behaviour.
+        <br />
+        <br />
+        It also does not check every rendered pairing. It checks the tokens
+        against the page background and a small set of fill pairings. A component
+        could combine two passing tokens into a failing pair and this check would
+        not catch it. The browser measurements on the design decisions page are
+        the only evidence about actual rendered contrast.
+      </div>
     </>
   )
 }

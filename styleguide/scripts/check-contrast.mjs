@@ -13,9 +13,14 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 const load = (mode) =>
   JSON.parse(readFileSync(join(root, "src/tokens", `${mode}.tokens.json`), "utf8"))
 
+// 0.04045 is the current sRGB linearisation threshold. WCAG 2.0 wrote 0.03928.
+// The two differ only for channel values below about 0.04, which no token in
+// this file reaches, so every ratio here is identical to four decimal places.
+// The current constant is used because a checker claiming conformance should
+// implement the current formula, and because it costs nothing.
 const lum = (h) => {
   const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255)
-  const f = (x) => (x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4)
+  const f = (x) => (x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4)
   const [r, g, b] = c.map(f)
   return 0.2126 * r + 0.7152 * g + 0.0722 * b
 }
@@ -86,7 +91,7 @@ const report = {
   checks,
 }
 writeFileSync(
-  join(root, "src/tokens/light.contrast-report.json"),
+  join(root, "src/tokens/contrast-report.json"),
   JSON.stringify(report, null, 2),
 )
 

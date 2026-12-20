@@ -17,7 +17,7 @@ const DECISIONS = [
     question: "Where do children and families go?",
     answer: "Top-level menu. But this is contested.",
     evidence: "CONTESTED",
-    why: "Within short menus, families in the menu correlates with 27 more points, on 41 sites.",
+    why: "Within short menus, families in the menu is associated with 12 more points, on 41 sites. An earlier figure of 27 was circular, because the score counted families to reach that conclusion.",
     caveat: "Only 2 of 19 winners do it. The tournament evidence points the other way. The parish should decide this deliberately.",
   },
   {
@@ -31,7 +31,7 @@ const DECISIONS = [
     question: "Can we use the brand orange?",
     answer: "For decoration only in light mode.",
     evidence: "MEASURED",
-    why: "#F37C22 is 2.58:1 against the page, 2.72:1 under white text and 3.52:1 under navy. It fails every WCAG AA pairing.",
+    why: "#F37C22 measures 2.58:1 against the page, 2.72:1 under white text and 3.52:1 under navy. None of those meets the 4.5:1 text threshold, so it cannot carry text in light mode. Non-text uses such as decorative rules and focus indicators are judged separately at 3:1, and this fails that too.",
     caveat: "This is a real constraint on the brand guidelines, not a workaround. The guidelines should say so. All functional orange is #B94E10.",
   },
   {

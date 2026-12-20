@@ -58,8 +58,10 @@ export function Navigation() {
         <strong>This is unresolved, and the styleguide does not pretend
         otherwise.</strong> Only 2 of 19 tournament winners put children or
         families in the top menu, against 33% elsewhere in the corpus. But across
-        the whole corpus, families in the menu correlates with 20 more points,
-        and within short menus the gap widens to 27 points, on a sample of 41.
+        the whole corpus, families in the menu is associated with 20 more points,
+        and within short menus with 12 more, on a sample of 41. An earlier figure
+        of 27 points was circular, because the score counted families in order to
+        reach that conclusion. It has been corrected.
         <br />
         <br />
         The pattern above includes it. That is a judgement, and it goes against
