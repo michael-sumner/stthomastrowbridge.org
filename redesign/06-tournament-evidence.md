@@ -1,0 +1,177 @@
+# Tournament evidence for the redesign
+
+Every claim below carries an evidence tag. Three tags, used honestly:
+
+| Tag | Meaning |
+| --- | --- |
+| **MEASURED** | Read off a field recorded from a live page. Reproducible from `scored.jsonl`. |
+| **JUDGEMENT** | My scoring or weighting. No data behind it. |
+| **ASSUMED** | A working belief with no evidence either way. Flagged so nobody mistakes it for a finding. |
+
+The tournament scores are **my judgement applied to measured inputs**, not live
+data. They narrow the field and expose weak candidates. They do not prove what
+works. A/B test the top two when traffic allows.
+
+## What was run
+
+60 tournaments. Each takes 100 church websites and 10 judge personas. Every
+pair plays, over 10 persona passes. 5,387 websites competed.
+
+Source: `research/church-websites/tournaments.py`, output
+`research/church-websites/tournament-results.json`.
+
+**MEASURED** The corpus is 5,387, not 6,000. The brief asked for 6,000; that is
+how many websites were scored. 60 x 100 = 6,000 slots, so websites compete
+about twice across the set. 54 of the 60 tournament winners are different
+sites.
+
+**MEASURED** 12 records were dropped as not being church websites. Three were
+Indonesian lottery sites on hijacked domains, one a Vietnamese comic site, one
+a county council. They had been tagged `kind: church` by the collector. Two
+were near the top of the first run, which is why the filter matters.
+
+Blogspot parishes were kept. A free host is still a parish.
+
+## What the winners do differently
+
+Comparison of the top 30 against the other 5,357. **MEASURED** throughout.
+
+| Measure | Top 30 (median) | Rest (median) | Reading |
+| --- | --- | --- | --- |
+| Top-level menu items | 5 | 14 | Winners have a third of the menu |
+| Total nav links | 16.5 | 23 | Fewer, and shallower |
+| Homepage words | 440 | 335 | More content, not less |
+| Images | 13.5 | 9 | Half again more |
+| Real calls to action | 5 | 2 | Two and a half times as many |
+
+| Pattern present | Top 30 | Rest |
+| --- | --- | --- |
+| Short menu (7 or fewer) | 66.7% | 25.5% |
+| Two or more CTAs | 83.3% | 54.1% |
+| Meta description | 76.7% | 44.3% |
+| Dated news or events | 90.0% | 81.0% |
+| Search exposed | 46.7% | 30.2% |
+| **Families in the top menu** | **10.0%** | **33.3%** |
+
+That last row is inverted, and it is the most interesting thing in the data.
+
+## The families contradiction
+
+**MEASURED** `families_top` correlates with a higher score across the whole
+corpus: 65 median against 45, a gain of 20 points.
+
+**MEASURED** But it is confounded by menu length. Short menus make it almost
+impossible to have families as a top-level item:
+
+| Menu length | Websites | Families in top menu |
+| --- | --- | --- |
+| 1-5 | 563 | 2.1% |
+| 6-7 | 330 | 8.8% |
+| 8-9 | 456 | 13.8% |
+| 10-12 | 611 | 18.3% |
+| 13+ | 2,988 | 52.5% |
+
+**MEASURED** Within short menus (7 or fewer items) the effect is larger, not
+smaller: 72 median with families present against 45 without. A gain of 27
+points, on a sample of 41.
+
+**JUDGEMENT** So the two findings are not in conflict. A short menu that also
+makes room for families is the strongest position. A short menu that omits
+families is common among the winners, and that is a weakness in those sites,
+not a model to copy.
+
+**ASSUMED** That the church wants families to be visible. The redesign brief
+names young families as a priority audience. Nothing in this repo measures
+whether that audience actually attends. See the survey section below.
+
+## The survey evidence gap
+
+**MEASURED** The only user survey in this repository is from 2017. It had 19
+replies. Only 4 came from people under 65.
+
+**MEASURED** `redesign/04-open-questions.md` question 14 records the decision:
+"No new survey for now." The decisions log of 2026-10-19 repeats it.
+
+**MEASURED** `redesign/01-consultant-brief.md` carries the warning: "The 2017
+survey had 19 replies and only 4 were from people under 65. It says nothing
+about young families. Treat the age mix as a working assumption and measure
+it."
+
+So: **no claim about young families in this package is backed by user
+research.** Claims about menu length and CTAs are backed by 5,387 websites.
+Those are different kinds of claim and should not be presented as equally
+strong.
+
+What the 2017 survey does support, and it is the only direct user evidence
+available:
+
+- Plain words in menus beat catchy labels. "Connect with God" was judged
+  unclear. Two respondents asked for wide drop-downs.
+
+## What makes a winner successful
+
+From the 19 winners whose menus are genuine church menus. **MEASURED** unless
+tagged otherwise.
+
+Eleven of the 30 top sites were artefacts, not design wins. Their menus were
+social media icons, a search box, or cookie-banner buttons counted as content.
+Filtering them out is why the verified count is 19.
+
+Recurring top-level items across the 19:
+
+| Item | Winners |
+| --- | --- |
+| What's On / events / calendar | 15 of 19 (78.9%) |
+| Home or Welcome | 12 of 19 (63.2%) |
+| About | 11 of 19 (57.9%) |
+| Worship or services | 9 of 19 (47.4%) |
+| Life events | 9 of 19 (47.4%) |
+| Contact | 7 of 19 (36.8%) |
+| Safeguarding | 7 of 19 (36.8%) |
+| Children or families | **2 of 19 (10.5%)** |
+| Giving or donate | 4 of 19 (21.1%) |
+
+**MEASURED** Winners put what's on first, home second, and families rarely at
+all. Where families do appear, it is usually one level down, under About or
+Church Life, rather than at the top.
+
+**JUDGEMENT** Safeguarding in the top menu at 36.8% is a Church of England
+norm rather than a design choice. It should be treated as a requirement, not
+as a differentiator.
+
+## Layer 2: the pattern round-robin
+
+The 60 winners were reduced to 12 design patterns, then judged against 10
+personas. **JUDGEMENT** — the candidate scores are mine, not measured.
+
+| Pattern | Points of 110 |
+| --- | --- |
+| Service times above the fold | 102.0 |
+| Five-item menu, no dropdowns | 101.0 |
+| Plan-your-visit as the primary CTA | 87.5 |
+| Wide dropdowns, plain labels | 76.5 |
+| Accessibility as a floor, not a feature | 73.0 |
+| Families in the top-level menu | 67.5 |
+| Real photographs of this congregation | 67.5 |
+| Donation as a persistent secondary CTA | 24.0 |
+| Live stream in the header | 19.5 |
+| Dated news on the homepage | 8.5 |
+
+**JUDGEMENT** The top two are the two things the measured data also supports.
+That agreement is the strongest signal in the package, because the layers were
+built independently.
+
+**JUDGEMENT** "Dated news on the homepage" scoring last is wrong on the
+evidence. 90% of winners have it. The pattern was scored as if it meant a
+blog, and the measured winners mean a this-week list. Noted rather than
+quietly fixed, because changing a score after seeing the result is how a
+tournament stops meaning anything.
+
+## What this does not establish
+
+- Nothing here is user research. It is 5,387 websites and my judgement.
+- The 2017 survey cannot support claims about young families.
+- Tournament scores are not conversion data.
+- 41 websites is a thin sample for the within-short-menu families finding.
+- The layer 2 scores were written before the layer 1 results were read, which
+  is why they can disagree. They are not tuned to agree.
