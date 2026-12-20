@@ -11,8 +11,10 @@ PROJECT="stthomastrowbridge-wireframes"
 cd "$(dirname "$0")"
 
 rm -rf option-a option-b option-c layout-1 layout-2 layout-3 index.html
+rm -rf option-1 option-2 option-3 option-4 option-5 option-6 option-7 option-8 option-9 option-10
 python3 generate.py
 python3 generate_layouts.py
+python3 generate_ten.py
 python3 generate_index.py
 rm -rf __pycache__
 
@@ -23,6 +25,7 @@ rm -rf __pycache__
 rm -rf .deploy
 mkdir .deploy
 cp -R index.html fonts option-a option-b option-c layout-1 layout-2 layout-3 .deploy/
+cp -R option-1 option-2 option-3 option-4 option-5 option-6 option-7 option-8 option-9 option-10 .deploy/
 
 # wrangler.jsonc points its assets directory at .deploy/, so deploy from here.
 wrangler deploy

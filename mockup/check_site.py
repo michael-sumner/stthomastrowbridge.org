@@ -8,7 +8,10 @@ import os, re, sys
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TREES = ["option-a", "option-b", "option-c", "layout-1", "layout-2", "layout-3"]
+TREES = (
+    ["option-a", "option-b", "option-c", "layout-1", "layout-2", "layout-3"]
+    + [f"option-{i}" for i in range(1, 11)]
+)
 BAD_HEADINGS = {"Section name", "Whats On", "Kids And Youth", "Children And Youth"}
 
 pages = {}
