@@ -367,7 +367,7 @@ came for.</p>""") + """
     (
         "option-11",
         "Photographs lead",
-        "Real photographs of this congregation carry the page. Layer 2: 30.5 pts.",
+        "Real photographs of this congregation carry the page. Layer 2: 30.5 pts. Codex 6.5/10.",
         "measured",
         NAV_5,
         ("Plan your visit", "/plan-your-visit/"),
@@ -376,29 +376,43 @@ came for.</p>""") + """
 """ + ILLUSTRATIVE + """
 <p><a class="btn" href="/plan-your-visit/">Plan your visit</a>
 <a class="btn" href="/whats-on/">What's on</a></p>""")
-        + img("Hero: wide photograph of this congregation at worship, full width", tall=True)
+        + img("Hero: wide photograph of this congregation at worship, full width, 16:9 crop", tall=True)
         + box("THE PARISH IN PICTURES", """<p>Top-scoring sites carry 8–21 images.
         The corpus average is well below that. A parish that shows its actual
         faces, its actual buildings, its actual community, looks alive in a way
         that stock photographs never do.</p>
         <p>This option puts photographs first: hero image, congregation strip,
-        church exterior, community event. Text supports the images, not the
-        other way round.</p>""")
-        + img("Photograph: congregation, wide strip", tall=False)
-        + img("Photograph: the three churches, exterior")
-        + img("Photograph: community event, midweek lunch or messy church")
+        church exteriors, community events, children and family life. Text
+        supports the images, not the other way round. Target: 10–14 images per
+        homepage, matching the top quartile of the corpus.</p>""")
+        + img("Photograph: congregation at worship, wide strip", tall=False)
+        + img("Photograph: St Thomas' church, York Buildings, exterior")
+        + img("Photograph: Holy Trinity, town centre, exterior")
+        + img("Photograph: St John's, West Ashton, exterior")
+        + img("Photograph: messy church, half-term session")
+        + img("Photograph: midweek lunch, community event")
+        + img("Photograph: parent and toddler group, Holy Trinity")
+        + img("Photograph: children's activity, all-age worship")
         + _times_later_box()
+        + box("PHOTO CONSENT AND SELECTION", """<p>Every photograph on this site
+        follows a consent rule. Children and young people: covered by Martin's
+        consent forms already collected. Adults: ask case by case, never assume.
+        The church office maintains a register of who has consented to what.
+        Before any photo goes on the website, it is checked against that
+        register. No photo without consent. No exceptions.</p>
+        <p>This is not a footnote. It is a content selection rule that governs
+        every image on the site. The board should confirm this approach.</p>""")
         + box("WHY PHOTOGRAPHS MATTER", """<p>Layer 2 scored "real photographs of
         this congregation" at 30.5 of 110 points. That is 12th of 12 patterns —
         low, but the top-scoring sites in the corpus all carry 8–21 images.
         The pattern is not about one hero image. It is about a site that looks
         like it belongs to real people in a real place.</p>
-        <p>The parish has consent forms for children and young people (Martin's
-        forms). Ask adults case by case. A video montage was also proposed
-        (redesign/09), but photographs are cheaper to produce and update.</p>""")
+        <p>A video montage was also proposed (redesign/09), but photographs are
+        cheaper to produce and update. Video can be added later.</p>""")
         + ILLUSTRATIVE,
         "Top 20 scored sites carry 8–21 images. Layer 2 scored this pattern at "
-        "30.5 pts. No current option shows a photo-heavy layout. This one does.",
+        "30.5 pts. No current option shows a photo-heavy layout. This one does, "
+        "with 10 image slots and a visible consent rule.",
     ),
 ]
 
