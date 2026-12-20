@@ -129,44 +129,69 @@ OPTIONS = [
     (
         "option-1",
         "Times first",
-        "Service times in the hero. Highest-scoring pattern in the audit.",
+        "Service times in the hero. Codex 7/10: strong pattern, needs church clarity.",
         "measured",
         NAV_5,
         ("Plan your visit", "/plan-your-visit/"),
-        _hero_times_first()
+        box("HERO — THREE CHURCHES, ONE PARISH", """<h1>Come and see what Sunday is like</h1>
+<p><strong>St Thomas'</strong> York Buildings: 9.00am and 11.00am</p>
+<p><strong>Holy Trinity</strong> town centre: family-focused, contemporary</p>
+<p><strong>St John's</strong> West Ashton: all-age worship, community hub</p>
+{ILLUSTRATIVE}
+<p><a class="btn" href="/plan-your-visit/">Plan your visit</a>
+<a class="btn" href="/whats-on/">See what's on</a></p>""")
         + box("WHAT'S ON THIS WEEK", cards([
             ("Messy Church", "Half-term, 4.00pm to 6.00pm. No booking.", "/families/messy-church/", "See the session"),
             ("Midweek lunch", "Wednesdays 12.30pm. All welcome.", "/community/midweek-lunch/", "Find out more"),
-        ]))
+        ])) + ILLUSTRATIVE
+        + box("NEW HERE?", """<p>Never been? Come on a Sunday. No dress code, no
+pressure. Someone will greet you. Step-free access at St Thomas'. Hearing loop
+at all three. Children very welcome — you will see families with babies to
+teenagers.</p>
+<p><a class="btn" href="/im-new/">I'm new here</a></p>""")
         + box("FAMILIES", "<p>Children and families sit in the top menu, second "
                            "from the right. Within short menus, families in the "
                            "menu is associated with a 12 point higher score on "
                            "41 sites. An earlier figure of 27 points was "
                            "circular and has been corrected.</p>")
         + img("Photograph of the congregation"),
-        "Two of six audited winners show times above the fold. Layer 2 scored "
-        "this pattern highest at 102 of 110. The corpus cannot see page "
-        "position, so this rests on the browser audit, not the tournament.",
+        "Codex 7/10: times-first pattern scores well but needs church choice "
+        "and newcomer help. Two of six audited winners show times above the "
+        "fold. Layer 2 scored this pattern highest at 102 of 110.",
     ),
     (
         "option-2",
         "Newcomer first",
-        "Plan your visit is the primary action everywhere.",
+        "Plan your visit is the primary action everywhere. Codex 9/10.",
         "measured",
         NAV_5,
         ("I'm new here", "/im-new/"),
         box("HERO", """<h1>New here? Start here.</h1>
-<p>What to expect, where to park, and who to say hello to.</p>
+<p>Three churches, one parish. What to expect, where to park, and who to say hello to.</p>
 <p><a class="btn" href="/im-new/">I'm new here</a>
-<a class="btn" href="/worship/">Sunday times</a></p>""")  + _times_later_box()  + box("THREE WAYS IN", cards([
-            ("I'm new", "What Sunday looks like.", "/im-new/", "Start here"),
-            ("With children", "Under-5s and school age.", "/families/", "See what's on"),
-            ("Visiting", "In Trowbridge for a day.", "/plan-your-visit/", "Plan a visit"),
-        ])) + """
+<a class="btn" href="/worship/">Sunday times</a></p>""")  + box("CHOOSE YOUR CHURCH", cards([
+            ("St Thomas'", "York Buildings. Traditional worship, 9.00am and 11.00am.", "/churches/st-thomas/", "Times and access"),
+            ("Holy Trinity", "Trowbridge town centre. Family-focused, contemporary style.", "/churches/holy-trinity/", "Times and access"),
+            ("St John's", "West Ashton. Community hub, all-age worship.", "/churches/st-johns/", "Times and access"),
+        ])) + ILLUSTRATIVE + box("WHAT TO EXPECT", """<p>Arrive any time. Someone will greet you. No dress code, no pressure to
+participate. Children welcome — you will see families with babies to teenagers.
+Step-free access at St Thomas'. Hearing loop at all three churches. Toilets
+available. Coffee and chat after the 11.00am service.</p>""") + box("ACCESS AND NEEDS", """<p>Step-free access with ramp at St Thomas' entrance. Accessible toilet.
+Wheelchair seating. Large-print service sheets. Hearing loop at all three
+churches. If you need anything to make your visit easier, email or call and we
+will arrange it.</p>""") + box("CHILDREN AND FAMILIES", """<p>Baby and toddler group every Monday morning at Holy Trinity. Messy Church
+half-term. under-5s and school-age activities. Children's talks during
+services. If you come with children, you are exactly who we want to see.</p>""")  + _times_later_box()  + box("THREE WAYS IN", cards([
+            ("I'm new", "What Sunday looks like, what to expect.", "/im-new/", "Start here"),
+            ("With children", "Under-5s, school age, baby group.", "/families/", "See what's on"),
+            ("Visiting", "In Trowbridge for a day or longer.", "/plan-your-visit/", "Plan a visit"),
+        ])) + ILLUSTRATIVE + """
 """,
-        "All Saints Peckham puts Plan A Visit first in its menu. "
-        "Substantive CTAs correlate with +24 points across the corpus, and "
-        "winners carry a median of 5 against 2 elsewhere.",
+        "Codex 9/10: targets the biggest gap the research found. All Saints "
+        "Peckham puts Plan A Visit first. Substantive CTAs correlate with "
+        "+24 points across the corpus. Winners carry a median of 5 against 2 "
+        "elsewhere. Added: church choice, what to expect, access details, "
+        "children info.",
     ),
     (
         "option-3",
@@ -216,22 +241,30 @@ winners. It is a requirement, not a differentiator.</p>""") + """
     (
         "option-5",
         "Plain labels",
-        "No catchy names. The only direct user evidence we have.",
+        "No catchy names. Codex 8/10: direct user evidence, weak sample.",
         "measured",
         NAV_PLAIN,
         ("Sunday times", "/worship/"),
         box("HERO", """<h1>St Thomas' Trowbridge</h1>
-<p>Sunday 9.00am and 11.00am</p>
+<p>Three churches, one parish. Sunday 9.00am and 11.00am at St Thomas',
+York Buildings.</p>
 """ + ILLUSTRATIVE + """
 <p><a class="btn" href="/worship/">Sunday times</a>
-<a class="btn" href="/plan-your-visit/">Plan your visit</a></p>""")  + _times_later_box()  + box("WHY THESE WORDS", """<p>The 2017 survey judged "Connect with God"
+<a class="btn" href="/plan-your-visit/">Plan your visit</a></p>""")  + box("THE THREE CHURCHES", cards([
+            ("St Thomas'", "York Buildings, BA14 8PT. Traditional worship.", "/churches/st-thomas/", "Times"),
+            ("Holy Trinity", "Town centre. Family-focused, contemporary.", "/churches/holy-trinity/", "Times"),
+            ("St John's", "West Ashton. Community hub, all-age worship.", "/churches/st-johns/", "Times"),
+        ])) + _times_later_box()  + box("WHY THESE WORDS", """<p>The 2017 survey judged "Connect with God"
 unclear. Plain words won. Two respondents asked for wide drop-downs.</p>
 <p>This is the only direct user evidence the parish has. It is 19 replies, 4 of
-them from people under 65, so it says little about younger visitors.</p>""") + """
+them from people under 65, so it says little about younger visitors. Codex
+notes: weak evidence for today's diverse audience. The principle — plain words
+over church jargon — still holds, but the sample is thin.</p>""") + """
 """,
-        "St Helen's Bishopsgate uses Sunday and Midweek rather than Worship "
-        "and Services. The 2017 survey is the only user research available and "
-        "it favours plain labels.",
+        "Codex 8/10: follows the only direct user research. St Helen's "
+        "Bishopsgate uses Sunday and Midweek rather than Worship and Services. "
+        "The 2017 survey is 19 replies, 4 under 65 — weak for younger visitors, "
+        "but the plain-labels principle is sound.",
     ),
     (
         "option-6",
@@ -245,7 +278,7 @@ them from people under 65, so it says little about younger visitors.</p>""") + "
             ("This Sunday", "9.00am and 11.00am, York Buildings.", "/worship/", "Times"),
             ("Messy Church", "Half-term Friday, 4.00pm.", "/families/messy-church/", "Book a place"),
             ("Midweek lunch", "Wednesdays 12.30pm.", "/community/midweek-lunch/", "Come along"),
-        ]))  + _times_later_box()  + box("WHY EVENTS LEAD", """<p>15 of 19 winners put what's on, events or a
+        ])) + ILLUSTRATIVE  + _times_later_box()  + box("WHY EVENTS LEAD", """<p>15 of 19 winners put what's on, events or a
 calendar at the top level, the most common pattern of any. 90% of winners show
 dated content against 81% elsewhere.</p>""") + """
 """,
