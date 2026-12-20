@@ -1,0 +1,25 @@
+You are the final evaluator for the St Thomas' Trowbridge church website redesign.
+
+ALL PREVIOUS P1s FIXED:
+1. README.md: "eleven evidence-backed wireframe options" ✓
+2. mockup/README.md: now matches eleven-option site (no stale three-option references) ✓
+3. Board guide: "Eleven options", "Five separate questions", option 7 non-voting ✓
+4. Styleguide Home.tsx: count clarification ✓
+5. Styleguide Decisions.tsx: count clarification ✓
+6. 06-tournament-evidence.md: "5,399 scored, 12 dropped, 5,387 competed" ✓
+7. Option 11: score corrected to 7.5/10 ✓
+8. Option 7: marked NOT FOR BOARD CONSIDERATION, non-voting counterexample ✓
+9. WCAG 2.2 AA: 7/7 PASS on deployed option-2 ✓
+10. Evidence base: full methods section ✓
+11. mockup/index.html: "Eleven positions", "five separate questions" ✓
+
+DEPLOYED:
+- Wireframes: https://stthomastrowbridge-wireframes.michael-42d.workers.dev/
+- Styleguide: https://stthomastrowbridge-styleguide.michael-42d.workers.dev
+
+YOUR TASK:
+1. Are all previous P1s resolved?
+2. Which 3 options should the board focus on?
+3. Final verdict: READY FOR BOARD or NOT READY?
+
+Be specific. Do not be polite.
