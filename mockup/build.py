@@ -84,7 +84,7 @@ body {
   text-align: center;
   padding: 8px;
 }
-.img.tall { min-height: 260px; }
+.img.tall { min-height: 400px; }
 
 /* Skip link for keyboard users (WCAG 2.4.1 Bypass Blocks) */
 .skip-link {
