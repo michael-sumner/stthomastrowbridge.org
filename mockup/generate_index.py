@@ -91,8 +91,32 @@ Reassurance line. Live event card.</p>
 less distinctive for a newcomer.</p>
 </div>
 
+<h2>3. Ten positions: the decision set</h2>
+<p>Each option resolves one design question the data leaves open, and states
+the evidence behind it. Three tags are used: <strong>MEASURED</strong> means
+read off 5,387 church websites, <strong>JUDGEMENT</strong> means my scoring with
+no data behind it.</p>
+
+{TEN}
+
+<h2>4. How to decide</h2>
+<p>Ten options are not a specification. The board decides four separate
+questions, not ten pictures:</p>
+<ol>
+<li>Where do service times go?</li>
+<li>Who is the first call to action for?</li>
+<li>Do children and families get a top-level menu slot?</li>
+<li>How long is the menu?</li>
+</ol>
+<p>Vote on the questions, record the counts, then check the vote against the
+evidence and write down what was left undecided. Full method in
+<code>redesign/07-boardroom-decision.md</code>.</p>
+<p><strong>Cost is not in these wireframes.</strong> A ten-item menu with deep
+dropdowns costs more content and more upkeep than a four-item one. That belongs
+in the decision and is not modelled here.</p>
+
 <h2>Why B and C exist</h2>
-<p>Across 5,399 scored church websites the median menu is 13 top-level items,
+<p>Across 5,387 scored church websites the median menu is 13 top-level items,
 only 33% surface family content, and only 40% carry any visit-related navigation.
 A stays inside that norm with a better menu. B and C break it on purpose.</p>
 <p>Sources: <code>research/church-websites/01-website-research.md</code>,
@@ -107,9 +131,42 @@ so the meta tags are what carry it.</div>
 """
 
 
+TAG_LABEL = {
+    "measured": "MEASURED",
+    "mixed": "MEASURED + JUDGEMENT",
+    "judgement": "JUDGEMENT",
+}
+
+
+def ten_html() -> str:
+    """Build the ten-option cards from the generator's own data.
+
+    Reading the list from generate_ten rather than retyping it means the index
+    cannot drift from what is actually built.
+    """
+    from generate_ten import EVIDENCE, OPTIONS
+
+    out = []
+    for i, (slug, label, note, ev_key, nav, cta, _body, rationale) in enumerate(
+        OPTIONS, 1
+    ):
+        menu = " · ".join(name for name, _ in nav)
+        out.append(
+            f'<div class="box">\n'
+            f'<span class="label">OPTION {i}</span>\n'
+            f'<h3><a href="/{slug}/">{label}</a></h3>\n'
+            f'<p>{note}</p>\n'
+            f'<p><strong>Menu:</strong> {menu}.</p>\n'
+            f'<p><strong>Evidence:</strong> {EVIDENCE[ev_key]} {rationale}</p>\n'
+            f'</div>'
+        )
+    return "\n\n".join(out)
+
+
 def main() -> int:
+    html = INDEX.replace("__CSS__", CSS).replace("{TEN}", ten_html())
     with open(os.path.join(HERE, "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(INDEX.replace("__CSS__", CSS))
+        fh.write(html)
     print("index.html written")
     return 0
 

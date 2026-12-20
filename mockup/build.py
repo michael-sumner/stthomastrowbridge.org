@@ -63,7 +63,7 @@ body {
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #777;
+  color: #595959;
   display: block;
   margin-bottom: 6px;
 }
@@ -79,12 +79,28 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #888;
+  color: #595959;
   font-size: 13px;
   text-align: center;
   padding: 8px;
 }
 .img.tall { min-height: 260px; }
+
+/* Skip link for keyboard users (WCAG 2.4.1 Bypass Blocks) */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #333;
+  color: #fff;
+  padding: 8px 16px;
+  text-decoration: none;
+  z-index: 100;
+  font-size: 14px;
+}
+.skip-link:focus {
+  top: 0;
+}
 
 /* Header and navigation */
 header.site {
@@ -102,6 +118,12 @@ header.site {
   border-bottom: 1px dashed #bbb;
   font-size: 13px;
   color: #555;
+}
+.bar a {
+  padding: 4px 8px;
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
 }
 a.logo { color: inherit; text-decoration: none; display: inline-block; }
 a.logo:hover { background: #e8e8e4; border-style: solid; }
@@ -317,6 +339,7 @@ def page(
 <style>{CSS}</style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <div class="option-banner">
   <strong>{option}</strong>
   <span>{banner_note}</span>
@@ -327,16 +350,18 @@ def page(
     <a class="logo" href="{home}">St Thomas' Trowbridge</a>
     <span>{utility_html}</span>
   </div>
-  <nav class="main">
+  <nav class="main" aria-label="Main navigation">
     <ul>
       {nav_html}{cta_html}
     </ul>
   </nav>
 </header>
+<main id="main-content">
 <div class="wrap">
   <p><span class="url">{"/" + slug.strip("/") + "/" if slug.strip("/") else "/"}</span></p>
 {body}
 </div>
+</main>
 <footer class="site">
   <p><strong>The Parochial Church Council of the Parish of St Thomas the Apostle, Trowbridge</strong><br>
   Registered charity number 1132916<br>

@@ -1,0 +1,168 @@
+{
+  "generated": "2026-12-20",
+  "standard": "WCAG 2.2 AA",
+  "checks": [
+    {
+      "mode": "light",
+      "pair": "primary on page",
+      "fg": "#012A63",
+      "bg": "#F8F9FA",
+      "ratio": 13.17,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "light",
+      "pair": "accent on page",
+      "fg": "#B94E10",
+      "bg": "#F8F9FA",
+      "ratio": 4.79,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "light",
+      "pair": "text-muted on page",
+      "fg": "#4B5563",
+      "bg": "#F8F9FA",
+      "ratio": 7.17,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "light",
+      "pair": "success on page",
+      "fg": "#1B7F3B",
+      "bg": "#F8F9FA",
+      "ratio": 4.81,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "light",
+      "pair": "error on page",
+      "fg": "#B42318",
+      "bg": "#F8F9FA",
+      "ratio": 6.24,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "light",
+      "pair": "warning on page",
+      "fg": "#B45309",
+      "bg": "#F8F9FA",
+      "ratio": 4.76,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "light",
+      "pair": "text on page",
+      "fg": "#111827",
+      "bg": "#F8F9FA",
+      "ratio": 16.83,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "dark",
+      "pair": "primary on page",
+      "fg": "#D2661F",
+      "bg": "#0B1220",
+      "ratio": 5.05,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "dark",
+      "pair": "accent on page",
+      "fg": "#D2661F",
+      "bg": "#0B1220",
+      "ratio": 5.05,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "dark",
+      "pair": "text-muted on page",
+      "fg": "#A8B2C1",
+      "bg": "#0B1220",
+      "ratio": 8.74,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "dark",
+      "pair": "success on page",
+      "fg": "#4ADE80",
+      "bg": "#0B1220",
+      "ratio": 10.74,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "dark",
+      "pair": "error on page",
+      "fg": "#F87171",
+      "bg": "#0B1220",
+      "ratio": 6.77,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "dark",
+      "pair": "warning on page",
+      "fg": "#FBBF24",
+      "bg": "#0B1220",
+      "ratio": 11.22,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    },
+    {
+      "mode": "dark",
+      "pair": "Text on a brand-orange fill. Page colour on the brand orange fill on brand-orange fill",
+      "fg": "#0B1220",
+      "bg": "#F37C22",
+      "ratio": 6.88,
+      "required": 4.5,
+      "pass": true,
+      "role": "fill",
+      "note": "brand orange is a fill only; never white text on it"
+    },
+    {
+      "mode": "dark",
+      "pair": "Text on a brand-orange fill. Page colour on the brand orange fill on brand-orange-deep fill",
+      "fg": "#0B1220",
+      "bg": "#DC661F",
+      "ratio": 5.32,
+      "required": 4.5,
+      "pass": true,
+      "role": "fill",
+      "note": "brand orange is a fill only; never white text on it"
+    },
+    {
+      "mode": "dark",
+      "pair": "text on page",
+      "fg": "#E9EDF4",
+      "bg": "#0B1220",
+      "ratio": 15.95,
+      "required": 4.5,
+      "pass": true,
+      "role": "text"
+    }
+  ]
+}

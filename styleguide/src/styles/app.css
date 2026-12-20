@@ -1,0 +1,174 @@
+@import "./theme.generated.css";
+
+* { box-sizing: border-box; }
+
+/* The mode attribute is set on document.documentElement, not on a wrapper div.
+   Putting it on an inner element left <body> outside the token scope, so the
+   page background stayed light while components went dark. That produced text
+   at 1.2:1 contrast across the whole dark mode. */
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.6;
+}
+
+/* Fallback tokens so the page is never unstyled if the generated file is missing. */
+:root,
+[data-mode="light"] {
+  --background: #f8f9fa;
+  --foreground: #111827;
+}
+[data-mode="dark"] {
+  --background: #0b1220;
+  --foreground: #e9edf4;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+  margin: 0 0 var(--space-3);
+}
+h1 { font-size: var(--text-4xl); }
+h2 { font-size: var(--text-3xl); margin-top: var(--space-12); }
+h3 { font-size: var(--text-2xl); margin-top: var(--space-8); }
+
+a { color: var(--primary); }
+
+.shell { display: flex; min-height: 100vh; }
+
+.sidebar {
+  width: 260px;
+  flex: 0 0 260px;
+  background: var(--card);
+  border-right: 1px solid var(--border);
+  padding: var(--space-6);
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+.sidebar h2 { font-size: var(--text-lg); margin: 0 0 var(--space-2); }
+.sidebar nav { display: flex; flex-direction: column; gap: var(--space-1); }
+.sidebar nav a {
+  color: var(--muted-foreground);
+  text-decoration: none;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+}
+.sidebar nav a:hover { background: var(--muted); color: var(--foreground); }
+.sidebar nav a.active {
+  background: var(--nav-active);
+  color: var(--nav-active-foreground);
+  font-weight: 700;
+}
+.sidebar .group {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted-foreground);
+  margin: var(--space-6) 0 var(--space-2);
+  font-weight: 700;
+}
+
+.main { flex: 1; padding: var(--space-12); max-width: 900px; }
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-12);
+  border-bottom: 1px solid var(--border);
+  background: var(--card);
+}
+.topbar .grow { flex: 1; }
+
+.notice {
+  background: var(--muted);
+  border-left: 4px solid var(--primary);
+  padding: var(--space-4);
+  margin: var(--space-6) 0;
+  font-size: var(--text-sm);
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-4);
+  margin: var(--space-6) 0;
+}
+.swatch {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--card);
+}
+.swatch .chip { height: 72px; }
+.swatch .meta { padding: var(--space-3); font-size: var(--text-sm); }
+.swatch .meta code { display: block; color: var(--muted-foreground); font-size: var(--text-xs); }
+.pass { color: var(--success); font-weight: 700; }
+.fail { color: var(--error); font-weight: 700; }
+
+.btn {
+  display: inline-block;
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-primary { background: var(--primary); color: var(--primary-foreground); }
+.btn-primary:hover { background: var(--primary-hover); }
+.btn-accent { background: var(--accent); color: var(--accent-foreground); }
+.btn-outline {
+  background: transparent;
+  border-color: var(--input);
+  color: var(--foreground);
+}
+/* Navy in light mode, the page colour in dark. Not var(--primary): in dark
+   mode primary IS an orange, so that pairing measured orange on orange at
+   1.36:1 and the label vanished. */
+.btn-orange {
+  background: var(--brand-orange);
+  color: var(--on-brand-orange);
+}
+.btn:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+
+table { border-collapse: collapse; width: 100%; margin: var(--space-6) 0; font-size: var(--text-sm); }
+th, td { text-align: left; padding: var(--space-3); border-bottom: 1px solid var(--border); }
+th { font-size: var(--text-xs); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted-foreground); }
+
+.type-row { display: flex; align-items: baseline; gap: var(--space-4); padding: var(--space-3) 0; border-bottom: 1px solid var(--border); }
+.type-row .token { width: 120px; flex: 0 0 120px; font-size: var(--text-xs); color: var(--muted-foreground); }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  margin: var(--space-4) 0;
+}
+
+.demo-nav { display: flex; gap: var(--space-1); list-style: none; padding: 0; margin: 0; }
+.demo-nav a {
+  display: block;
+  padding: var(--space-3) var(--space-4);
+  color: var(--foreground);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+}
+.demo-nav a:hover { background: var(--muted); }
+.demo-nav a[aria-current="page"] { background: var(--nav-active); color: var(--nav-active-foreground); }
+
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
