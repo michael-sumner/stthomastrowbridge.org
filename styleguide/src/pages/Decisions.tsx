@@ -153,7 +153,9 @@ export function Decisions() {
 
       <h2>Accessibility status</h2>
       <div className="notice">
-        <strong>WCAG 2.2 AA: verified on deployed wireframes (20 Dec 2026).</strong>
+        <strong>WCAG 2.2 AA: 7 scoped checks passed on deployed wireframes (20 Dec 2026).</strong>
+        <br />
+        <em>Note: Screen-reader behaviour and real browser zoom were not tested. Styleguide pages were not audited.</em>
         <br />
         <br />
         <strong>Passed (7/7, live browser audit on /option-2/):</strong>
