@@ -91,22 +91,23 @@ Reassurance line. Live event card.</p>
 less distinctive for a newcomer.</p>
 </div>
 
-<h2>3. Ten positions: the decision set</h2>
+<h2>3. Eleven positions: the decision set</h2>
 <p>Each option resolves one design question the data leaves open, and states
 the evidence behind it. Three tags are used: <strong>MEASURED</strong> means
-read off 5,399 church websites, <strong>JUDGEMENT</strong> means my scoring with
-no data behind it.</p>
+read off 5,399 scored church websites (5,387 after excluding 12 non-church
+sites), <strong>JUDGEMENT</strong> means my scoring with no data behind it.</p>
 
 {TEN}
 
 <h2>4. How to decide</h2>
-<p>Ten options are not a specification. The board decides four separate
-questions, not ten pictures:</p>
+<p>Eleven options are not a specification. The board decides five separate
+questions, not eleven pictures:</p>
 <ol>
 <li>Where do service times go?</li>
 <li>Who is the first call to action for?</li>
 <li>Do children and families get a top-level menu slot?</li>
 <li>How long is the menu?</li>
+<li>Should photographs lead the homepage?</li>
 </ol>
 <p>Vote on the questions, record the counts, then check the vote against the
 evidence and write down what was left undecided. Full method in
