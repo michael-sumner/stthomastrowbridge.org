@@ -17,7 +17,8 @@ export function Home() {
       <h2>How to read this</h2>
       <p>
         Every claim carries an evidence tag. <strong>MEASURED</strong> means read
-        off 5,399 church websites or observed in a real browser.{" "}
+        off 5,399 scored church websites (5,387 after excluding 12 non-church
+        sites) or observed in a real browser.{" "}
         <strong>JUDGEMENT</strong> means my scoring with no data behind it.
         <strong> CONTESTED</strong> means the evidence points both ways and the
         parish should decide.
@@ -26,16 +27,18 @@ export function Home() {
       <h2>Where this came from</h2>
       <ul>
         <li>
-          <strong>5,399 church websites</strong> scored against 11 measurable
-          criteria, from <code>research/church-websites/scored.jsonl</code>.
+          <strong>5,399 scored church websites</strong> (5,387 after excluding
+          12 non-church sites) against 11 measurable criteria, from{" "}
+          <code>research/church-websites/scored.jsonl</code>.
         </li>
         <li>
           <strong>60 tournaments</strong> of 100 sites and 10 judge personas,
           then a round-robin of the winning patterns.
         </li>
         <li>
-          <strong>A browser audit</strong> of six top-ranked winners, which found
-          three things the corpus could not see.
+          <strong>A 99-site browser audit</strong> of the wider corpus, plus a
+          six-site deep audit of tournament winners, which found three things the
+          corpus could not see.
         </li>
         <li>
           <strong>One user survey</strong>, from 2017, 19 replies, 4 under 65.

@@ -9,7 +9,7 @@ features to test or fold into a finalist, not equal full redesign choices.
 
 ## What the board is actually deciding
 
-Not "which picture do you like". Four separate questions, each with a different
+Not "which picture do you like". Five separate questions, each with a different
 answer available:
 
 | # | Question | Options that answer it |
