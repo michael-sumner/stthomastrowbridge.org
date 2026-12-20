@@ -288,7 +288,8 @@ dated content against 81% elsewhere.</p>""") + """
     (
         "option-7",
         "Six items, full depth",
-        "More in the menu, depth kept visible.",
+        "NOT FOR BOARD CONSIDERATION. No measured evidence. Codex scored 5/10. "
+        "Retained as a counterweight only.",
         "judgement",
         NAV_6,
         ("Get involved", "/community/"),
@@ -299,10 +300,13 @@ dated content against 81% elsewhere.</p>""") + """
 hiding it costs visitors. Six items is still half the corpus median of 14.</p>
 <p>No measured evidence supports this over option 4. It is included so the
 board can weigh community visibility against menu length, which is a genuine
-trade-off rather than a right answer.</p>""") + """
+trade-off rather than a right answer.</p>
+<p><strong>Codex recommendation:</strong> remove this option from board
+consideration. It scores 5/10 and has no supporting evidence. The board should
+focus on options 1, 2, and a merged 4+5 menu direction instead.</p>""") + """
 """,
-        "Included as the counterweight to option 4. The data does not settle "
-        "whether community deserves a top-level slot. JUDGEMENT.",
+        "Codex 5/10: no measured evidence. NOT FOR BOARD CONSIDERATION. "
+        "Retained as a counterweight to option 4 only.",
     ),
     (
         "option-8",
