@@ -81,6 +81,29 @@ a { color: var(--primary); }
 
 .main { flex: 1; padding: var(--space-12); max-width: 900px; }
 
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--primary);
+  color: var(--primary-content);
+  padding: var(--space-2) var(--space-4);
+  text-decoration: none;
+  z-index: 100;
+  font-size: var(--text-sm);
+}
+.skip-link:focus {
+  top: 0;
+}
+
+.sidebar-label {
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: var(--space-4);
+}
+
 .topbar {
   display: flex;
   align-items: center;
