@@ -174,6 +174,19 @@ nav.main a.cta {
 }
 .btn.primary { background: #333; color: #fff; }
 
+/* Focus visible: 3px outline, high contrast on both light and dark backgrounds */
+a:focus-visible, .btn:focus-visible, .skip-link:focus-visible {
+  outline: 3px solid #012A63;
+  outline-offset: 2px;
+}
+nav.main a.active:focus-visible,
+nav.main a.cta:focus-visible,
+.btn.primary:focus-visible,
+.skip-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
 /* Grids for card rows */
 .cards { display: grid; gap: 12px; }
 /* Explicit column counts. auto-fit with 1fr leaves phantom empty tracks at wide
