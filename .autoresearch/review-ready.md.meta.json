@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "runner": "codex-cli",
+  "capabilities": {
+    "repository_access": "read-only",
+    "executes_here": true,
+    "label": "repository review"
+  },
+  "input_sha256": "81c17903c30a7093c62739352c1dae41c1ca9adec0672be2d110b18efc620e65",
+  "started_at": "2026-12-20T16:31:25.363Z",
+  "usage": {
+    "usd": "unknown",
+    "input_tokens": 113322,
+    "cached_input_tokens": 95273,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1618,
+    "reasoning_output_tokens": 1095
+  },
+  "model": "gpt-6-luna",
+  "family": "openai",
+  "output": "/Users/michael/Documents/GitHub/stthomastrowbridge.org/.autoresearch/review-ready.md",
+  "status": "unverified",
+  "exit": 0,
+  "verdict": {
+    "execution": {
+      "state": "ran"
+    },
+    "findings": {
+      "highest": null,
+      "unlabeled": 2
+    },
+    "verdict": "unverified",
+    "reason": "untagged_review",
+    "detail": "VERDICT: CLEAN beside numbered items with no readable severity"
+  },
+  "reason": "untagged_review",
+  "detail": "VERDICT: CLEAN beside numbered items with no readable severity",
+  "output_sha256": "1ef568e0406451c146d19725916b71d18e582370d52554f695bee92a573f84e2",
+  "ended_at": "2026-12-20T16:32:09.697Z",
+  "wall_s": 44
+}

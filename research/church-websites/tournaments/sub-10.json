@@ -1,0 +1,175 @@
+{
+  "name": "Sub-tournament 10",
+  "criteria": [
+    "navigation clarity",
+    "family relevance",
+    "call to action strength",
+    "homepage design",
+    "accessibility",
+    "modern feel"
+  ],
+  "candidates": {
+    "www.stanwixchurch.org": [
+      6,
+      8,
+      8,
+      9,
+      6,
+      6
+    ],
+    "www.stmargaretsburnage.org.uk": [
+      8,
+      9,
+      8,
+      5,
+      5,
+      7
+    ],
+    "www.stjohnsdoddington.org": [
+      4,
+      8,
+      8,
+      9,
+      6,
+      6
+    ],
+    "www.allsaintshunmanby.org.uk": [
+      6,
+      8,
+      9,
+      4,
+      6,
+      7
+    ],
+    "boxgrovepriory.co.uk": [
+      6,
+      3,
+      8,
+      9,
+      8,
+      6
+    ],
+    "stowminster.co.uk": [
+      6,
+      5,
+      6,
+      9,
+      8,
+      6
+    ],
+    "www.faithinourvillage.org": [
+      8,
+      9,
+      4,
+      5,
+      6,
+      7
+    ],
+    "www.stgileschurch.co.uk": [
+      8,
+      9,
+      6,
+      5,
+      5,
+      6
+    ],
+    "www.stjohnsoldmalden.org.uk": [
+      2,
+      8,
+      9,
+      9,
+      6,
+      5
+    ],
+    "www.stpauloldford.com": [
+      8,
+      9,
+      4,
+      5,
+      5,
+      7
+    ]
+  },
+  "personas": {
+    "Young parent": [
+      0.25,
+      0.3,
+      0.15,
+      0.15,
+      0.1,
+      0.05
+    ],
+    "Unchurched 20-something": [
+      0.2,
+      0.15,
+      0.3,
+      0.15,
+      0.05,
+      0.15
+    ],
+    "Accessibility advocate": [
+      0.2,
+      0.1,
+      0.1,
+      0.1,
+      0.45,
+      0.05
+    ],
+    "Mobile skimmer": [
+      0.25,
+      0.1,
+      0.2,
+      0.2,
+      0.1,
+      0.15
+    ],
+    "Church regular": [
+      0.15,
+      0.15,
+      0.1,
+      0.2,
+      0.1,
+      0.3
+    ],
+    "Sceptic (never churchgoer)": [
+      0.3,
+      0.15,
+      0.15,
+      0.1,
+      0.1,
+      0.2
+    ],
+    "Design critic": [
+      0.1,
+      0.05,
+      0.1,
+      0.35,
+      0.1,
+      0.3
+    ],
+    "Vestry chair (pragmatist)": [
+      0.3,
+      0.2,
+      0.15,
+      0.1,
+      0.15,
+      0.1
+    ],
+    "Youth worker": [
+      0.15,
+      0.4,
+      0.2,
+      0.1,
+      0.1,
+      0.05
+    ],
+    "Copy editor": [
+      0.35,
+      0.1,
+      0.2,
+      0.15,
+      0.1,
+      0.1
+    ]
+  }
+}

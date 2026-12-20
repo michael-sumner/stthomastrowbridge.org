@@ -1,0 +1,117 @@
+{
+  "name": "st-thomastrowbridge-dark",
+  "updated": "2026-12-20",
+  "note": "St Thomas' Trowbridge dark mode. In dark mode the primary button is an orange fill, so its text is the page colour #0B1220 (6.88:1 on #F37C22). White on orange is 1.36:1 and is never used. Text and small controls use #D2661F (5.05:1 on #0B1220).",
+  "tokens": {
+    "page": {
+      "value": "#0B1220",
+      "shadcn": "--background",
+      "use": "Page background"
+    },
+    "card": {
+      "value": "#131C2E",
+      "shadcn": "--card",
+      "use": "Cards, sidebar, popovers"
+    },
+    "card-border": {
+      "value": "#2A3548",
+      "shadcn": "--border",
+      "use": "1px card and divider edge"
+    },
+    "text": {
+      "value": "#E9EDF4",
+      "shadcn": "--foreground",
+      "use": "Body text and headings"
+    },
+    "text-muted": {
+      "value": "#A8B2C1",
+      "shadcn": "--muted-foreground",
+      "use": "Secondary text, labels"
+    },
+    "primary": {
+      "value": "#D2661F",
+      "shadcn": "--primary",
+      "use": "Primary buttons in dark mode"
+    },
+    "primary-content": {
+      "value": "#0B1220",
+      "shadcn": "--primary-foreground",
+      "use": "Text on orange"
+    },
+    "primary-hover": {
+      "value": "#E07328",
+      "shadcn": "--primary-hover",
+      "use": "Hover state"
+    },
+    "accent": {
+      "value": "#D2661F",
+      "shadcn": "--accent",
+      "use": "Accessible orange for dark mode"
+    },
+    "accent-content": {
+      "value": "#0B1220",
+      "shadcn": "--accent-content",
+      "use": "Text on accent"
+    },
+    "brand-orange": {
+      "value": "#F37C22",
+      "shadcn": "--brand-orange",
+      "use": "Brand orange, large fills only"
+    },
+    "brand-orange-deep": {
+      "value": "#DC661F",
+      "shadcn": "--brand-orange-deep",
+      "use": "Darker brand orange"
+    },
+    "muted": {
+      "value": "#1A2436",
+      "shadcn": "--muted",
+      "use": "Subtle backgrounds"
+    },
+    "nav-active": {
+      "value": "#1E2A40",
+      "shadcn": "--nav-active",
+      "use": "Active navigation background"
+    },
+    "nav-active-text": {
+      "value": "#E9EDF4",
+      "shadcn": "--nav-active-text",
+      "use": "Active navigation text"
+    },
+    "success": {
+      "value": "#4ADE80",
+      "shadcn": "--success",
+      "use": "Positive states"
+    },
+    "warning": {
+      "value": "#FBBF24",
+      "shadcn": "--warning",
+      "use": "Caution states"
+    },
+    "error": {
+      "value": "#F87171",
+      "shadcn": "--error",
+      "use": "Error states"
+    },
+    "control-border": {
+      "value": "#46536B",
+      "shadcn": "--input",
+      "use": "Input and button borders"
+    },
+    "placeholder": {
+      "value": "#8892A4",
+      "shadcn": "--placeholder",
+      "use": "Placeholder text"
+    },
+    "focus-ring": {
+      "value": "#D2661F",
+      "shadcn": "--ring",
+      "use": "Focus indicator"
+    },
+    "on-brand-orange": {
+      "value": "#0B1220",
+      "shadcn": "--on-brand-orange",
+      "use": "Text on a brand-orange fill. Page colour on the brand orange fill, 6.88:1. Never white: 2.72:1."
+    }
+  }
+}

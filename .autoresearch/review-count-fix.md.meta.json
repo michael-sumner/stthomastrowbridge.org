@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "runner": "codex-cli",
+  "capabilities": {
+    "repository_access": "read-only",
+    "executes_here": true,
+    "label": "repository review"
+  },
+  "input_sha256": "97d31256c7e4375b29a82a449d0564b2f2a7f0f5ddac5f12887d6571ca56aba6",
+  "started_at": "2026-12-20T17:28:41.798Z",
+  "usage": {
+    "usd": "unknown",
+    "input_tokens": 226110,
+    "cached_input_tokens": 187779,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2683,
+    "reasoning_output_tokens": 1220
+  },
+  "model": "gpt-6-luna",
+  "family": "openai",
+  "output": "/Users/michael/Documents/GitHub/stthomastrowbridge.org/.autoresearch/review-count-fix.md",
+  "status": "completed",
+  "exit": 0,
+  "verdict": {
+    "execution": {
+      "state": "ran"
+    },
+    "findings": {
+      "highest": "P1"
+    },
+    "verdict": "findings"
+  },
+  "output_sha256": "1a19742a3c7e09bf3f815ab17a2c702e597488aba29281d4ea83f5a3083cf94c",
+  "ended_at": "2026-12-20T17:29:46.789Z",
+  "wall_s": 65
+}
