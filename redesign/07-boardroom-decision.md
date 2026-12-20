@@ -17,12 +17,14 @@ answer available:
 | 1 | Where do service times go? | 1, 4, 10 |
 | 2 | Who is the first call to action for? | 2, 8, 9 |
 | 3 | Do children and families get a top-level menu slot? | 3 yes, 4 and 10 no |
-| 4 | How long is the menu? | 4 and 10 short, 7 long |
+| 4 | How long is the menu? | 4 and 10 short (option 7 is a non-voting counterexample) |
 | 5 | Should photographs lead the homepage? | 11 |
 
 Options 1, 5 and 6 answer question 1 or 2 without taking a position on 3, 4 or 5.
-They are the safe choices. Options 3 and 7 take positions the evidence does not
-settle, on purpose, so the board has to decide them rather than inherit them.
+They are the safe choices. Option 3 takes a position the evidence does not
+settle, on purpose, so the board has to decide it rather than inherit it.
+Option 7 is retained as a non-voting counterexample only — it has no measured
+evidence and is marked NOT FOR BOARD CONSIDERATION.
 Option 11 answers question 5 (photographs) and is the only option that does.
 
 ## The method
