@@ -1,0 +1,112 @@
+{
+  "name": "st-thomastrowbridge-light",
+  "updated": "2026-12-20",
+  "note": "St Thomas' Trowbridge light mode. Brand navy #012A63 and orange #F37C22. #F37C22 fails WCAG AA in light mode on every pairing: 2.58:1 against the page, 2.72:1 under white text, 3.52:1 under navy. It is therefore decoration only in light mode, used for rules, dividers and large illustrative shapes that carry no text. All functional orange is #B94E10 at 4.79:1. This is a real constraint on the brand, not a workaround: the guidelines should say so.",
+  "tokens": {
+    "page": {
+      "value": "#F8F9FA",
+      "shadcn": "--background",
+      "use": "Page background"
+    },
+    "card": {
+      "value": "#FFFFFF",
+      "shadcn": "--card",
+      "use": "Cards, sidebar, popovers"
+    },
+    "card-border": {
+      "value": "#D8DCE3",
+      "shadcn": "--border",
+      "use": "1px card and divider edge"
+    },
+    "text": {
+      "value": "#111827",
+      "shadcn": "--foreground",
+      "use": "Body text and headings"
+    },
+    "text-muted": {
+      "value": "#4B5563",
+      "shadcn": "--muted-foreground",
+      "use": "Secondary text, labels"
+    },
+    "primary": {
+      "value": "#012A63",
+      "shadcn": "--primary",
+      "use": "Primary buttons, links, header"
+    },
+    "primary-content": {
+      "value": "#FFFFFF",
+      "shadcn": "--primary-foreground",
+      "use": "Text on navy"
+    },
+    "primary-hover": {
+      "value": "#013B85",
+      "shadcn": "--primary-hover",
+      "use": "Hover state for navy"
+    },
+    "accent": {
+      "value": "#B94E10",
+      "shadcn": "--accent",
+      "use": "Accessible orange for text and small fills"
+    },
+    "accent-content": {
+      "value": "#FFFFFF",
+      "shadcn": "--accent-content",
+      "use": "Text on accessible orange"
+    },
+    "brand-orange": {
+      "value": "#F37C22",
+      "shadcn": "--brand-orange",
+      "use": "Decoration only in light mode: rules, dividers, illustrative shapes. Carries no text."
+    },
+    "brand-orange-deep": {
+      "value": "#DC661F",
+      "shadcn": "--brand-orange-deep",
+      "use": "Decoration only in light mode. Carries no text."
+    },
+    "muted": {
+      "value": "#EEF1F5",
+      "shadcn": "--muted",
+      "use": "Subtle backgrounds"
+    },
+    "nav-active": {
+      "value": "#E8EDF5",
+      "shadcn": "--nav-active",
+      "use": "Active navigation background"
+    },
+    "nav-active-text": {
+      "value": "#012A63",
+      "shadcn": "--nav-active-text",
+      "use": "Active navigation text"
+    },
+    "success": {
+      "value": "#1B7F3B",
+      "shadcn": "--success",
+      "use": "Positive states"
+    },
+    "warning": {
+      "value": "#B45309",
+      "shadcn": "--warning",
+      "use": "Caution states"
+    },
+    "error": {
+      "value": "#B42318",
+      "shadcn": "--error",
+      "use": "Error states"
+    },
+    "control-border": {
+      "value": "#9AA3AF",
+      "shadcn": "--input",
+      "use": "Input and button borders"
+    },
+    "placeholder": {
+      "value": "#6B7280",
+      "shadcn": "--placeholder",
+      "use": "Placeholder text"
+    },
+    "focus-ring": {
+      "value": "#B94E10",
+      "shadcn": "--ring",
+      "use": "Focus indicator, 3:1 against page"
+    }
+  }
+}
