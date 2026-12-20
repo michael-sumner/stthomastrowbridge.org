@@ -13,9 +13,7 @@ The landing page links all eleven options, each answering a different board ques
 ## Header on every page
 
 - The logo links to the homepage of its tree.
-- **Home** is the first menu item, in all six trees. It is in addition to the menu
-  counts below (Option A is still the eight items from `redesign/03`; the header
-  shows Home plus those eight, plus the Plan your visit button).
+- **Home** is the first menu item, in all eleven trees.
 - Home highlights on the homepage only.
 
 ## The eleven options
