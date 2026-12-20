@@ -49,7 +49,8 @@ export function Decisions() {
       <h1>Design decisions</h1>
       <p>
         Every decision carries an evidence tag. <strong>MEASURED</strong> means
-        read off 5,399 church websites or observed in a browser.{" "}
+        read off 5,399 scored church websites (5,387 after excluding 12
+        non-church sites) or observed in a browser.{" "}
         <strong>JUDGEMENT</strong> means my scoring with no data behind it.
         <strong> CONTESTED</strong> means the evidence points both ways.
       </p>
