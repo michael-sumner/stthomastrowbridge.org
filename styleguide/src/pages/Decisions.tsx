@@ -54,6 +54,55 @@ export function Decisions() {
         <strong> CONTESTED</strong> means the evidence points both ways.
       </p>
 
+      <h2>Evidence base: methods and sample sizes</h2>
+      <div className="notice">
+        <strong>Corpus:</strong> 11,960 distinct Church of England venue websites
+        found by sweeping achurchnearyou.com's venue-search API over a grid
+        covering England. Collected 2026-12-10. Of these, 5,399 were scored
+        against 11 measurable criteria (navigation count, CTA count, search
+        presence, families in menu, homepage word count, image count, meta
+        description, viewport, and three derived scores). Raw data:{" "}
+        <code>research/church-websites/scored.jsonl</code>.
+        <br />
+        <br />
+        <strong>Browser audit:</strong> 99 church websites navigated in a real
+        browser (Aside), with full-page and viewport screenshots, navigation
+        structure, heading outline, CTA text, and homepage content volume
+        captured for each. Raw data:{" "}
+        <code>research/church-websites/site-analysis.jsonl</code> (135 records).
+        Report: <code>research/church-websites/01-website-research.md</code>.
+        <br />
+        <br />
+        <strong>Tournaments:</strong> 60 round-robin tournaments of 100 sites
+        each, judged by 10 personas (young parent, unchurched 20-something,
+        accessibility advocate, mobile skimmer, church regular, sceptic, design
+        critic, vestry chair, youth worker, copy editor). Each persona weights
+        six criteria differently. A second round-robin of 12 design patterns
+        scored each against the same 10 personas. Raw data:{" "}
+        <code>research/church-websites/tournament-results.json</code>. Report:{" "}
+        <code>research/church-websites/03-tournament-winners.md</code>.
+        <br />
+        <br />
+        <strong>Scoring method:</strong> Each site scored 0–100 on a hand-built
+        rubric: navigation clarity (20), family relevance (20), CTA strength
+        (20), homepage design (15), accessibility (15), modern feel (10). The
+        rubric is the author's, not an industry standard. Scores are ordinal,
+        not interval: a difference of 5 points is not necessarily meaningful.
+        <br />
+        <br />
+        <strong>Uncertainty:</strong> The corpus is a snapshot, not a census.
+        Websites change. The tournament scores are the author's judgement, not
+        live A/B test results. The browser audit covered 99 sites, 1.8% of the
+        corpus. No claim here is backed by user research with the parish's own
+        congregation. The 2017 survey had 19 replies, 4 from people under 65.
+        <br />
+        <br />
+        <strong>Traceability:</strong> Every number in the decisions below can be
+        traced to a file in <code>research/church-websites/</code>. The
+        tournament results, scored sites, and browser audit records are all
+        committed to the repository.
+      </div>
+
       {DECISIONS.map((d) => (
         <div className="card" key={d.question}>
           <h3>{d.question}</h3>
