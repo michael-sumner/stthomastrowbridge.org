@@ -54,7 +54,7 @@ body {
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #777;
+  color: #595959;
   display: block;
   margin-bottom: 6px;
 }
@@ -70,12 +70,28 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #888;
+  color: #595959;
   font-size: 13px;
   text-align: center;
   padding: 8px;
 }
-.img.tall { min-height: 260px; }
+.img.tall { min-height: 400px; }
+
+/* Skip link for keyboard users (WCAG 2.4.1 Bypass Blocks) */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #333;
+  color: #fff;
+  padding: 8px 16px;
+  text-decoration: none;
+  z-index: 100;
+  font-size: 14px;
+}
+.skip-link:focus {
+  top: 0;
+}
 
 /* Header and navigation */
 header.site {
@@ -93,6 +109,12 @@ header.site {
   border-bottom: 1px dashed #bbb;
   font-size: 13px;
   color: #555;
+}
+.bar a {
+  padding: 4px 8px;
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
 }
 a.logo { color: inherit; text-decoration: none; display: inline-block; }
 a.logo:hover { background: #e8e8e4; border-style: solid; }
@@ -143,6 +165,19 @@ nav.main a.cta {
 }
 .btn.primary { background: #333; color: #fff; }
 
+/* Focus visible: 3px outline, high contrast on both light and dark backgrounds */
+a:focus-visible, .btn:focus-visible, .skip-link:focus-visible {
+  outline: 3px solid #012A63;
+  outline-offset: 2px;
+}
+nav.main a.active:focus-visible,
+nav.main a.cta:focus-visible,
+.btn.primary:focus-visible,
+.skip-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
 /* Grids for card rows */
 .cards { display: grid; gap: 12px; }
 /* Explicit column counts. auto-fit with 1fr leaves phantom empty tracks at wide
@@ -170,7 +205,7 @@ footer.site {
   color: #555;
   background: #fff;
 }
-footer.site a { color: #333; }
+footer.site a { color: #333; padding: 4px 8px; min-height: 24px; display: inline-flex; align-items: center; }
 
 .url {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -195,10 +230,12 @@ h3 { font-size: 16px; }
   flex-wrap: wrap;
   align-items: center;
 }
-.option-banner a { color: #fff; }
+.option-banner a { color: #fff; padding: 4px 8px; min-height: 24px; display: inline-flex; align-items: center; }
+.option-banner a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 </style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <div class="option-banner">
   <strong>Newcomer first</strong>
   <span>Placeholder page inside this option.</span>
@@ -209,7 +246,7 @@ h3 { font-size: 16px; }
     <a class="logo" href="/option-2/">St Thomas' Trowbridge</a>
     <span><a href="/option-2/safeguarding/">Safeguarding</a> · <a href="/option-2/contact/">Contact</a> · <a href="/option-2/search/">Search</a></span>
   </div>
-  <nav class="main">
+  <nav class="main" aria-label="Main navigation">
     <ul>
             <li><a href="/option-2/">Home</a></li>
       <li><a href="/option-2/whats-on/">What's On</a></li>
@@ -221,10 +258,12 @@ h3 { font-size: 16px; }
     </ul>
   </nav>
 </header>
+<main id="main-content" tabindex="-1">
 <div class="wrap">
   <p><span class="url">/safeguarding/</span></p>
 <h1>Safeguarding</h1><div class="box"><span class="label">PLACEHOLDER</span><p>This page exists so the navigation resolves. Its layout is not part of this option.</p></div>
 </div>
+</main>
 <footer class="site">
   <p><strong>The Parochial Church Council of the Parish of St Thomas the Apostle, Trowbridge</strong><br>
   Registered charity number 1132916<br>
