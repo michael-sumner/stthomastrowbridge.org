@@ -371,7 +371,7 @@ came for.</p>""") + """
     (
         "option-11",
         "Photographs lead",
-        "Real photographs of this congregation carry the page. Layer 2: 30.5 pts. Codex 6.5/10.",
+        "Real photographs of this congregation carry the page. Layer 2: 30.5 pts. Codex 7.5/10.",
         "measured",
         NAV_5,
         ("Plan your visit", "/plan-your-visit/"),

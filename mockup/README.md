@@ -1,4 +1,4 @@
-# Wireframes: three navigation options for the St Thomas' site
+# Wireframes: eleven evidence-backed options for the St Thomas' site
 
 Low fidelity. **Placement, components and URL structure only.** Not visual
 design, and not a usability finding.
