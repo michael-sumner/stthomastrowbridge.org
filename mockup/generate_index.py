@@ -95,7 +95,8 @@ less distinctive for a newcomer.</p>
 <p>Each option resolves one design question the data leaves open, and states
 the evidence behind it. Three tags are used: <strong>MEASURED</strong> means
 read off 5,399 scored church websites (5,387 after excluding 12 non-church
-sites), <strong>JUDGEMENT</strong> means my scoring with no data behind it.</p>
+sites), <strong>MIXED</strong> means some measured evidence plus judgement,
+<strong>JUDGEMENT</strong> means my scoring with no data behind it.</p>
 
 {TEN}
 
@@ -134,7 +135,7 @@ so the meta tags are what carry it.</div>
 
 TAG_LABEL = {
     "measured": "MEASURED",
-    "mixed": "MEASURED + JUDGEMENT",
+    "mixed": "MIXED",
     "judgement": "JUDGEMENT",
 }
 
