@@ -1,6 +1,11 @@
 # Boardroom decision process
 
-Ten options are on the wireframe site. This is how to choose between them.
+Eleven options are on the wireframe site. This is how to choose between them.
+
+**Codex recommendation:** Focus on options 1 (times first), 2 (newcomer first),
+and 11 (photographs lead). Option 7 is marked NOT FOR BOARD CONSIDERATION (no
+measured evidence, codex 5/10). Options 3, 6, 8, 9 and 10 are individual
+features to test or fold into a finalist, not equal full redesign choices.
 
 ## What the board is actually deciding
 
@@ -13,6 +18,7 @@ answer available:
 | 2 | Who is the first call to action for? | 2, 8, 9 |
 | 3 | Do children and families get a top-level menu slot? | 3 yes, 4 and 10 no |
 | 4 | How long is the menu? | 4 and 10 short, 7 long |
+| 5 | Should photographs lead the homepage? | 11 |
 
 Options 1, 5 and 6 answer question 1 or 2 without taking a position on 3 or 4.
 They are the safe choices. Options 3 and 7 take positions the evidence does not
@@ -73,7 +79,7 @@ package.
 
 ## The honest limit
 
-This package describes 5,399 church websites and audits six of them in a
-browser. It contains no user research on this parish. Every claim in it is
-tagged MEASURED, JUDGEMENT or CONTESTED, and the board should hold the package
-to those tags.
+This package describes 5,399 scored church websites, a 99-site browser audit of
+the wider corpus, and a six-site deep audit of tournament winners. It contains
+no user research on this parish. Every claim in it is tagged MEASURED,
+JUDGEMENT or CONTESTED, and the board should hold the package to those tags.

@@ -15,15 +15,16 @@ works. A/B test the top two when traffic allows.
 ## What was run
 
 60 tournaments. Each takes 100 church websites and 10 judge personas. Every
-pair plays, over 10 persona passes. 5,387 websites competed.
+pair plays, over 10 persona passes.
+
+**MEASURED** The scoring corpus is 5,399 websites (`scored.jsonl`). 12 were
+dropped as non-church sites, leaving 5,387 that competed in tournaments.
+60 x 100 = 6,000 slots, so each site competes **once**, and 613 compete twice.
+An earlier version of the code comment claimed each site competed "about 100
+times". That was wrong by a factor of 50.
 
 Source: `research/church-websites/tournaments.py`, output
 `research/church-websites/tournament-results.json`.
-
-**MEASURED** The corpus is 5,387, not 6,000. The brief asked for 6,000; that is
-how many websites were scored. 60 x 100 = 6,000 slots, so each site competes
-**once**, and 613 compete twice. An earlier version of the code comment claimed
-each site competed "about 100 times". That was wrong by a factor of 50.
 
 **MEASURED** 54 of the 60 tournament winners are different sites.
 
@@ -151,7 +152,7 @@ about young families. Treat the age mix as a working assumption and measure
 it."
 
 So: **no claim about young families in this package is backed by user
-research.** Claims about menu length and CTAs are backed by 5,387 websites.
+research.** Claims about menu length and CTAs are backed by 5,399 scored websites.
 Those are different kinds of claim and should not be presented as equally
 strong.
 
@@ -259,7 +260,7 @@ a mistake to copy.
 
 ## What this does not establish
 
-- Nothing here is user research. It is 5,387 websites and my judgement.
+- Nothing here is user research. It is 5,399 scored websites and my judgement.
 - The 2017 survey cannot support claims about young families.
 - Tournament scores are not conversion data.
 - 41 websites is a thin sample for the within-short-menu families finding.
