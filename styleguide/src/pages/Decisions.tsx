@@ -8,17 +8,17 @@ const DECISIONS = [
   },
   {
     question: "Should service times be on the first screen?",
-    answer: "Yes.",
-    evidence: "MEASURED (browser audit)",
-    why: "Only 2 of 6 audited winners do it, but it was the highest-scoring pattern in the pattern round-robin at 102 of 110. St James Westhead puts time, place and a newcomer button in the hero.",
-    caveat: "The corpus has no field for where content sits on a page, so this rests on browsing six sites, not on 5,387.",
+    answer: "Yes. This is a judgement, not a finding.",
+    evidence: "JUDGEMENT",
+    why: "It was the highest-scoring pattern in the pattern round-robin at 102 of 110, but that round-robin uses the same author's scoring assumptions. St James Westhead, one of only 2 of 6 audited winners that does it, puts time, place and a newcomer button in the hero.",
+    caveat: "The corpus has no field for where content sits on a page. Only 6 sites were audited in a browser, and only 2 of them put times above the fold. Nothing here is measured evidence for this position.",
   },
   {
     question: "Where do children and families go?",
     answer: "Top-level menu. But this is contested.",
     evidence: "CONTESTED",
-    why: "Within short menus, families in the menu is associated with 12 more points, on 41 sites. An earlier figure of 27 was circular, because the score counted families to reach that conclusion.",
-    caveat: "Only 2 of 19 winners do it. The tournament evidence points the other way. The parish should decide this deliberately.",
+    why: "Sites that DO have families in a short menu score higher: 12 more points, on 41 sites. That is an association in a hand-built score, not proof that the placement causes anything. An earlier figure of 27 was circular, because the score counted families to reach that conclusion.",
+    caveat: "Only 2 of 19 winners do it, so the tournament evidence points the other way. The two findings do not cancel out, but neither settles the question. The parish should decide this deliberately.",
   },
   {
     question: "How prominent should giving be?",

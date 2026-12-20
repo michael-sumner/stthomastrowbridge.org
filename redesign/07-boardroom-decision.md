@@ -35,8 +35,14 @@ four questions produces a specification.
 **Step 3. Check the vote against the evidence (10 minutes).**
 Some positions are supported and some are not. If the board votes for a long
 menu, note that 66.7% of the winning sites keep it short, and that this is
-association rather than proof. If the board votes against families in the menu,
-note that it is associated with a better score, by a small margin, on 41 sites.
+association rather than proof.
+
+If the board votes **against** families in the menu, note that only 2 of 19
+winning sites do it, so the tournament pattern supports that vote. If the board
+votes **for** it, note that sites which do have it in a short menu score 12
+points higher, on 41 sites, which supports that vote too. Both positions have
+evidence pointing at them. That is why this question is marked CONTESTED rather
+than answered.
 
 **Step 4. Name what is not decided (10 minutes).**
 Write down the questions the board did not answer. Those need a second meeting

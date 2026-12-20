@@ -177,6 +177,7 @@ OPTIONS = [
         ("Family Sunday", "/families/"),
         box("HERO", """<h1>A church for the whole family</h1>
 <p>Sunday 9.00am and 11.00am. Messy Church half-term.</p>
+""" + ILLUSTRATIVE + """
 <p><a class="btn" href="/families/">Children and families</a>
 <a class="btn" href="/worship/">Sunday times</a></p>""")  + _times_later_box()  + box("WHY THIS DIFFERS FROM THE WINNERS", """<p>Only 2 of 19 tournament
 winners put families in the top menu. That is a reason to think, not a reason
@@ -199,6 +200,7 @@ believes, not on this number.</p>""") + """
         ("What's on", "/whats-on/"),
         box("HERO", """<h1>St Thomas' Trowbridge</h1>
 <p>Sunday 9.00am and 11.00am · York Buildings</p>
+""" + ILLUSTRATIVE + """
 <p><a class="btn" href="/whats-on/">What's on</a>
 <a class="btn" href="/plan-your-visit/">Plan your visit</a></p>""")  + _times_later_box()  + box("EVERYTHING ELSE", """<p>Four menu items. Life events, community and
 giving live one level down. The corpus shows winners put few items in the top
@@ -220,6 +222,7 @@ winners. It is a requirement, not a differentiator.</p>""") + """
         ("Sunday times", "/worship/"),
         box("HERO", """<h1>St Thomas' Trowbridge</h1>
 <p>Sunday 9.00am and 11.00am</p>
+""" + ILLUSTRATIVE + """
 <p><a class="btn" href="/worship/">Sunday times</a>
 <a class="btn" href="/plan-your-visit/">Plan your visit</a></p>""")  + _times_later_box()  + box("WHY THESE WORDS", """<p>The 2017 survey judged "Connect with God"
 unclear. Plain words won. Two respondents asked for wide drop-downs.</p>
@@ -237,7 +240,7 @@ them from people under 65, so it says little about younger visitors.</p>""") + "
         "measured",
         NAV_5,
         ("See the calendar", "/whats-on/"),
-        "<h1>What's on at St Thomas'</h1>"
+        "<h1>What's on at St Thomas'</h1>" + ILLUSTRATIVE
         + box("WHAT'S ON", cards([
             ("This Sunday", "9.00am and 11.00am, York Buildings.", "/worship/", "Times"),
             ("Messy Church", "Half-term Friday, 4.00pm.", "/families/messy-church/", "Book a place"),
@@ -258,6 +261,7 @@ dated content against 81% elsewhere.</p>""") + """
         ("Get involved", "/community/"),
         box("HERO", """<h1>St Thomas' Trowbridge</h1>
 <p>Sunday 9.00am and 11.00am · York Buildings</p>
+""" + ILLUSTRATIVE + """
 <p><a class="btn" href="/plan-your-visit/">Plan your visit</a></p>""")  + _times_later_box()  + box("THE CASE FOR SIX", """<p>Community is a real part of this parish and
 hiding it costs visitors. Six items is still half the corpus median of 14.</p>
 <p>No measured evidence supports this over option 4. It is included so the
@@ -276,6 +280,7 @@ trade-off rather than a right answer.</p>""") + """
         ("Plan your visit", "/plan-your-visit/"),
         box("HERO", """<h1>Come and see</h1>
 <p>Sunday 9.00am and 11.00am · York Buildings</p>
+""" + ILLUSTRATIVE + """
 <p><a class="btn" href="/plan-your-visit/">Plan your visit</a>
 <a class="btn" href="/whats-on/">What's on</a></p>""")  + _times_later_box()  + box("GIVING", """<p>A donate link sits in the utility bar and the
 footer. It is not a hero button. Only 21.1% of winners put giving at the top
@@ -295,6 +300,7 @@ been told the parish wants money before it has said hello.</p>""") + """
         ("Watch online", "/watch/"),
         box("HERO", """<h1>Join us, wherever you are</h1>
 <p>Sunday 9.00am live online and in church · 11.00am in church</p>
+""" + ILLUSTRATIVE + """
 <p><a class="btn" href="/watch/">Watch Sunday</a>
 <a class="btn" href="/plan-your-visit/">Plan a visit</a></p>""")  + box("LIVE MEDIA", """<p>Only 11.7% of the corpus and 10% of winners carry
 live media. St Nicolas Cranleigh, the second-ranked winner, leads with an
@@ -315,6 +321,7 @@ reaches people the building cannot.</p>""") + """
         ("Plan your visit", "/plan-your-visit/"),
         box("HERO", """<h1>St Thomas' Trowbridge</h1>
 <p>Sunday 9.00am and 11.00am</p>
+""" + ILLUSTRATIVE + """
 <p><a class="btn" href="/plan-your-visit/">Plan your visit</a></p>""")  + _times_later_box()  + box("THE DEPTH PATTERN", """<p>Four top-level items, each with a wide
 dropdown. 17 of 30 winners work this way: few items on top, real depth behind
 them.</p><p>Search is in the utility bar because 46.7% of winners expose it

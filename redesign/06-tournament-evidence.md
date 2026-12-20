@@ -120,8 +120,13 @@ The `families_top` criterion is worth 15 of 100 points. So of the 20-point gap
 in the collector's own score, at most 15 can be the rule counting it, and 5 are
 not.
 
-**The honest claim is +5 points corpus-wide, +12 within short menus, on 41
-sites.** Not 27. The direction survives; the size does not.
+**What survives is +5 points corpus-wide, +12 within short menus, on 41 sites.**
+Not 27. The direction survives; the size does not.
+
+Those two numbers are still an observational comparison inside a hand-built
+score, confounded by menu length and by parish priorities. They are not evidence
+that placing families in the menu improves anything. They are the corrected
+size of an association, and that is all they are.
 
 **JUDGEMENT** So the two findings are not in conflict, but neither is a clean
 causal claim. A short menu that also makes room for families is associated with
