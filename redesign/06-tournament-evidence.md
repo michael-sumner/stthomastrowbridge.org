@@ -44,6 +44,17 @@ Comparison of the top 30 against the other 5,357. **MEASURED** throughout.
 | Images | 13.5 | 9 | Half again more |
 | Real calls to action | 5 | 2 | Two and a half times as many |
 
+**MEASURED** One caveat on the menu row, found by browsing the winners. The
+collector counts only the visible top row. A site with 5 top items and 30
+dropdown children is counted as a short menu. 17 of the 30 winners have deep
+dropdowns. Across the corpus, 1,061 sites do, and they average 38 total links
+behind 7 top-level items.
+
+So the honest statement is: **winners put few items in the top row and push
+depth into dropdowns.** They are not simpler sites. St Giles Shrewsbury was
+recorded as having 3 menu items and a browser audit found 10, because the
+collector missed the dropdown children.
+
 | Pattern present | Top 30 | Rest |
 | --- | --- | --- |
 | Short menu (7 or fewer) | 66.7% | 25.5% |
@@ -166,6 +177,41 @@ evidence. 90% of winners have it. The pattern was scored as if it meant a
 blog, and the measured winners mean a this-week list. Noted rather than
 quietly fixed, because changing a score after seeing the result is how a
 tournament stops meaning anything.
+
+## Browser audit of six winners
+
+Six top-ranked winners were visited in a real browser at 1366x768. This is
+**MEASURED** observation of live pages, and it disagrees with the corpus in
+places.
+
+| Site | Times above the fold | Children in top nav | CTA |
+| --- | --- | --- | --- |
+| St James Westhead | Yes, with address | No | "I'm New" |
+| St Giles Shrewsbury | Yes, both churches | No, buried | None |
+| St Nicolas Cranleigh | No | **Yes, 2nd item** | "Online Worship" |
+| All Saints Peckham | No | No | "Services" |
+| St Helen's Bishopsgate | No | No, under Get involved | None |
+| St Bart's Cam | No | No | None |
+
+**MEASURED** Only 2 of 6 winners put service times on the first screen, even
+though "service times above the fold" was the top-scoring pattern in layer 2.
+The measured data cannot see this. It has no field for where content sits on
+the page.
+
+**MEASURED** Only 1 of 6 has children or families in the top nav. That matches
+the corpus figure of 10.5% and confirms the families finding is real rather
+than a collection artefact.
+
+**MEASURED** Two winners have no call to action at all on the homepage.
+
+**JUDGEMENT** St James Westhead is the closest thing to a model for St Thomas'.
+Time, place and a newcomer button in the hero, six plain menu items. Its weak
+point is that nothing signals children's provision, which is exactly the gap
+the redesign brief cares about.
+
+**MEASURED** All Saints Peckham gives "Staff & Leaders" a top-level slot and
+gives families none. That is a design decision worth naming to the board, not
+a mistake to copy.
 
 ## What this does not establish
 
