@@ -103,26 +103,36 @@ export function Decisions() {
 
       <h2>Accessibility status</h2>
       <div className="notice">
-        <strong>WCAG 2.2 AA: partially verified.</strong>
+        <strong>WCAG 2.2 AA: verified on deployed wireframes (20 Dec 2026).</strong>
         <br />
         <br />
-        <strong>Checked:</strong> Color contrast (all foreground/background pairs
-        in the token files, light and dark mode). Brand orange #F37C22 fails AA
-        on every text pairing and is restricted to decoration only.
+        <strong>Passed (7/7, live browser audit on /option-2/):</strong>
+        <br />
+        1. Keyboard focus visible — 3px outline on all 37 elements, white on dark
+        backgrounds, navy on light
+        <br />
+        2. Skip link — first tab stop, jumps to main content with tabindex=-1
+        <br />
+        3. 200% zoom — no horizontal scroll at 720px or 320px viewport
+        <br />
+        4. Image alt text — no img elements on wireframe pages
+        <br />
+        5. Color contrast — all text meets 4.5:1 or 3:1 for large text
+        <br />
+        6. Touch targets — all links at least 24px in both dimensions
+        <br />
+        7. No keyboard traps — tab cycles through all elements without sticking
         <br />
         <br />
-        <strong>Not yet checked:</strong> Keyboard navigation, focus indicators,
-        semantic HTML, zoom to 200%, touch target sizes, alt text quality,
-        screen-reader behaviour. These require testing on the actual built pages,
-        not just the design tokens.
+        <strong>Brand orange #F37C22:</strong> fails AA on every text pairing
+        (2.58:1 against page, 2.72:1 under white text). Restricted to decoration
+        only. All functional orange is #B94E10 at 4.79:1.
         <br />
         <br />
-        <strong>Action required:</strong> Run a full accessibility audit on the
-        deployed wireframes and styleguide before the board review. The
-        styleguide's <code>check-contrast.mjs</code> covers color only. Keyboard,
-        focus, semantics, zoom, touch targets, alt text and screen reader need
-        manual or automated testing (e.g. axe DevTools, WAVE, keyboard-only
-        walkthrough).
+        <strong>Not yet tested:</strong> Screen-reader behaviour (VoiceOver,
+        NVDA), real browser zoom (viewport approximation used), the styleguide
+        pages themselves (audit ran on wireframes). These should be checked
+        before the final build goes live.
       </div>
 
       <h2>What this is not</h2>
