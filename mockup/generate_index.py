@@ -94,7 +94,7 @@ less distinctive for a newcomer.</p>
 <h2>3. Ten positions: the decision set</h2>
 <p>Each option resolves one design question the data leaves open, and states
 the evidence behind it. Three tags are used: <strong>MEASURED</strong> means
-read off 5,387 church websites, <strong>JUDGEMENT</strong> means my scoring with
+read off 5,399 church websites, <strong>JUDGEMENT</strong> means my scoring with
 no data behind it.</p>
 
 {TEN}
@@ -116,7 +116,7 @@ dropdowns costs more content and more upkeep than a four-item one. That belongs
 in the decision and is not modelled here.</p>
 
 <h2>Why B and C exist</h2>
-<p>Across 5,387 scored church websites the median menu is 13 top-level items,
+<p>Across 5,399 scored church websites the median menu is 13 top-level items,
 only 33% surface family content, and only 40% carry any visit-related navigation.
 A stays inside that norm with a better menu. B and C break it on purpose.</p>
 <p>Sources: <code>research/church-websites/01-website-research.md</code>,

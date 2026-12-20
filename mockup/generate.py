@@ -594,7 +594,7 @@ the parish.</p>
 
 <div class="box">
 <span class="label">WHAT THE RESEARCH SUPPORTS</span>
-<p>Across 5,387 scored church websites: median menu is 13 top-level items; only
+<p>Across 5,399 scored church websites: median menu is 13 top-level items; only
 33% surface family content at all; only 40% carry any visit-related navigation;
 26% of early-batch sites had no call to action on the homepage. Options B and C
 are deliberate departures from that norm, which is the point of putting them in

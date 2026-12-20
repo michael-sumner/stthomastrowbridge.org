@@ -23,9 +23,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # ---------------------------------------------------------------- evidence ---
 # Each option declares what backs it. Shown on the page so the board can see
-# which options rest on 5,387 websites and which rest on my judgement.
+# which options rest on 5,399 websites and which rest on my judgement.
 EVIDENCE = {
-    "measured": "Backed by the 5,387-site tournament. MEASURED.",
+    "measured": "Backed by the 5,399-site tournament. MEASURED.",
     "mixed": "Partly measured, partly judgement. See the tag below.",
     "judgement": "My judgement, no data behind it. JUDGEMENT.",
 }

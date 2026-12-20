@@ -73,7 +73,7 @@ package.
 
 ## The honest limit
 
-This package describes 5,387 church websites and audits six of them in a
+This package describes 5,399 church websites and audits six of them in a
 browser. It contains no user research on this parish. Every claim in it is
 tagged MEASURED, JUDGEMENT or CONTESTED, and the board should hold the package
 to those tags.
