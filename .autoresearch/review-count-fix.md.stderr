@@ -1,0 +1,2 @@
+2026-12-20T17:28:43.034760Z ERROR codex_skills_extension::loader::host: skills scan reached its traversal limit (root: file:///Users/michael/.agents/skills)
+2026-12-20T17:28:43.192654Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer resource_metadata=\"https://mcp.posthog.com/.well-known/oauth-protected-resource/mcp\"" })

@@ -8,16 +8,7 @@ single link to send the board.
 
 **https://stthomastrowbridge-wireframes.michael-42d.workers.dev/**
 
-The landing page links two sets:
-
-| Set | Question it answers | Trees |
-|---|---|---|
-| Navigation | What should the homepage and the menu be? | `/option-a/`, `/option-b/`, `/option-c/` |
-| Layout | What does an actual page look like? | `/layout-1/`, `/layout-2/`, `/layout-3/` |
-
-An earlier version used six separate projects, one per tree. Each deployed the
-whole folder, so they all served identical content. They were consolidated and
-the six old ones deleted on 2026-12-15.
+The landing page links all eleven options, each answering a different board question.
 
 ## Header on every page
 
@@ -27,40 +18,12 @@ the six old ones deleted on 2026-12-15.
   shows Home plus those eight, plus the Plan your visit button).
 - Home highlights on the homepage only.
 
-## The three options
+## The eleven options
 
-### Option A — incremental
+See `redesign/07-boardroom-decision.md` for the full five-question process and
+which options answer which questions.
 
-The menu proposed in `redesign/03-structure-and-homepage.md`, rebuilt with
-**Families** and **Kids and Youth** as separate items (parish decision,
-2026-12-12). Plan Your Visit becomes a persistent header button; service time
-and address move into the utility bar.
-
-Eight items: Plan Your Visit, Families, Kids and Youth, What's On, Our Churches,
-Groups and Care, Weddings Baptisms and Funerals, About Us.
-
-### Option B — radical rethink
-
-The menu stops describing church structure and starts describing the four
-questions a visitor arrives with:
-
-- **I'm new here** — replaces "Plan Your Visit". Names the visitor's state, not
-  the church's content.
-- **Sunday** — what the service is actually like.
-- **Family and under-18s** — split by age inside, not by activity.
-- **Already part of us** — everything a regular needs, in one place.
-- **Plan something** — weddings, baptisms, funerals.
-
-The homepage opens with "Never been? Come on a Sunday." rather than an
-introduction to who the parish is.
-
-### Option C — task-first
-
-The homepage asks one question: **are you coming, or are you already here?** Two
-large destinations, everything else one click away or in the footer. Four menu
-items. Tests whether two is workable when the market median is 13.
-
-## Why B and C exist
+## Why the options exist
 
 The research across 5,399 scored church websites found the market organises
 itself by church structure, not visitor need:
@@ -70,8 +33,8 @@ itself by church structure, not visitor need:
 - Only **40%** carry any visit-related navigation.
 - **26%** of the early-batch sample had no call to action on the homepage.
 
-Option A stays inside that norm with a better menu. B and C break it on purpose.
-That is the point of putting them in front of the board.
+The eleven options stay inside or break that norm on purpose, to give the board
+distinct positions to choose from.
 
 Sources: `research/church-websites/01-website-research.md`,
 `02-inspirational-sites.md`, `03-tournament-winners.md`.
@@ -79,27 +42,18 @@ Sources: `research/church-websites/01-website-research.md`,
 ## URL structure
 
 Each option uses its own scheme, because the whole point is comparing
-architecture.
-
-| Option | Root | Example subpages |
-|---|---|---|
-| A | `/` | `/plan-your-visit/`, `/families/`, `/kids-and-youth/`, `/our-churches/st-thomas/` |
-| B | `/` | `/im-new/`, `/sunday/`, `/families/`, `/groups/`, `/churches/st-thomas/` |
-| C | `/` | `/come/`, `/already/`, `/children/`, `/parish/` |
-
-Shared across all three: `/contact/`, `/news/`, `/give/`, `/safeguarding/`,
-`/privacy/`, `/accessibility/`, `/search/`.
+architecture. See `generate_ten.py` for the full URL structure per option.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `generate.py` | Builds all three trees. Run after any change. |
+| `generate.py` | Builds all eleven trees. Run after any change. |
 | `build.py` | Shared wireframe stylesheet and page renderer. |
-| `options.py` | Shared homepage blocks, so the three options reuse content. |
+| `options.py` | Shared homepage blocks, so the options reuse content. |
 | `fonts/` | Balsamiq Sans, stored locally. Three weights, no CDN. |
-| `option-a/`, `option-b/`, `option-c/` | The generated trees. Each is a standalone project with its own copy of the fonts. |
-| `index.html` | The board-facing index listing all three. |
+| `option-1/` through `option-11/` | The generated trees. Each is a standalone project with its own copy of the fonts. |
+| `index.html` | The board-facing index listing all eleven. |
 
 ## Redeploying
 
@@ -108,7 +62,7 @@ cd mockup
 ./deploy.sh
 ```
 
-`deploy.sh` regenerates all six trees and the landing page, runs
+`deploy.sh` regenerates all eleven trees and the landing page, runs
 `check_site.py`, stages only the site into `.deploy/`, and runs `wrangler deploy`.
 `wrangler.jsonc` points its assets directory at `.deploy/`, so the generator
 scripts and this README are not published.

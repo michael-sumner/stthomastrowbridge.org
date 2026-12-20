@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "runner": "codex-cli",
+  "capabilities": {
+    "repository_access": "read-only",
+    "executes_here": true,
+    "label": "repository review"
+  },
+  "input_sha256": "77497b50e163e996b32c8d8600a3234d9cf9806504492282738b81214b0087a9",
+  "started_at": "2026-12-20T16:09:11.671Z",
+  "usage": {
+    "usd": "unknown",
+    "input_tokens": 337692,
+    "cached_input_tokens": 304227,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3404,
+    "reasoning_output_tokens": 1996
+  },
+  "model": "gpt-6-luna",
+  "family": "openai",
+  "output": "/Users/michael/Documents/GitHub/stthomastrowbridge.org/.autoresearch/review-final.md",
+  "status": "completed",
+  "exit": 0,
+  "verdict": {
+    "execution": {
+      "state": "ran"
+    },
+    "findings": {
+      "highest": "P1"
+    },
+    "verdict": "findings"
+  },
+  "output_sha256": "0cc3b4b1d80c6daa7a951f36acfd7e7258e2370a0de65eee8cd1603ab8015090",
+  "ended_at": "2026-12-20T16:10:28.656Z",
+  "wall_s": 77
+}
