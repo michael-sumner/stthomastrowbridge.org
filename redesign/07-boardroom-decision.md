@@ -1,0 +1,73 @@
+# Boardroom decision process
+
+Ten options are on the wireframe site. This is how to choose between them.
+
+## What the board is actually deciding
+
+Not "which picture do you like". Four separate questions, each with a different
+answer available:
+
+| # | Question | Options that answer it |
+| --- | --- | --- |
+| 1 | Where do service times go? | 1, 4, 10 |
+| 2 | Who is the first call to action for? | 2, 8, 9 |
+| 3 | Do children and families get a top-level menu slot? | 3 yes, 4 and 10 no |
+| 4 | How long is the menu? | 4 and 10 short, 7 long |
+
+Options 1, 5 and 6 answer question 1 or 2 without taking a position on 3 or 4.
+They are the safe choices. Options 3 and 7 take positions the evidence does not
+settle, on purpose, so the board has to decide them rather than inherit them.
+
+## The method
+
+Run this in one sitting, about 45 minutes.
+
+**Step 1. Read the evidence, separately (10 minutes).**
+Open `redesign/06-tournament-evidence.md`. Read the section on the families
+contradiction. Most of the disagreement in the room will be about that one
+question, and it is the one place the data genuinely cannot settle it.
+
+**Step 2. Vote on the four questions, not the options (15 minutes).**
+Each question above is separate. Take them one at a time. Record the count.
+A board that votes on ten pictures produces a favourite. A board that votes on
+four questions produces a specification.
+
+**Step 3. Check the vote against the evidence (10 minutes).**
+Some positions are supported and some are not. If the board votes for a long
+menu, note that 66.7% of the winning sites keep it short, and that this is
+association rather than proof. If the board votes against families in the menu,
+note that it is associated with a better score, by a small margin, on 41 sites.
+
+**Step 4. Name what is not decided (10 minutes).**
+Write down the questions the board did not answer. Those need a second meeting
+or a different method, because guessing at them produces a site nobody owns.
+
+## What to watch for
+
+**The loudest voice is not the evidence.** The 2017 survey is the only user
+research the parish has. It had 19 replies and 4 came from people under 65. If
+the room decides something about young families, that decision has no user
+evidence behind it, and the minutes should say so.
+
+**"It depends" is a valid answer.** Options 3 and 7 exist to give the board a
+place to put a decision it is not ready to make.
+
+**Cost is not in the wireframes.** None of these options carries an estimate.
+A ten-item menu with deep dropdowns costs more content and more maintenance
+than a four-item one. That belongs in the decision, and it is not in this
+package.
+
+## After the vote
+
+1. Record the four answers in `redesign/05-decisions-log.md`, with the date.
+2. Record which evidence supported each, and which did not.
+3. Pick one option as the starting point and one as the fallback.
+4. Do not pick a tenth option because it looked nice. Pick one that answers
+   the four questions the board voted on.
+
+## The honest limit
+
+This package describes 5,387 church websites and audits six of them in a
+browser. It contains no user research on this parish. Every claim in it is
+tagged MEASURED, JUDGEMENT or CONTESTED, and the board should hold the package
+to those tags.

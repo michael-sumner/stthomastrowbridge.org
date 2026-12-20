@@ -99,8 +99,24 @@ no data behind it.</p>
 
 {TEN}
 
+<h2>4. How to decide</h2>
+<p>Ten options are not a specification. The board decides four separate
+questions, not ten pictures:</p>
+<ol>
+<li>Where do service times go?</li>
+<li>Who is the first call to action for?</li>
+<li>Do children and families get a top-level menu slot?</li>
+<li>How long is the menu?</li>
+</ol>
+<p>Vote on the questions, record the counts, then check the vote against the
+evidence and write down what was left undecided. Full method in
+<code>redesign/07-boardroom-decision.md</code>.</p>
+<p><strong>Cost is not in these wireframes.</strong> A ten-item menu with deep
+dropdowns costs more content and more upkeep than a four-item one. That belongs
+in the decision and is not modelled here.</p>
+
 <h2>Why B and C exist</h2>
-<p>Across 5,399 scored church websites the median menu is 13 top-level items,
+<p>Across 5,387 scored church websites the median menu is 13 top-level items,
 only 33% surface family content, and only 40% carry any visit-related navigation.
 A stays inside that norm with a better menu. B and C break it on purpose.</p>
 <p>Sources: <code>research/church-websites/01-website-research.md</code>,

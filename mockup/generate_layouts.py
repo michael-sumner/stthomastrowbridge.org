@@ -249,7 +249,7 @@ L1_HOME = "\n".join(
 <p>Parent and Toddlers on Mondays in term time, Messy Church, Sunday groups
 for under-11s.</p>
 <a class="btn" href="/families/">Families at St Thomas'</a>""",
-            "\"Families\" as a top-level menu item. Only 33% of the 5,399 measured "
+            "\"Families\" as a top-level menu item. Only 33% of the 5,387 measured "
             "church websites surface family content in the menu at all.",
         ),
         blk(
