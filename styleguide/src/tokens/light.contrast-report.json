@@ -134,7 +134,7 @@
     },
     {
       "mode": "dark",
-      "pair": "Text on orange on brand-orange fill",
+      "pair": "Text on a brand-orange fill. Page colour on the brand orange fill on brand-orange fill",
       "fg": "#0B1220",
       "bg": "#F37C22",
       "ratio": 6.88,
@@ -145,7 +145,7 @@
     },
     {
       "mode": "dark",
-      "pair": "Text on orange on brand-orange-deep fill",
+      "pair": "Text on a brand-orange fill. Page colour on the brand orange fill on brand-orange-deep fill",
       "fg": "#0B1220",
       "bg": "#DC661F",
       "ratio": 5.32,

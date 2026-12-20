@@ -38,8 +38,8 @@ const TEXT_KEYS = [
 // The check must not compare against `primary`. In dark mode primary *is* an
 // orange, so that comparison measured orange against orange.
 const FILL_CHECKS = {
-  "brand-orange": { on: "primary-content", required: 4.5 },
-  "brand-orange-deep": { on: "primary-content", required: 4.5 },
+  "brand-orange": { on: "on-brand-orange", required: 4.5 },
+  "brand-orange-deep": { on: "on-brand-orange", required: 4.5 },
 }
 
 const checks = []

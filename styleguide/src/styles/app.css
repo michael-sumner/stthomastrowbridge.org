@@ -2,13 +2,33 @@
 
 * { box-sizing: border-box; }
 
+/* The mode attribute is set on document.documentElement, not on a wrapper div.
+   Putting it on an inner element left <body> outside the token scope, so the
+   page background stayed light while components went dark. That produced text
+   at 1.2:1 contrast across the whole dark mode. */
+html,
 body {
   margin: 0;
+  min-height: 100%;
+}
+
+body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-body);
   font-size: var(--text-base);
   line-height: 1.6;
+}
+
+/* Fallback tokens so the page is never unstyled if the generated file is missing. */
+:root,
+[data-mode="light"] {
+  --background: #f8f9fa;
+  --foreground: #111827;
+}
+[data-mode="dark"] {
+  --background: #0b1220;
+  --foreground: #e9edf4;
 }
 
 h1, h2, h3, h4 {
@@ -115,7 +135,13 @@ a { color: var(--primary); }
   border-color: var(--input);
   color: var(--foreground);
 }
-.btn-orange { background: var(--brand-orange); color: var(--primary); }
+/* Navy in light mode, the page colour in dark. Not var(--primary): in dark
+   mode primary IS an orange, so that pairing measured orange on orange at
+   1.36:1 and the label vanished. */
+.btn-orange {
+  background: var(--brand-orange);
+  color: var(--on-brand-orange);
+}
 .btn:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
 
 table { border-collapse: collapse; width: 100%; margin: var(--space-6) 0; font-size: var(--text-sm); }

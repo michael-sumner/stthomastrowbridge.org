@@ -107,6 +107,11 @@
       "value": "#B94E10",
       "shadcn": "--ring",
       "use": "Focus indicator, 3:1 against page"
+    },
+    "on-brand-orange": {
+      "value": "#012A63",
+      "shadcn": "--on-brand-orange",
+      "use": "Text on a brand-orange fill. Navy on the brand orange fill, 5.1:1. Never white: 2.72:1."
     }
   }
 }

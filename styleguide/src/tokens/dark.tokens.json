@@ -107,6 +107,11 @@
       "value": "#D2661F",
       "shadcn": "--ring",
       "use": "Focus indicator"
+    },
+    "on-brand-orange": {
+      "value": "#0B1220",
+      "shadcn": "--on-brand-orange",
+      "use": "Text on a brand-orange fill. Page colour on the brand orange fill, 6.88:1. Never white: 2.72:1."
     }
   }
 }

@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { NavLink, Outlet } from "react-router"
 
 const GROUPS: { label: string; items: { to: string; label: string }[] }[] = [
@@ -24,6 +24,13 @@ const GROUPS: { label: string; items: { to: string; label: string }[] }[] = [
 
 export function Layout() {
   const [mode, setMode] = useState<"light" | "dark">("light")
+
+  // The mode lives on <html>, so <body> and every element inside it are in
+  // token scope. An inner wrapper left <body> outside it and dark mode broke.
+  useEffect(() => {
+    document.documentElement.dataset.mode = mode
+    document.documentElement.style.colorScheme = mode
+  }, [mode])
 
   return (
     <div data-mode={mode}>
