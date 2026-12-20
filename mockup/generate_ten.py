@@ -236,7 +236,7 @@ winners. It is a requirement, not a differentiator.</p>""") + """
         "Short menus are associated with winners at 66.7% against 25.5%, but "
         "that is association, not causation, and the tournament's own nav rule "
         "rewards short menus. No measured evidence establishes four as a "
-        "threshold. JUDGEMENT on the number, MEASURED on the direction.",
+        "threshold. JUDGEMENT on the number, MIXED on the direction.",
     ),
     (
         "option-5",
