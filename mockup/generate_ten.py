@@ -383,7 +383,7 @@ came for.</p>""") + """
         that stock photographs never do.</p>
         <p>This option puts photographs first: hero image, congregation strip,
         church exteriors, community events, children and family life. Text
-        supports the images, not the other way round. Target: 10–14 images per
+        supports the images, not the other way round. Target: 9–14 images per
         homepage, matching the top quartile of the corpus.</p>""")
         + img("Photograph: congregation at worship, wide strip", tall=False)
         + img("Photograph: St Thomas' church, York Buildings, exterior")
@@ -412,7 +412,7 @@ came for.</p>""") + """
         + ILLUSTRATIVE,
         "Top 20 scored sites carry 8–21 images. Layer 2 scored this pattern at "
         "30.5 pts. No current option shows a photo-heavy layout. This one does, "
-        "with 10 image slots and a visible consent rule.",
+        "with 9 image slots and a visible consent rule.",
     ),
 ]
 
