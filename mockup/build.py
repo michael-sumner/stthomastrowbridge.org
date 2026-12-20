@@ -174,6 +174,19 @@ nav.main a.cta {
 }
 .btn.primary { background: #333; color: #fff; }
 
+/* Focus visible: 3px outline, high contrast on both light and dark backgrounds */
+a:focus-visible, .btn:focus-visible, .skip-link:focus-visible {
+  outline: 3px solid #012A63;
+  outline-offset: 2px;
+}
+nav.main a.active:focus-visible,
+nav.main a.cta:focus-visible,
+.btn.primary:focus-visible,
+.skip-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
 /* Grids for card rows */
 .cards { display: grid; gap: 12px; }
 /* Explicit column counts. auto-fit with 1fr leaves phantom empty tracks at wide
@@ -201,7 +214,7 @@ footer.site {
   color: #555;
   background: #fff;
 }
-footer.site a { color: #333; }
+footer.site a { color: #333; padding: 4px 8px; min-height: 24px; display: inline-flex; align-items: center; }
 
 .url {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -226,7 +239,8 @@ h3 { font-size: 16px; }
   flex-wrap: wrap;
   align-items: center;
 }
-.option-banner a { color: #fff; }
+.option-banner a { color: #fff; padding: 4px 8px; min-height: 24px; display: inline-flex; align-items: center; }
+.option-banner a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 """
 
 
@@ -356,7 +370,7 @@ def page(
     </ul>
   </nav>
 </header>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 <div class="wrap">
   <p><span class="url">{"/" + slug.strip("/") + "/" if slug.strip("/") else "/"}</span></p>
 {body}

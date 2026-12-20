@@ -74,6 +74,57 @@ export function Decisions() {
         </div>
       ))}
 
+      <h2>Board decision requested</h2>
+      <div className="notice">
+        <strong>Contested: Where do children and families go?</strong>
+        <br />
+        <br />
+        The evidence points both ways. Sites with families in a short menu score
+        12 points higher (measured, 41 sites). But only 2 of 19 tournament winners
+        put families in the top menu. The association is real but small, and
+        correlation is not causation.
+        <br />
+        <br />
+        <strong>The board must decide:</strong>
+        <br />
+        (A) Families in the top-level menu, accepting the tournament contradiction
+        <br />
+        (B) Families one level down, following the winner pattern
+        <br />
+        <br />
+        <strong>Decision owner:</strong> PCC, on advice from the website redesign
+        group. <strong>Deadline:</strong> January 2027 meeting.
+        <br />
+        <br />
+        <strong>Record:</strong> This decision will be logged in
+        <code>redesign/05-decisions-log.md</code> with the reasoning and the
+        evidence cited above.
+      </div>
+
+      <h2>Accessibility status</h2>
+      <div className="notice">
+        <strong>WCAG 2.2 AA: partially verified.</strong>
+        <br />
+        <br />
+        <strong>Checked:</strong> Color contrast (all foreground/background pairs
+        in the token files, light and dark mode). Brand orange #F37C22 fails AA
+        on every text pairing and is restricted to decoration only.
+        <br />
+        <br />
+        <strong>Not yet checked:</strong> Keyboard navigation, focus indicators,
+        semantic HTML, zoom to 200%, touch target sizes, alt text quality,
+        screen-reader behaviour. These require testing on the actual built pages,
+        not just the design tokens.
+        <br />
+        <br />
+        <strong>Action required:</strong> Run a full accessibility audit on the
+        deployed wireframes and styleguide before the board review. The
+        styleguide's <code>check-contrast.mjs</code> covers color only. Keyboard,
+        focus, semantics, zoom, touch targets, alt text and screen reader need
+        manual or automated testing (e.g. axe DevTools, WAVE, keyboard-only
+        walkthrough).
+      </div>
+
       <h2>What this is not</h2>
       <div className="notice">
         None of this is user research. It is 5,387 websites, a browser audit of

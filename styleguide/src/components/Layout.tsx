@@ -34,6 +34,7 @@ export function Layout() {
 
   return (
     <div data-mode={mode}>
+      <a href="#main-content" className="skip-link">Skip to main content</a>
       <div className="topbar">
         <strong>St Thomas' Trowbridge</strong>
         <span className="grow" />
@@ -51,7 +52,7 @@ export function Layout() {
       </div>
       <div className="shell">
         <aside className="sidebar">
-          <h2>Design system</h2>
+          <div className="sidebar-label">Design system</div>
           <nav>
             <NavLink to="/" end>
               Overview
@@ -68,7 +69,7 @@ export function Layout() {
             ))}
           </nav>
         </aside>
-        <main className="main">
+        <main className="main" id="main-content">
           <Outlet />
         </main>
       </div>
