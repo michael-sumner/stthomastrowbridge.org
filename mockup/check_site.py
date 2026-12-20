@@ -50,7 +50,7 @@ for url, h in pages.items():
     tree = "/" + url.split("/")[1] + "/"
     if f'<a class="logo" href="{tree}">' not in h:
         problems.append((url, f"logo does not link to {tree}"))
-    first = re.search(r'<nav class="main">\s*<ul>\s*<li><a href="([^"]+)"[^>]*>([^<]*)</a>', h)
+    first = re.search(r'<nav class="main"[^>]*>\s*<ul>\s*<li><a href="([^"]+)"[^>]*>([^<]*)</a>', h)
     if not first or first.group(2) != "Home" or first.group(1) != tree:
         problems.append((url, "Home is not the first menu item"))
     # Home highlights on the homepage only. It is the root every page sits under.
