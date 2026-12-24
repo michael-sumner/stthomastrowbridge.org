@@ -1,8 +1,13 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "stthomastrowbridge-style-tiles",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
-  "observability": { "enabled": true },
-  // Only the built site, never the sources.
-  "assets": { "directory": "./dist" }
+  // Errors only. Request logs would tie visitor details to an answer.
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
+  // Only the built site, never the sources. Pages are served without running the Worker.
+  "assets": { "directory": "./dist" },
+  "d1_databases": [{ "binding": "DB", "database_name": "style-tile-choices", "database_id": "aa4af0ea-3a93-45eb-aae6-0c7f2dfbd581" }],
+  // Per address. High enough for a whole meeting on the church Wi-Fi.
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "4101", "simple": { "limit": 40, "period": 60 } }]
 }

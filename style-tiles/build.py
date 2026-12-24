@@ -163,6 +163,7 @@ for _t in TILES:
     _v.setdefault("note", "#CFE3F5" if _t["slug"] == "open-door" else _v["surface"])
     _v.setdefault("noteink", _v["ink"])
     _v.setdefault("noteic", _v["accent"])
+    _v["press"] = "#EC7319" if _v["btn"] == "#F37C22" else "#001A40"
 # Garet Bold and Regular need a paid web licence. When the licensed files are in
 # fonts/, use them in place of the free Heavy and Book, and update the wording.
 HEAVY_NOTE = " Headings are heavier than the Garet Bold on your slide, because the free website files only include Book and Heavy."
@@ -174,6 +175,7 @@ for _t in TILES:
     if "heavy" in LICENSED:
         _t["cost"] = _t["cost"].replace(HEAVY_NOTE, "")
 SRC = {"brand": "Parish palette", "dark": "Parish orange, darkened to be readable", "new": "Added for this tile"}
+PARTS = ["Type", "Colours", "Buttons", "Patterns"]
 SCALES = [("Traditional", "Modern"), ("Quiet", "Lively"), ("Formal", "Informal"), ("Plain", "Decorative")]
 
 
@@ -191,7 +193,7 @@ def ratio(a, b):
 
 PAIRS = [("Body text", "ink", "bg", 4.5), ("Body text on panels", "ink", "surface", 4.5), ("Secondary text", "muted", "bg", 4.5),
          ("Secondary text on panels", "muted", "surface", 4.5), ("Headings", "head", "bg", 4.5), ("Links", "link", "bg", 4.5),
-         ("Links on panels", "link", "surface", 4.5), ("Button text", "btnfg", "btn", 4.5), ("Button text, pointer over", "btnfg", "hover", 4.5),
+         ("Links on panels", "link", "surface", 4.5), ("Button text", "btnfg", "btn", 4.5), ("Button text, pointer over", "btnfg", "hover", 4.5), ("Button text, pressed", "btnfg", "press", 4.5),
          ("Tagline", "accent", "bg", 4.5),
          ("Notice text", "noteink", "note", 4.5), ("Notice icon", "noteic", "note", 3), ("Form field edge", "field", "bg", 3), ("Focus ring", "focus", "bg", 3), ("Focus ring on panels", "focus", "surface", 3)]
 
@@ -246,6 +248,7 @@ def buttons(t):
 def states(t):
     return """<div class="states"><span><button type="button" class="b b1">Plan your visit</button><small>Normal</small></span>
 <span><button type="button" class="b b1 is-hover">Plan your visit</button><small>Pointer over</small></span>
+<span><button type="button" class="b b1 is-press">Plan your visit</button><small>Pressed</small></span>
 <span><button type="button" class="b b1 is-focus">Plan your visit</button><small>Keyboard focus</small></span>
 <span><button type="button" class="b b1" disabled>Plan your visit</button><small>Unavailable</small></span></div>"""
 
@@ -295,7 +298,7 @@ def page(path, title, body, desc):
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet"><meta name="googlebot" content="noindex, nofollow">
-<link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"></head><body>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"></head><body ontouchstart="">
 <a class="skip" href="#main">Skip to main content</a>
 <header class="top"><a class="brand" href="/">St Thomas' style tiles</a><nav aria-label="Main"><ul>{nav}</ul></nav></header>
 <main id="main" tabindex="-1">{body}</main>
@@ -381,34 +384,38 @@ s.addEventListener('change',u);u();</script>"""
 
 def choose():
     base = "".join(f'<label class="opt"><input type="radio" name="base" value="{t["name"]}" data-slug="{t["slug"]}" required> <span><strong>{t["name"]}</strong> {", ".join(t["adjectives"])}</span></label>' for t in TILES)
-    parts = "".join(f'<optgroup label="{t["name"]}">' + "".join(f"<option>{p}, from {t['name']}</option>" for p in ("Type", "Colours", "Buttons", "Patterns")) + "</optgroup>" for t in TILES)
+    parts = "".join(f'<optgroup label="{t["name"]}">' + "".join(f"<option>{p}, from {t['name']}</option>" for p in PARTS) + "</optgroup>" for t in TILES)
     sc = ""
     for i, (a, b) in enumerate(SCALES):
         r = "".join(f'<label><input type="radio" name="s{i}" value="{n}"><span class="vh">{n} of 5, {a} to {b}</span></label>' for n in range(1, 6))
         sc += f'<fieldset class="sc"><legend class="vh">{a} or {b}</legend><span>{a}</span>{r}<span>{b}</span></fieldset>'
     page("/choose/", "Record your choice: St Thomas' style tiles", f"""<div class="intro"><h1>Record your choice</h1>
-<p>Fill this in on your own before the meeting, so every voice is heard. This page does not send or store anything, so copy your answer into an email to whoever called the meeting, or print it and take it with you.</p></div>
-<form id="f" class="text"><label for="who">Your name</label><input id="who" type="text" autocomplete="name">
+<p>Fill this in on your own before the meeting, so every voice is heard. It takes about 3 minutes.</p></div>
+<form id="f" class="text" method="post" action="/api/choice"><label for="who">Your name (optional)</label><input id="who" name="name" type="text" autocomplete="name" maxlength="100">
+<div class="trap" aria-hidden="true"><label for="lb">Leave this blank</label><input id="lb" name="leave_blank" tabindex="-1" autocomplete="off"></div>
 <fieldset><legend>Which tile should be the base?</legend>{base}</fieldset>
-<label for="borrow">One part to borrow from another tile (optional)</label><select id="borrow"><option value="">Nothing, keep it whole</option>{parts}</select>
+<label for="borrow">One part to borrow from another tile (optional)</label><select id="borrow" name="borrow"><option value="">Nothing, keep it whole</option>{parts}</select>
 <fieldset><legend>How should the website feel?</legend>{sc}</fieldset>
-<label for="works">It works because</label><textarea id="works" rows="3"></textarea>
-<label for="avoid">We should avoid</label><textarea id="avoid" rows="3"></textarea>
-<div class="act"><button class="cta" type="submit">Copy my answer</button><button type="button" id="print">Print this page</button></div>
-<p id="msg" role="status"></p><textarea id="out" rows="10" readonly hidden aria-label="Your answer"></textarea></form>
-<script>const SC={json.dumps(SCALES)};
-const f=document.getElementById('f'),g=i=>document.getElementById(i);
+<label for="works">It works because</label><textarea id="works" name="works" rows="3" maxlength="2000"></textarea>
+<label for="avoid">We should avoid</label><textarea id="avoid" name="avoid" rows="3" maxlength="2000"></textarea>
+<p class="priv"><strong>Private.</strong> Your answer is encrypted on its way to us and in storage. Only Michael Sumner and the website team can read it, and we use it only to choose the website style.</p>
+<div class="act"><button class="cta" id="send" type="submit">Send my choice</button></div>
+<p id="msg" role="status"></p></form>
+<script>const f=document.getElementById('f'),g=i=>document.getElementById(i);
 const q=new URLSearchParams(location.search).get('tile');
 for(const r of f.elements.base)if(r.dataset.slug===q)r.checked=true;
 const own=()=>{{for(const o of g('borrow').options)o.disabled=!!f.elements.base.value&&o.text.endsWith('from '+f.elements.base.value);if(g('borrow').selectedOptions[0].disabled)g('borrow').value=''}};
 f.addEventListener('change',own);own();
-f.addEventListener('input',ev=>{{if(ev.target.id==='out'||g('out').hidden)return;g('out').hidden=true;g('out').value='';g('msg').textContent='You changed your answer. Press Copy my answer again.'}});
-g('print').onclick=()=>print();
-f.onsubmit=async ev=>{{ev.preventDefault();
-const s=SC.map(([a,b],i)=>{{const v=f.elements['s'+i].value;return v?a+' to '+b+': '+v+' of 5':null}}).filter(Boolean);
-const t=['Style tile choice: '+f.elements.base.value,g('who').value&&'From: '+g('who').value,g('borrow').value&&'Borrow: '+g('borrow').value,...s,g('works').value&&'Works because: '+g('works').value,g('avoid').value&&'Avoid: '+g('avoid').value].filter(Boolean).join('\\n');
-g('out').value=t;g('out').hidden=false;g('msg').textContent='Your answer is below. Copy it into an email to whoever called the meeting.';
-try{{await navigator.clipboard.writeText(t);g('msg').textContent='Copied. Paste it into an email.'}}catch{{g('msg').textContent='Copying was blocked. Select the text below and copy it.';g('out').select()}}}};</script>""",
+const id=crypto.randomUUID(),send=g('send'),msg=g('msg');let sent=false;
+const say=(t,bad)=>{{msg.textContent=t;msg.className=bad?'bad':''}};
+f.addEventListener('input',()=>{{if(sent){{sent=false;say('You changed your answer. Send it again to replace the first one.')}}}});
+f.onsubmit=async ev=>{{ev.preventDefault();if(send.getAttribute('aria-disabled')==='true')return;
+send.setAttribute('aria-disabled','true');send.textContent='Sending';say('');
+const d=new FormData(f);d.set('id',id);
+try{{const r=await fetch(f.action,{{method:'POST',body:d,signal:AbortSignal.timeout(15000)}}),t=await r.text();
+if(r.ok){{sent=true;say(t)}}else say(t+' Your answers are still on this page.',true)}}
+catch{{say('Your choice was not sent. Check your internet connection and try again. Your answers are still on this page.',true)}}
+send.removeAttribute('aria-disabled');send.textContent='Send my choice'}};</script>""",
          "Record which style tile you prefer and why.")
 
 
@@ -464,6 +471,9 @@ def main():
     compare()
     choose()
     sources()
+    with open(os.path.join(HERE, "src", "options.js"), "w", encoding="utf-8") as fh:
+        fh.write("// Written by build.py, so the Worker accepts exactly what the form offers.\n"
+                 f"export const TILES = {json.dumps([t['name'] for t in TILES])}\nexport const PARTS = {json.dumps(PARTS)}\n")
     print(f"built {4 + len(TILES)} pages, {len(TILES) * len(PAIRS)} contrast checks passed")
 
 

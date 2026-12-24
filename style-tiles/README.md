@@ -15,3 +15,12 @@ With a paid web licence, also add `fonts/garet-bold.woff2` and `fonts/garet-regu
 uses them instead of Heavy and Book.
 
 The other fonts are Latin subsets under the SIL Open Font License, served from this site.
+
+## The choice form
+
+`/choose/` posts to `src/worker.js`, which saves to the D1 database `style-tile-choices` (stored in the EU, encrypted
+at rest by Cloudflare). Nothing on the web can read answers back. Anyone with access to the Cloudflare account can:
+
+- Read them: `./results.sh`
+- Delete them all, once the style is chosen: `wrangler d1 execute style-tile-choices --remote --command "DELETE FROM choices"`
+- Set up a new database: `wrangler d1 execute style-tile-choices --remote --file schema.sql`
