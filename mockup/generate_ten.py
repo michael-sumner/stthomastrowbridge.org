@@ -72,7 +72,7 @@ ILLUSTRATIVE = (
 
 TIMES_HERO = f"""<div class="box solid">
 <span class="label">ABOVE THE FOLD</span>
-<h1>Come and see what Sunday is like</h1>
+<h1>See what Sunday is like</h1>
 <p><strong>Sundays 9.00am and 11.00am</strong> · York Buildings, Trowbridge BA14 8PT</p>
 {ILLUSTRATIVE}
 <p><a class="btn" href="/plan-your-visit/">Plan your visit</a>
@@ -133,7 +133,7 @@ OPTIONS = [
         "measured",
         NAV_5,
         ("Plan your visit", "/plan-your-visit/"),
-        box("HERO — THREE CHURCHES, ONE PARISH", """<h1>Come and see what Sunday is like</h1>
+        box("HERO — THREE CHURCHES, ONE PARISH", """<h1>See what Sunday is like</h1>
 <p><strong>St Thomas'</strong> York Buildings: 9.00am and 11.00am</p>
 <p><strong>Holy Trinity</strong> town centre: family-focused, contemporary</p>
 <p><strong>St John's</strong> West Ashton: all-age worship, community hub</p>
@@ -144,7 +144,7 @@ OPTIONS = [
             ("Messy Church", "Half-term, 4.00pm to 6.00pm. No booking.", "/families/messy-church/", "See the session"),
             ("Midweek lunch", "Wednesdays 12.30pm. All welcome.", "/community/midweek-lunch/", "Find out more"),
         ])) + ILLUSTRATIVE
-        + box("NEW HERE?", """<p>Never been? Come on a Sunday. No dress code, no
+        + box("NEW HERE?", """<p>Never been? Join us on a Sunday. No dress code, no
 pressure. Someone will greet you. Step-free access at St Thomas'. Hearing loop
 at all three. Children very welcome — you will see families with babies to
 teenagers.</p>
@@ -181,7 +181,7 @@ Wheelchair seating. Large-print service sheets. Hearing loop at all three
 churches. If you need anything to make your visit easier, email or call and we
 will arrange it.</p>""") + box("CHILDREN AND FAMILIES", """<p>Baby and toddler group every Monday morning at Holy Trinity. Messy Church
 half-term. under-5s and school-age activities. Children's talks during
-services. If you come with children, you are exactly who we want to see.</p>""")  + _times_later_box()  + box("THREE WAYS IN", cards([
+services. If you bring children, you are exactly who we want to see.</p>""")  + _times_later_box()  + box("THREE WAYS IN", cards([
             ("I'm new", "What Sunday looks like, what to expect.", "/im-new/", "Start here"),
             ("With children", "Under-5s, school age, baby group.", "/families/", "See what's on"),
             ("Visiting", "In Trowbridge for a day or longer.", "/plan-your-visit/", "Plan a visit"),
@@ -277,7 +277,7 @@ over church jargon — still holds, but the sample is thin.</p>""") + """
         + box("WHAT'S ON", cards([
             ("This Sunday", "9.00am and 11.00am, York Buildings.", "/worship/", "Times"),
             ("Messy Church", "Half-term Friday, 4.00pm.", "/families/messy-church/", "Book a place"),
-            ("Midweek lunch", "Wednesdays 12.30pm.", "/community/midweek-lunch/", "Come along"),
+            ("Midweek lunch", "Wednesdays 12.30pm.", "/community/midweek-lunch/", "Join us"),
         ])) + ILLUSTRATIVE  + _times_later_box()  + box("WHY EVENTS LEAD", """<p>15 of 19 winners put what's on, events or a
 calendar at the top level, the most common pattern of any. 90% of winners show
 dated content against 81% elsewhere.</p>""") + """
@@ -315,7 +315,7 @@ focus on options 1, 2, and a merged 4+5 menu direction instead.</p>""") + """
         "measured",
         NAV_5,
         ("Plan your visit", "/plan-your-visit/"),
-        box("HERO", """<h1>Come and see</h1>
+        box("HERO", """<h1>Join us this Sunday</h1>
 <p>Sunday 9.00am and 11.00am · York Buildings</p>
 """ + ILLUSTRATIVE + """
 <p><a class="btn" href="/plan-your-visit/">Plan your visit</a>

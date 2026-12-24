@@ -23,23 +23,22 @@ export function Colours() {
       <h1>Colour</h1>
       <p>
         The brand navy is <code>#012A63</code> and the brand orange is{" "}
-        <code>#F37C22</code>. Both come from the parish guidelines. The orange
-        does not survive contact with WCAG AA in light mode, and that is a real
-        constraint on the brand rather than something to design around quietly.
+        <code>#F37C22</code>. Both are in the parish guidelines. The orange
+        works as a fill behind navy text. It does not work as a text colour on a
+        light page, or behind white text.
       </p>
 
       <div className="notice">
         <strong>The orange constraint.</strong> #F37C22 measures 2.58:1 against
-        the page background, 2.72:1 under white text and 3.52:1 under navy. It
-        fails every pairing. In light mode it is used for decoration only: rules,
-        dividers and illustrative shapes that carry no text. Every functional
-        orange is #B94E10 at 4.79:1.
+        the page background and 2.72:1 under white text, so both fail. Navy text
+        on it measures 5.10:1 and passes. Use it as a fill with navy text, or as
+        decoration. Orange text on a light page is #B94E10 at 4.79:1.
       </div>
 
       <h2>Swatches</h2>
       <div className="swatches">
         <Swatch name="Navy" token="--primary" value="#012A63" note="Primary, links, header" />
-        <Swatch name="Brand orange" token="--brand-orange" value="#F37C22" note="Decoration only, light mode" />
+        <Swatch name="Brand orange" token="--brand-orange" value="#F37C22" note="Fill with navy text, or decoration" />
         <Swatch name="Accessible orange" token="--accent" value="#B94E10" note="4.79:1, all functional orange" />
         <Swatch name="Deep orange" token="--brand-orange-deep" value="#DC661F" note="Decoration only" />
         <Swatch name="Text" token="--foreground" value="#111827" note="Body and headings" />

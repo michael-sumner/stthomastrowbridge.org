@@ -340,11 +340,11 @@ L2_HOME = "\n".join(
             "HERO, WITH THE REASSURANCE LINE ATTACHED",
             """<h1>Welcome home, Trowbridge.</h1>
 <p>A church family on York Buildings. Join us this Sunday at 10.30am.
-Come as you are.</p>
+Dress as you like.</p>
 <p><a class="btn primary" href="/plan-your-visit/">Plan your visit</a>
 <a class="btn" href="/sundays/">What happens on a Sunday?</a></p>
 <p><strong>About an hour and a half &middot; Coffee after &middot; Everyone welcome
-&middot; Come as you are</strong></p>""",
+&middot; Dress as you like</strong></p>""",
             "Four concrete reassurances in one line. St Erkenwald's version is "
             "\"About 2 hours · Coffee after · Everyone welcome · 20+ nationalities\". "
             "Specificity beats \"all are welcome\".",
@@ -362,7 +362,7 @@ Come as you are.</p>
         ),
         blk(
             "FIRST SUNDAY, PLAINLY",
-            """<h2>No pressure. Just come and see.</h2>
+            """<h2>No pressure. Just see what it is like.</h2>
 <div class="cards two">
 <div class="box"><h3>What happens</h3><p>The service, in order, with timings.</p></div>
 <div class="box"><h3>What to expect</h3><p>Where to sit, whether children stay, how long.</p></div>

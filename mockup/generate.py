@@ -82,7 +82,7 @@ A_PAGES = {
 
 <div class="box"><span class="label">REASSURANCE LINE</span>
 <p><strong>About an hour and a half &middot; Coffee after &middot; Children welcome
-&middot; Come as you are</strong></p></div>
+&middot; Dress as you like</strong></p></div>
 
 <div class="box"><span class="label">THIS SUNDAY CARD</span>
 <h3>Sunday 14 December &middot; All Age Worship</h3>
@@ -173,7 +173,7 @@ A_PAGES = {
     "plan-your-visit": (
         "Plan Your Visit",
         """<h1>Plan your visit</h1>
-<p><strong>No pressure. Just come and see.</strong></p>
+<p><strong>No pressure. Just see what it is like.</strong></p>
 
 <div class="box"><span class="label">1. SUNDAY AT 10.30AM</span>
 <p>What happens, how long it takes (about an hour and a half), refreshments after.</p></div>
@@ -256,15 +256,15 @@ B_NAV = [
     ("Already part of us", "/groups/"),
     ("Plan something", "/life-events/"),
 ]
-B_CTA = ("Come on a Sunday", "/im-new/#first-sunday")
+B_CTA = ("Join us on a Sunday", "/im-new/#first-sunday")
 
 B_PAGES = {
     "": (
         "Home",
         """<div class="box"><span class="label">HERO: ONE QUESTION, ONE ANSWER</span>
-<h1>Never been? Come on a Sunday.</h1>
+<h1>Never been? Join us on a Sunday.</h1>
 <p>Sundays 10.30am, St Thomas', York Buildings. About an hour and a half.
-Coffee after. Children welcome. Come as you are.</p>
+Coffee after. Children welcome. Dress as you like.</p>
 <p><a class="btn primary" href="/im-new/">I'm new here</a>
 <a class="btn" href="/sunday/">What Sunday is like</a></p></div>
 <p class="note">The homepage leads with the visitor's question, not the church's
@@ -279,7 +279,7 @@ who we are.</p>
                 ("I've never been", "What to expect, where to park, what we ask of you.", "/im-new/", "I'm new here"),
                 ("I want to know what Sunday is like", "The service, the music, the length.", "/sunday/", "See Sunday"),
                 ("I've got children", "Under 11s and 11 to 18s, separately.", "/families/", "Family and under-18s"),
-                ("I already come", "Groups, news, giving, watch online.", "/groups/", "Already part of us"),
+                ("I'm already part of the church", "Groups, news, giving, watch online.", "/groups/", "Already part of us"),
             ],
             "two",  # four cards in two columns reads as 2x2, not 3+1
         )
@@ -321,11 +321,11 @@ who we are.</p>
     "im-new": (
         "I'm new here",
         """<h1>I'm new here</h1>
-<p><strong>No pressure. Just come and see.</strong></p>
+<p><strong>No pressure. Just see what it is like.</strong></p>
 
 <div class="box" id="first-sunday"><span class="label">FIRST SUNDAY: WHAT ACTUALLY HAPPENS</span>
 <p>Arrive when you like, within the first ten minutes. Where to sit. Whether
-children stay in the room or come with you. How long it goes on for.</p></div>
+children stay with you or go to their own group. How long it goes on for.</p></div>
 
 <div class="box"><span class="label">THE QUESTIONS PEOPLE ACTUALLY ASK</span>
 <div class="box"><h3>What do I wear?</h3><p>Whatever you have. Nobody is checking.</p></div>
@@ -375,7 +375,7 @@ fill in before you can visit.</p></div>""",
 # --------------------------------------------------------------------------
 
 C_NAV = [
-    ("Come on a Sunday", "/first-visit/"),
+    ("Join us on a Sunday", "/first-visit/"),
     ("With children", "/children/"),
     ("Life events", "/life-events/"),
     ("About the parish", "/parish/"),
@@ -418,7 +418,7 @@ sites exceeding 15. This option tests whether two is workable.</p>
         + img("Map placeholder")
         + "</div>",
     ),
-    "first-visit": ("Come on a Sunday", """<h1>Come on a Sunday</h1>"""),
+    "first-visit": ("Join us on a Sunday", """<h1>Join us on a Sunday</h1>"""),
     "already": ("Already part of this", """<h1>Already part of this</h1>"""),
     "children": ("Children and young people", """<h1>Children and young people</h1>"""),
     "life-events": ("Life events", """<h1>Weddings, baptisms and funerals</h1>"""),
@@ -445,7 +445,7 @@ def utility_for(option: str) -> list[tuple[str, str]]:
 
 PLACEHOLDER = """<h1>{title}</h1>
 <div class="box"><span class="label">PLACEHOLDER</span>
-<p>This page exists so the navigation resolves. Its layout comes from the
+<p>This page exists so the navigation resolves. Its layout follows the
 page-layout templates, not from this set.</p></div>"""
 
 
@@ -603,7 +603,7 @@ part of us, Plan something.</p>
 <p>The homepage asks one question: are you new here, or already part of the church?
 Two large destinations, everything else one click away. Tests whether two menu
 items is workable when the market median is 13.</p>
-<p><strong>Menu:</strong> Come on a Sunday, With children, Life events, About
+<p><strong>Menu:</strong> Join us on a Sunday, With children, Life events, About
 the parish.</p>
 </div>
 

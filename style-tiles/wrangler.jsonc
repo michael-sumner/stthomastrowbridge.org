@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "stthomastrowbridge-style-tiles",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  // Only the built site, never the sources.
+  "assets": { "directory": "./dist" }
+}

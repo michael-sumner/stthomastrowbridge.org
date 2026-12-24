@@ -1,7 +1,7 @@
 {
   "name": "st-thomastrowbridge-light",
   "updated": "2026-12-20",
-  "note": "St Thomas' Trowbridge light mode. Brand navy #012A63 and orange #F37C22. #F37C22 fails WCAG AA in light mode on every pairing: 2.58:1 against the page, 2.72:1 under white text, 3.52:1 under navy. It is therefore decoration only in light mode, used for rules, dividers and large illustrative shapes that carry no text. All functional orange is #B94E10 at 4.79:1. This is a real constraint on the brand, not a workaround: the guidelines should say so.",
+  "note": "St Thomas' Trowbridge light mode. Brand navy #012A63 and orange #F37C22. #F37C22 fails WCAG AA as text on the page (2.58:1) and under white text (2.72:1). Navy text on it passes at 5.10:1, so it can be a fill with navy text, or decoration. Orange text is #B94E10 at 4.79:1. This is a real constraint on the brand, not a workaround: the guidelines should say so.",
   "tokens": {
     "page": {
       "value": "#F8F9FA",
@@ -56,7 +56,7 @@
     "brand-orange": {
       "value": "#F37C22",
       "shadcn": "--brand-orange",
-      "use": "Decoration only in light mode: rules, dividers, illustrative shapes. Carries no text."
+      "use": "Fill with navy text, or decoration. Never white text, never text on the page."
     },
     "brand-orange-deep": {
       "value": "#DC661F",

@@ -6,7 +6,7 @@ British English, APA title case headings, plain words. Brackets are cleared: all
 
 ### Step-Free Access
 
-St Thomas Church has step-free access. A ramp leads to the entrance, so wheelchairs, pushchairs and walking aids can come in without steps.
+St Thomas Church has step-free access. A ramp leads to the entrance, so wheelchairs, pushchairs and walking aids can get in without steps.
 
 An accessible toilet, a hearing loop, seating for wheelchairs and large-print service sheets are available.
 
@@ -27,14 +27,14 @@ Meta description: Parent and Toddler Group for children from birth to school age
 
 ### Welcome
 
-Parent and Toddler Group is for children from birth to school age and their parents or carers. Come along, meet other families and have a drink.
+Parent and Toddler Group is for children from birth to school age and their parents or carers. Join us, meet other families and have a drink.
 
 ### When and Where
 
 - **When:** Mondays during school term time, 10am to 11.45am.
 - **Where:** Holy Trinity Church, Trowbridge, BA14 9AA.
 - **Cost:** Free to attend. Donations are welcome. [SB note: not quite correct - we charge a nominal amount per family per session.]
-- **Booking:** No booking needed. Just come along.
+- **Booking:** No booking needed. Just turn up.
 
 ### What Happens
 
@@ -46,9 +46,9 @@ Parent and Toddler Group is for children from birth to school age and their pare
 
 Volunteers who work with children have a current DBS check, and we follow the church safeguarding policy. The group is run by volunteers from St Thomas Church.
 
-### Come and Meet Us
+### Meet Us
 
-Call the church office on 01225 777331 or email office@stthomastrowbridge.org. You do not need to be a churchgoer to come.
+Call the church office on 01225 777331 or email office@stthomastrowbridge.org. You do not need to be a churchgoer to join in.
 
 ### What Else Is on for Families
 

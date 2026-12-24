@@ -82,7 +82,7 @@ Opens with the tone St Erkenwald's uses: **"No pressure. Just come and see."**
 3. What to wear, what we ask of you (nothing), how we give.
 4. Getting here: St Thomas Church, York Buildings, Trowbridge BA14 8PT. Parking. Step-free access `[to confirm]`.
 5. Other services: first Sunday evening Encounter at 7pm (usually not November and December, check What's On), third Wednesday BCP Communion at 2pm.
-6. Can't come? Watch online.
+6. Can't be there? Watch online.
 7. Print version.
 
 ## Writing rules for this audience

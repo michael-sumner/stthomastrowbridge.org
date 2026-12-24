@@ -109,7 +109,7 @@ Footer: The Parochial Church Council of the Parish of St Thomas the Apostle, Tro
 
 # Plan Your Visit
 
-Everyone is welcome at St Thomas'. You will not be asked to do anything you do not want to do, and there is no dress code. Come as you are.
+Everyone is welcome at St Thomas'. You will not be asked to do anything you do not want to do, and there is no dress code. Dress as you like.
 
 Print button: **Print this page**
 
@@ -147,7 +147,7 @@ Everyone who works with children has a current DBS check, and we follow our safe
 
 ## Step-Free Access
 
-St Thomas Church has step-free access. A ramp leads to the entrance, so wheelchairs, pushchairs and walking aids can come in without steps. An accessible toilet, a hearing loop, seating for wheelchairs and large-print service sheets are available.
+St Thomas Church has step-free access. A ramp leads to the entrance, so wheelchairs, pushchairs and walking aids can get in without steps. An accessible toilet, a hearing loop, seating for wheelchairs and large-print service sheets are available.
 
 ## Parking
 

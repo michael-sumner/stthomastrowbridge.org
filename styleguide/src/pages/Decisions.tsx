@@ -29,10 +29,10 @@ const DECISIONS = [
   },
   {
     question: "Can we use the brand orange?",
-    answer: "For decoration only in light mode.",
+    answer: "Yes, as a fill with navy text. Never as text on a light page, and never behind white text.",
     evidence: "MEASURED",
-    why: "#F37C22 measures 2.58:1 against the page, 2.72:1 under white text and 3.52:1 under navy. None of those meets the 4.5:1 text threshold, so it cannot carry text in light mode. Non-text uses such as decorative rules and focus indicators are judged separately at 3:1, and this fails that too.",
-    caveat: "This is a real constraint on the brand guidelines, not a workaround. The guidelines should say so. All functional orange is #B94E10.",
+    why: "#F37C22 measures 2.58:1 against the page, 2.72:1 under white text and 5.10:1 under navy text. Only the navy pairing meets the 4.5:1 text threshold. Non-text uses such as decorative rules and focus indicators are judged separately at 3:1 against the page, and orange alone fails that.",
+    caveat: "This is a real constraint on the brand guidelines, not a workaround. The guidelines should say so. Orange text is #B94E10.",
   },
   {
     question: "Should there be a search box?",
@@ -176,9 +176,9 @@ export function Decisions() {
         7. No keyboard traps — tab cycles through all elements without sticking
         <br />
         <br />
-        <strong>Brand orange #F37C22:</strong> fails AA on every text pairing
-        (2.58:1 against page, 2.72:1 under white text). Restricted to decoration
-        only. All functional orange is #B94E10 at 4.79:1.
+        <strong>Brand orange #F37C22:</strong> fails AA as text on the page
+        (2.58:1) and under white text (2.72:1). Navy text on it passes at 5.10:1.
+        Orange text is #B94E10 at 4.79:1.
         <br />
         <br />
         <strong>Not yet tested:</strong> Screen-reader behaviour (VoiceOver,

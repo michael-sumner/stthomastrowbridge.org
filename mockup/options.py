@@ -28,7 +28,7 @@ HOME_COMMON_BLOCKS = {
     "reassurance": (
         "REASSURANCE LINE",
         """<p><strong>About an hour and a half &middot; Coffee after &middot; Children
-welcome &middot; Come as you are</strong></p>
+welcome &middot; Dress as you like</strong></p>
 <p class="note">Wording to confirm. Pattern borrowed from St Erkenwald's Barking,
 the tournament runner-up.</p>""",
         None,
