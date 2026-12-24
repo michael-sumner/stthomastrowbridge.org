@@ -60,7 +60,7 @@ of us, Plan something.</p>
 <div class="box">
 <span class="label">OPTION C</span>
 <h3><a href="/option-c/">Task-first: two doors</a></h3>
-<p>The homepage asks one question: are you coming, or are you already here? Tests
+<p>The homepage asks one question: are you new here, or already part of the church? Tests
 whether two destinations is workable when the market median is 13 menu items.</p>
 <p><strong>Menu:</strong> Come on a Sunday, With children, Life events, About the
 parish.</p>

@@ -355,7 +355,7 @@ Come as you are.</p>
 <h3>This Sunday &middot; 14 December</h3>
 <p>All Age Worship, 10.30am at St Thomas'.</p>
 <p><em>Starts in 2 days</em></p>
-<a class="btn" href="/whats-on/">See all upcoming events</a>
+<a class="btn" href="/whats-on/">See all events</a>
 </div>""",
             "Freshness without manual updating. ChurchSuite already supplies the "
             "calendar, so this is an integration, not new content work.",
@@ -472,7 +472,7 @@ L3_HOME = "\n".join(
             "NEWS AND EVENTS",
             """<div class="cards two">
 <div class="box"><h3>Latest news</h3><p>Dated headlines.</p><a class="btn" href="/news/">See more</a></div>
-<div class="box"><h3>What's on</h3><p>Upcoming events.</p><a class="btn" href="/whats-on/">What's on</a></div>
+<div class="box"><h3>What's on</h3><p>Events and dates for the weeks ahead.</p><a class="btn" href="/whats-on/">What's on</a></div>
 </div>""",
             None,
         ),

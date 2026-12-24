@@ -25,6 +25,8 @@ OPTIONS = {
 }
 
 UTILITY = [
+    # Give sits in the header of A and B on every page, not only the footer.
+    ("Give", "/give/"),
     ("Weekly News", "/news/"),
     ("Contact", "/contact/"),
     ("Search", "/search/"),
@@ -147,6 +149,11 @@ A_PAGES = {
 <div class="box"><span class="label">SAFEGUARDING LINE</span>
 <p>Our Parish Safeguarding Officer is Martyn Whittock.
 <a href="/safeguarding/">Read the policy and contacts</a>.</p></div>
+
+<div class="box"><span class="label">SUPPORT THE CHURCH</span>
+<h3>Give to St Thomas'</h3>
+<p>One-off or regular giving, and what it pays for.</p>
+<p><a class="btn" href="/give/">Give</a></p></div>
 
 <div class="box"><span class="label">FIND US</span>
 """
@@ -304,7 +311,12 @@ who we are.</p>
             ],
             "three",
         )
-        + "</div>",
+        + """</div>
+
+<div class="box"><span class="label">SUPPORT THE CHURCH</span>
+<h3>Give to St Thomas'</h3>
+<p>One-off or regular giving, and what it pays for.</p>
+<p><a class="btn" href="/give/">Give</a></p></div>""",
     ),
     "im-new": (
         "I'm new here",
@@ -338,7 +350,10 @@ fill in before you can visit.</p></div>""",
         "Family and under-18s",
         """<h1>Family and under-18s</h1>""",
     ),
-    "groups": ("Already part of us", """<h1>Already part of us</h1>"""),
+    "groups": ("Already part of us", """<h1>Already part of us</h1>
+<p><a class="btn" href="/give/">Give</a>
+<a class="btn" href="/news/">Weekly News</a>
+<a class="btn" href="/watch/">Watch online</a></p>"""),
     "life-events": ("Plan something", """<h1>Weddings, baptisms and funerals</h1>"""),
     "churches/st-thomas": ("St Thomas'", """<h1>St Thomas'</h1>"""),
     "churches/st-johns-west-ashton": ("St John's, West Ashton", """<h1>St John's</h1>"""),
@@ -360,7 +375,7 @@ fill in before you can visit.</p></div>""",
 # --------------------------------------------------------------------------
 
 C_NAV = [
-    ("Come on a Sunday", "/come/"),
+    ("Come on a Sunday", "/first-visit/"),
     ("With children", "/children/"),
     ("Life events", "/life-events/"),
     ("About the parish", "/parish/"),
@@ -371,12 +386,12 @@ C_PAGES = {
     "": (
         "Home",
         """<div class="box solid"><span class="label">HOMEPAGE IS TWO QUESTIONS, NOT A MENU</span>
-<h1>Are you coming, or are you already here?</h1>
+<h1>Are you new here, or already part of the church?</h1>
 <p>Two large destinations. Everything else is one click away or in the footer.</p>
 """
         + cards(
             [
-                ("I am coming for the first time", "Sunday 10.30am. What to expect, parking, children.", "/come/", "Plan my visit"),
+                ("This is my first visit", "Sunday 10.30am. What to expect, parking, children.", "/first-visit/", "Plan my visit"),
                 ("I am already part of this", "Groups, news, giving, watch online, hire a room.", "/already/", "Continue"),
             ]
         )
@@ -403,7 +418,7 @@ sites exceeding 15. This option tests whether two is workable.</p>
         + img("Map placeholder")
         + "</div>",
     ),
-    "come": ("Come on a Sunday", """<h1>Come on a Sunday</h1>"""),
+    "first-visit": ("Come on a Sunday", """<h1>Come on a Sunday</h1>"""),
     "already": ("Already part of this", """<h1>Already part of this</h1>"""),
     "children": ("Children and young people", """<h1>Children and young people</h1>"""),
     "life-events": ("Life events", """<h1>Weddings, baptisms and funerals</h1>"""),
@@ -585,7 +600,7 @@ part of us, Plan something.</p>
 <div class="box">
 <span class="label">OPTION C</span>
 <h2><a href="option-c/">Task-first: two doors</a></h2>
-<p>The homepage asks one question: are you coming, or are you already here?
+<p>The homepage asks one question: are you new here, or already part of the church?
 Two large destinations, everything else one click away. Tests whether two menu
 items is workable when the market median is 13.</p>
 <p><strong>Menu:</strong> Come on a Sunday, With children, Life events, About
