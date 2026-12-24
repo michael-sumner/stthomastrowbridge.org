@@ -402,6 +402,7 @@ const q=new URLSearchParams(location.search).get('tile');
 for(const r of f.elements.base)if(r.dataset.slug===q)r.checked=true;
 const own=()=>{{for(const o of g('borrow').options)o.disabled=!!f.elements.base.value&&o.text.endsWith('from '+f.elements.base.value);if(g('borrow').selectedOptions[0].disabled)g('borrow').value=''}};
 f.addEventListener('change',own);own();
+f.addEventListener('input',ev=>{{if(ev.target.id==='out'||g('out').hidden)return;g('out').hidden=true;g('out').value='';g('msg').textContent='You changed your answer. Press Copy my answer again.'}});
 g('print').onclick=()=>print();
 f.onsubmit=async ev=>{{ev.preventDefault();
 const s=SC.map(([a,b],i)=>{{const v=f.elements['s'+i].value;return v?a+' to '+b+': '+v+' of 5':null}}).filter(Boolean);
