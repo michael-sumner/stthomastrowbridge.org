@@ -11,6 +11,7 @@ misses WCAG 2.2 AA (4.5:1) or any control edge misses 3:1.
 import html
 import json
 import os
+import re
 import shutil
 import sys
 
@@ -272,6 +273,12 @@ def scales(t):
 NAV = [("All tiles", "/"), ("Compare", "/compare/"), ("Record your choice", "/choose/"), ("Sources", "/sources/")]
 
 
+def curl(doc):
+    """Turn straight apostrophes in visible text into the curved ones used in the parish's print."""
+    parts = re.split(r"(<script.*?</script>|<[^>]+>)", doc, flags=re.S)
+    return "".join(p if p.startswith("<") else re.sub(r"(?<=\w)'", "\u2019", p) for p in parts)
+
+
 def page(path, title, body, desc):
     nav = "".join(f'<li><a href="{h}"{" aria-current=page" if h == path else ""}>{n}</a></li>' for n, h in NAV)
     doc = f"""<!DOCTYPE html>
@@ -287,7 +294,7 @@ def page(path, title, body, desc):
     d = os.path.join(OUT, path.strip("/"))
     os.makedirs(d, exist_ok=True)
     with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(doc)
+        fh.write(curl(doc))
 
 
 def index():
