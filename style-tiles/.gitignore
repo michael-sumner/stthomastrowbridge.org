@@ -1,3 +1,5 @@
 dist/
 .wrangler/
 __pycache__/
+# Licence allows use on websites but not redistribution, and this repo is public.
+fonts/garet-*
