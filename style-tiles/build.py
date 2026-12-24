@@ -163,6 +163,16 @@ for _t in TILES:
     _v.setdefault("note", "#CFE3F5" if _t["slug"] == "open-door" else _v["surface"])
     _v.setdefault("noteink", _v["ink"])
     _v.setdefault("noteic", _v["accent"])
+# Garet Bold and Regular need a paid web licence. When the licensed files are in
+# fonts/, use them in place of the free Heavy and Book, and update the wording.
+HEAVY_NOTE = " Headings are heavier than the Garet Bold on your slide, because the free website files only include Book and Heavy."
+GARET = {"heavy": "bold", "book": "regular"}
+LICENSED = {free: paid for free, paid in GARET.items() if os.path.exists(os.path.join(HERE, "fonts", f"garet-{paid}.woff2"))}
+for _t in TILES:
+    for _free, _paid in LICENSED.items():
+        _t["fonts"] = tuple(f.replace(f"Garet {_free.title()}", f"Garet {_paid.title()}") for f in _t["fonts"])
+    if "heavy" in LICENSED:
+        _t["cost"] = _t["cost"].replace(HEAVY_NOTE, "")
 SRC = {"brand": "Parish palette", "dark": "Parish orange, darkened to be readable", "new": "Added for this tile"}
 SCALES = [("Traditional", "Modern"), ("Quiet", "Lively"), ("Formal", "Informal"), ("Plain", "Decorative")]
 
@@ -427,6 +437,8 @@ def sources():
 def css():
     with open(os.path.join(HERE, "style.css"), encoding="utf-8") as fh:
         s = fh.read()
+    for free, paid in LICENSED.items():
+        s = s.replace(f"garet-{free}.woff2", f"garet-{paid}.woff2")
     for t in TILES:
         s += f"\n.t-{t['slug']}{{" + "".join(f"--{k}:{v};" for k, v in t["v"].items()) + t["css"] + "}"
     return s
@@ -434,7 +446,7 @@ def css():
 
 def main():
     check()
-    missing = [f for f in ("garet-book.woff2", "garet-heavy.woff2") if not os.path.exists(os.path.join(HERE, "fonts", f))]
+    missing = [f for f in (f"garet-{LICENSED.get(k, k)}.woff2" for k in GARET) if not os.path.exists(os.path.join(HERE, "fonts", f))]
     if missing:
         sys.exit(f"missing fonts/{missing}: see README.md, Garet is not in the repo for licence reasons")
     shutil.rmtree(OUT, ignore_errors=True)
